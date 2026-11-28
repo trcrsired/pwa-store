@@ -2718,5 +2718,7 @@ const L = {
   wangerhuoda_desc: "Play the classic Red Alert 2 in your browser and battle players worldwide in real time. Multiple game modes and maps, playable on phone, tablet and desktop with no download required.",
   calculatorpwa_name: "Calculator PWA",
   calculatorpwa_desc: "A Microsoft Calculator-style PWA with a C++26 WebAssembly bit engine. Standard, scientific, programmer (all C++26 <bit> operations), date calculation, unit conversion, rational trigonometry and mulshift modes — fully offline-capable.",
+  hifissr_name: "HIFI音吧 (Hi-Fi Audio Community)",
+  hifissr_desc: "A Chinese community for audiophiles sharing lossless FLAC music — discussion forums, netdisk resources, album art and music parsing. Installed locally in Edge because the site has no web app manifest.",
 };
 registerLocale("enus", L);

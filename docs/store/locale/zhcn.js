@@ -2715,5 +2715,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   wangerhuoda_desc: "在浏览器中畅玩经典《红色警戒2》，与全球玩家实时联机对战。提供多种游戏模式与地图，手机、平板和电脑均可游玩，无需下载安装。",
   calculatorpwa_name: "计算器 PWA (Calculator PWA)",
   calculatorpwa_desc: "微软计算器风格的 PWA，内置 C++26 WebAssembly 位运算引擎。支持标准、科学、程序员（完整 C++26 <bit> 操作）、日期计算、单位换算、有理三角与乘移模式，可完全离线使用。",
+  hifissr_name: "HIFI音吧",
+  hifissr_desc: "无损音乐发烧友社区，提供 FLAC 音乐分享、论坛讨论、网盘资源、专辑封面与音乐解析。网站没有 Web 应用清单，因此通过 Edge 本地包装安装。",
 };
 registerLocale("zhcn", L);

@@ -4424,6 +4424,16 @@ export const categories = [
         manifestId: "https://lyricsondemand.com/",
         manifestUrl2: "../wrappers/lyricsondemand/manifest.json"
       },
+      {
+        name: "HIFI音吧",
+        nameKey: "hifissr_name",
+        descriptionKey: "hifissr_desc",
+        icon: "icons/msedge/hifissr.webp",
+        url2: "../msedge/hifissr",
+        apptype2: "wrapper",
+        url: "https://hifissr.com",
+        manifestUrl2: "../msedge/hifissr/manifest.json"
+      },
     ]
   },
   {
