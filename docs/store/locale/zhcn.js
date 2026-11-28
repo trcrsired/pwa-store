@@ -2717,5 +2717,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   calculatorpwa_desc: "微软计算器风格的 PWA，内置 C++26 WebAssembly 位运算引擎。支持标准、科学、程序员（完整 C++26 <bit> 操作）、日期计算、单位换算、有理三角与乘移模式，可完全离线使用。",
   hifissr_name: "HIFI音吧",
   hifissr_desc: "无损音乐发烧友社区，提供 FLAC 音乐分享、论坛讨论、网盘资源、专辑封面与音乐解析。网站没有 Web 应用清单，因此通过 Edge 本地包装安装。",
+  asianmasc_name: "AsianMasc (亚洲男性社区)",
+  asianmasc_desc: "面向亚洲男性的在线社区，讨论身份认同、自我提升、健身、约会与职业发展，并提供邮件通讯与 Discord 社群。网站没有 Web 应用清单，因此通过 Edge 本地包装安装。",
 };
 registerLocale("zhcn", L);

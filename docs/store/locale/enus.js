@@ -2720,5 +2720,7 @@ const L = {
   calculatorpwa_desc: "A Microsoft Calculator-style PWA with a C++26 WebAssembly bit engine. Standard, scientific, programmer (all C++26 <bit> operations), date calculation, unit conversion, rational trigonometry and mulshift modes — fully offline-capable.",
   hifissr_name: "HIFI音吧 (Hi-Fi Audio Community)",
   hifissr_desc: "A Chinese community for audiophiles sharing lossless FLAC music — discussion forums, netdisk resources, album art and music parsing. Installed locally in Edge because the site has no web app manifest.",
+  asianmasc_name: "AsianMasc",
+  asianmasc_desc: "An online community for Asian men covering identity, self-improvement, fitness, dating and career, with a newsletter and Discord. Installed locally in Edge because the site has no web app manifest.",
 };
 registerLocale("enus", L);

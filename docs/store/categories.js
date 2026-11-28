@@ -9563,6 +9563,16 @@ manifestId: "https://rossmanngroup.com/"
         url: "https://toddvdating.com",
         manifestUrl2: "../wrappers/toddvdating/manifest.json"
       },
+      {
+        name: "AsianMasc",
+        nameKey: "asianmasc_name",
+        descriptionKey: "asianmasc_desc",
+        icon: "icons/msedge/asianmasc.webp",
+        url2: "../msedge/asianmasc",
+        apptype2: "wrapper",
+        url: "https://asianmasc.com",
+        manifestUrl2: "../msedge/asianmasc/manifest.json"
+      },
     ]
   },
   {
