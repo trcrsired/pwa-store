@@ -2719,5 +2719,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   hifissr_desc: "无损音乐发烧友社区，提供 FLAC 音乐分享、论坛讨论、网盘资源、专辑封面与音乐解析。网站没有 Web 应用清单，因此通过 Edge 本地包装安装。",
   asianmasc_name: "AsianMasc (亚洲男性社区)",
   asianmasc_desc: "面向亚洲男性的在线社区，讨论身份认同、自我提升、健身、约会与职业发展，并提供邮件通讯与 Discord 社群。网站没有 Web 应用清单，因此通过 Edge 本地包装安装。",
+  marketmonk_name: "MarketMonk",
+  marketmonk_desc: "跟踪股价、持仓与交易记录，并在可自定义的仪表盘上查看投资组合表现——使用 Yahoo Finance 数据。这是开源（MIT 许可）MarketMonk 应用的网页版。",
 };
 registerLocale("zhcn", L);

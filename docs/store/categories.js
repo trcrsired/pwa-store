@@ -3476,6 +3476,15 @@ export const categories = [
         manifestUrl: "https://www.wallstreetoasis.com/manifest.json",
         manifestId: "https://www.wallstreetoasis.com/"
       },
+      {
+        name: "MarketMonk",
+        nameKey: "marketmonk_name",
+        descriptionKey: "marketmonk_desc",
+        icon: "icons/pwa/marketmonk.webp",
+        url: "https://brandonp2412.github.io/MarketMonk/",
+        manifestUrl: "https://brandonp2412.github.io/MarketMonk/manifest.json",
+        manifestId: "https://brandonp2412.github.io/MarketMonk/"
+      },
     ]
   },
   {

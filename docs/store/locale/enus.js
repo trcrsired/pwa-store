@@ -2722,5 +2722,7 @@ const L = {
   hifissr_desc: "A Chinese community for audiophiles sharing lossless FLAC music — discussion forums, netdisk resources, album art and music parsing. Installed locally in Edge because the site has no web app manifest.",
   asianmasc_name: "AsianMasc",
   asianmasc_desc: "An online community for Asian men covering identity, self-improvement, fitness, dating and career, with a newsletter and Discord. Installed locally in Edge because the site has no web app manifest.",
+  marketmonk_name: "MarketMonk",
+  marketmonk_desc: "Follow stock prices, track holdings and trades, and see portfolio performance on customizable dashboards — powered by Yahoo Finance data. The web build of the MIT-licensed MarketMonk app.",
 };
 registerLocale("enus", L);
