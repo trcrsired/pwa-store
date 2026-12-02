@@ -732,6 +732,16 @@ export const categories = [
         url: "https://www.shouldianswer.com",
         manifestUrl2: "../wrappers/shouldianswer/manifest.json"
       },
+      {
+        name: "Binforge",
+        nameKey: "binforge_name",
+        descriptionKey: "binforge_desc",
+        icon: "icons/wrappers/binforge.webp",
+        url2: "../wrappers/binforge",
+        apptype2: "wrapper",
+        url: "https://app.bindeep.cn",
+        manifestUrl2: "../wrappers/binforge/manifest.json"
+      },
     ]
   },
   {

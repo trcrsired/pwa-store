@@ -2726,5 +2726,7 @@ const L = {
   marketmonk_desc: "Follow stock prices, track holdings and trades, and see portfolio performance on customizable dashboards — powered by Yahoo Finance data. The web build of the MIT-licensed MarketMonk app.",
   lwn_name: "LWN.net (Linux Weekly News)",
   lwn_desc: "The weekly edition from LWN.net, covering kernel development, distributions, security advisories and the wider Linux and open-source scene, with a deep archive reaching back to 1997. Wrapped because the site has no web app manifest.",
+  binforge_name: "Binforge",
+  binforge_desc: "An online binary analysis and vulnerability-mining platform: decompile binaries, review disassembly and hunt for vulnerabilities from the browser. Wrapped because the site has no web app manifest.",
 };
 registerLocale("enus", L);
