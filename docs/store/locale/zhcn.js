@@ -2721,5 +2721,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   asianmasc_desc: "面向亚洲男性的在线社区，讨论身份认同、自我提升、健身、约会与职业发展，并提供邮件通讯与 Discord 社群。网站没有 Web 应用清单，因此通过 Edge 本地包装安装。",
   marketmonk_name: "MarketMonk",
   marketmonk_desc: "跟踪股价、持仓与交易记录，并在可自定义的仪表盘上查看投资组合表现——使用 Yahoo Finance 数据。这是开源（MIT 许可）MarketMonk 应用的网页版。",
+  lwn_name: "LWN.net (Linux 周报)",
+  lwn_desc: "LWN.net 每周一期，报道内核开发、发行版、安全公告与 Linux 开源生态，收录自 1997 年以来的完整存档。网站没有 Web 应用清单，因此以包装形式安装。",
 };
 registerLocale("zhcn", L);

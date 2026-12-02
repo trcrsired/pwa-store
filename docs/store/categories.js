@@ -1960,6 +1960,16 @@ export const categories = [
         url: "https://unkernel.dev",
         manifestUrl: "https://unkernel.dev/manifest.webmanifest"
       },
+      {
+        name: "LWN.net (Linux Weekly News)",
+        nameKey: "lwn_name",
+        descriptionKey: "lwn_desc",
+        icon: "icons/wrappers/lwn.webp",
+        url2: "../wrappers/lwn",
+        apptype2: "wrapper",
+        url: "https://lwn.net",
+        manifestUrl2: "../wrappers/lwn/manifest.json"
+      },
     ]
   },
   {

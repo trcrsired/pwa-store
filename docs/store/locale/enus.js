@@ -2724,5 +2724,7 @@ const L = {
   asianmasc_desc: "An online community for Asian men covering identity, self-improvement, fitness, dating and career, with a newsletter and Discord. Installed locally in Edge because the site has no web app manifest.",
   marketmonk_name: "MarketMonk",
   marketmonk_desc: "Follow stock prices, track holdings and trades, and see portfolio performance on customizable dashboards — powered by Yahoo Finance data. The web build of the MIT-licensed MarketMonk app.",
+  lwn_name: "LWN.net (Linux Weekly News)",
+  lwn_desc: "The weekly edition from LWN.net, covering kernel development, distributions, security advisories and the wider Linux and open-source scene, with a deep archive reaching back to 1997. Wrapped because the site has no web app manifest.",
 };
 registerLocale("enus", L);
