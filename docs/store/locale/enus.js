@@ -2728,5 +2728,7 @@ const L = {
   lwn_desc: "The weekly edition from LWN.net, covering kernel development, distributions, security advisories and the wider Linux and open-source scene, with a deep archive reaching back to 1997. Wrapped because the site has no web app manifest.",
   binforge_name: "Binforge",
   binforge_desc: "An online binary analysis and vulnerability-mining platform: decompile binaries, review disassembly and hunt for vulnerabilities from the browser. Wrapped because the site has no web app manifest.",
+  swag_name: "Swag.com",
+  swag_desc: "Custom promotional products and branded merch — apparel, drinkware, bags and giveaways printed with your logo for teams, events and marketing. Wrapped because the site has no web app manifest.",
 };
 registerLocale("enus", L);

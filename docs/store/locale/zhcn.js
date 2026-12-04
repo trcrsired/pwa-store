@@ -2725,5 +2725,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   lwn_desc: "LWN.net 每周一期，报道内核开发、发行版、安全公告与 Linux 开源生态，收录自 1997 年以来的完整存档。网站没有 Web 应用清单，因此以包装形式安装。",
   binforge_name: "Binforge (智能反编译与漏洞挖掘)",
   binforge_desc: "在线二进制分析与漏洞挖掘平台：在浏览器中反编译二进制文件、查看反汇编并挖掘漏洞。网站没有 Web 应用清单，因此以包装形式安装。",
+  swag_name: "Swag.com（定制促销礼品）",
+  swag_desc: "定制促销产品与品牌周边：服饰、水杯、包袋等印有你标志的礼品，面向团队、活动与市场推广。网站没有 Web 应用清单，因此以包装形式安装。",
 };
 registerLocale("zhcn", L);

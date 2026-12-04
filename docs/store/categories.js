@@ -2796,6 +2796,16 @@ export const categories = [
         url: "#小程序://一起脱单/VlpiuliP2yKM8jv",
         descriptionKey: "yiqituodan_desc",
         apptype: "wechatmini"
+      },
+      {
+        name: "Swag.com",
+        nameKey: "swag_name",
+        descriptionKey: "swag_desc",
+        icon: "icons/wrappers/swag.webp",
+        url2: "../wrappers/swag",
+        apptype2: "wrapper",
+        url: "https://swag.com",
+        manifestUrl2: "../wrappers/swag/manifest.json"
       }
     ]
   },
