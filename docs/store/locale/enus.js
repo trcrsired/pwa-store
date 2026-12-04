@@ -2730,5 +2730,7 @@ const L = {
   binforge_desc: "An online binary analysis and vulnerability-mining platform: decompile binaries, review disassembly and hunt for vulnerabilities from the browser. Wrapped because the site has no web app manifest.",
   swag_name: "Swag.com",
   swag_desc: "Custom promotional products and branded merch — apparel, drinkware, bags and giveaways printed with your logo for teams, events and marketing. Wrapped because the site has no web app manifest.",
+  blackpill_name: "Blackpill",
+  blackpill_desc: "A members' forum for adults covering looks, status, dating, fitness and self-improvement, discussed candidly.",
 };
 registerLocale("enus", L);

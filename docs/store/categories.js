@@ -9612,6 +9612,14 @@ manifestId: "https://rossmanngroup.com/"
         url: "https://asianmasc.com",
         manifestUrl2: "../msedge/asianmasc/manifest.json"
       },
+      {
+        name: "Blackpill",
+        nameKey: "blackpill_name",
+        descriptionKey: "blackpill_desc",
+        icon: "icons/pwa/blackpill.webp",
+        url: "https://blackpill.me",
+        manifestUrl: "https://blackpill.me/manifest.webmanifest"
+      },
     ]
   },
   {
