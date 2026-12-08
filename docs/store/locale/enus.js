@@ -2732,5 +2732,7 @@ const L = {
   swag_desc: "Custom promotional products and branded merch — apparel, drinkware, bags and giveaways printed with your logo for teams, events and marketing. Wrapped because the site has no web app manifest.",
   blackpill_name: "Blackpill",
   blackpill_desc: "A members' forum for adults covering looks, status, dating, fitness and self-improvement, discussed candidly.",
+  jsbdc_name: "Jisubei Danci (极速背单词)",
+  jsbdc_desc: "A fast vocabulary-memorisation app rebuilt from the classic Windows Phone edition: 13 word books and 16,000+ entries with Ebbinghaus review scheduling, quizzes and offline support.",
 };
 registerLocale("enus", L);

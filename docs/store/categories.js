@@ -6603,6 +6603,15 @@ export const categories = [
         url: "https://www.3blue1brown.com",
         manifestUrl2: "../wrappers/3blue1brown/manifest.json"
       },
+      {
+        name: "Jisubei Danci (极速背单词)",
+        nameKey: "jsbdc_name",
+        descriptionKey: "jsbdc_desc",
+        icon: "icons/pwa/jsbdc.webp",
+        url: "https://jsbdc.pages.dev",
+        manifestUrl: "https://jsbdc.pages.dev/manifest.webmanifest",
+        manifestId: "https://jsbdc.pages.dev/jsbdc/"
+      },
     ]
   },
   {

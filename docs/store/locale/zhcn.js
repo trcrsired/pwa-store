@@ -2729,5 +2729,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   swag_desc: "定制促销产品与品牌周边：服饰、水杯、包袋等印有你标志的礼品，面向团队、活动与市场推广。网站没有 Web 应用清单，因此以包装形式安装。",
   blackpill_name: "Blackpill（外貌与自我提升论坛）",
   blackpill_desc: "面向成年人的会员制论坛，坦率讨论外貌、地位、约会、健身与自我提升。",
+  jsbdc_name: "极速背单词",
+  jsbdc_desc: "基于 Windows Phone 经典版重写的极速背单词应用：13 本词书、16000+ 词条，支持艾宾浩斯记忆曲线复习、测验与离线使用。",
 };
 registerLocale("zhcn", L);
