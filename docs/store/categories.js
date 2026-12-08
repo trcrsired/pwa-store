@@ -6610,7 +6610,7 @@ export const categories = [
         icon: "icons/pwa/jsbdc.webp",
         url: "https://jsbdc.pages.dev",
         manifestUrl: "https://jsbdc.pages.dev/manifest.webmanifest",
-        manifestId: "https://jsbdc.pages.dev/jsbdc/"
+        manifestId: "https://jsbdc.pages.dev/"
       },
     ]
   },
