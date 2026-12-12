@@ -393,6 +393,7 @@ WRAPPERS = [
   { "name": "The Lunduke Journal", "url": "https://lunduke.com" },
 
   { "name": "MGTOW.TV", "url": "https://www.mgtow.tv" },
+  { "name": "Incels.is", "url": "https://incels.is", "keyify_name": "incels" },
   { "name": "Better Bachelor", "url": "https://betterbachelor.locals.com" },
   { "name": "The33Secrets", "url": "https://www.the33secrets.com"},
   { "name": "ToddV Dating", "url": "https://toddvdating.com" },

@@ -6622,8 +6622,11 @@ export const categories = [
         name: "Incels.is",
         nameKey: "incelsis_name",
         descriptionKey: "incelsis_desc",
-        icon: "icons/pwa/incel.webp",
-        url: "https://incels.is"
+        icon: "icons/wrappers/incels.webp",
+        url2: "../wrappers/incels",
+        apptype2: "wrapper",
+        url: "https://incels.is",
+        manifestUrl2: "../wrappers/incels/manifest.json"
       },
       {
         name: "Home Assistant Community",
