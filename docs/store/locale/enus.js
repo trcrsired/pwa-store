@@ -2734,5 +2734,7 @@ const L = {
   blackpill_desc: "A members' forum for adults covering looks, status, dating, fitness and self-improvement, discussed candidly.",
   jsbdc_name: "Jisubei Danci (极速背单词)",
   jsbdc_desc: "A fast vocabulary-memorisation app rebuilt from the classic Windows Phone edition: 13 word books and 16,000+ entries with Ebbinghaus review scheduling, quizzes and offline support.",
+  suishichengshu_name: "Suishi Chengshu (碎时成书)",
+  suishichengshu_desc: "Turn scattered moments into a book: write entries by hand, polish them with AI, pair them with classical artwork, and lay the whole thing out as a keepsake volume.",
 };
 registerLocale("enus", L);

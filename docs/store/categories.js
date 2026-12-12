@@ -10250,6 +10250,14 @@ manifestId: "https://rossmanngroup.com/"
         url: "https://refridge.pages.dev/",
         manifestUrl: "https://refridge.pages.dev/manifest.webmanifest"
       },
+      {
+        name: "Suishi Chengshu (碎时成书)",
+        nameKey: "suishichengshu_name",
+        descriptionKey: "suishichengshu_desc",
+        icon: "icons/pwa/suishichengshu.webp",
+        url: "https://suishichengshu.com",
+        manifestUrl: "https://suishichengshu.com/manifest.webmanifest"
+      },
     ]
   },
   {

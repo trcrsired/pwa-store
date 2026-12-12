@@ -2731,5 +2731,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   blackpill_desc: "面向成年人的会员制论坛，坦率讨论外貌、地位、约会、健身与自我提升。",
   jsbdc_name: "极速背单词",
   jsbdc_desc: "基于 Windows Phone 经典版重写的极速背单词应用：13 本词书、16000+ 词条，支持艾宾浩斯记忆曲线复习、测验与离线使用。",
+  suishichengshu_name: "碎时成书",
+  suishichengshu_desc: "把零碎的时间记成自己的故事：原笔手写、AI 润色、古画配图，一键把日常排成一本可以留存的书。",
 };
 registerLocale("zhcn", L);
