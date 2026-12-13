@@ -2785,5 +2785,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   tempconv_desc: "微软 Edge 的小型演示应用，可在摄氏、华氏与开尔文之间换算。",
   timer_name: "计时器",
   timer_desc: "微软 Edge 演示的简洁可安装计时器。",
+  desmos_name: "Desmos 图形计算器",
+  desmos_desc: "交互式图形计算器：绘制函数、调节滑块，直观理解数学。",
 };
 registerLocale("zhcn", L);

@@ -6775,6 +6775,16 @@ export const categories = [
         manifestUrl: "https://jsbdc.pages.dev/manifest.webmanifest",
         manifestId: "https://jsbdc.pages.dev/"
       },
+      {
+        name: "Desmos Calculator",
+        nameKey: "desmos_name",
+        descriptionKey: "desmos_desc",
+        icon: "icons/wrappers/desmos.webp",
+        url2: "../wrappers/desmos",
+        apptype2: "wrapper",
+        url: "https://www.desmos.com/calculator",
+        manifestUrl2: "../wrappers/desmos/manifest.json"
+      },
     ]
   },
   {

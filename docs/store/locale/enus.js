@@ -2788,5 +2788,7 @@ const L = {
   tempconv_desc: "A tiny Microsoft Edge demo that converts temperatures between Celsius, Fahrenheit and Kelvin.",
   timer_name: "Timer",
   timer_desc: "A simple installable timer from Microsoft Edge Demos.",
+  desmos_name: "Desmos Calculator",
+  desmos_desc: "An interactive graphing calculator for plotting equations, exploring sliders and checking math visually.",
 };
 registerLocale("enus", L);

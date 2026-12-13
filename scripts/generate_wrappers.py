@@ -640,6 +640,7 @@ WRAPPERS = [
   { "name": "Parliamentlive.tv", "url": "https://parliamentlive.tv", "keyify_name": "parliamentlive" },
   { "name": "SRN News", "url": "https://srnnews.com" },
   { "name": "Bluewin", "url": "https://www.bluewin.ch" },
+  { "name": "Desmos Calculator", "url": "https://www.desmos.com/calculator", "keyify_name": "desmos" },
 
 #  { "name" : "Proxy SwitchyOmega (V3)", "url": "extension://fnbemgdobbciiofjfaoaajboakejkdbo/options.html", "keyify_name": "proxyswitchyomegav3" , "apptype": "extension" },
 ]
