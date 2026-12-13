@@ -424,12 +424,10 @@ export const categories = [
         name: "SilveOS",
         nameKey: "silveos_name",
         descriptionKey: "silveos_desc",
-        icon: "icons/wrappers/silveos.webp",
+        icon: "icons/pwa/silveos.webp",
         hide: true,
-        url2: "../wrappers/silveos",
-        apptype2: "wrapper",
         url: "https://silveos.com",
-        manifestUrl2: "../wrappers/silveos/manifest.json"
+        manifestUrl: "https://silveos.com/manifest.webmanifest"
       },
     ]
   },
@@ -6184,11 +6182,9 @@ export const categories = [
         name: "52Cards.app",
         nameKey: "cards52_name",
         descriptionKey: "cards52_desc",
-        icon: "icons/wrappers/52cards.webp",
-        url2: "../wrappers/52cards",
-        apptype2: "wrapper",
+        icon: "icons/pwa/52cards.webp",
         url: "https://52cards.app",
-        manifestUrl2: "../wrappers/52cards/manifest.json"
+        manifestUrl: "https://52cards.app/manifest.webmanifest"
       },
     ]
   },

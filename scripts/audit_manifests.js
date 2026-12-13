@@ -50,7 +50,7 @@ function looksLikeGate(text, ctype) {
 }
 
 async function audit(app, manifestUrl) {
-	const result = { app: app.name, url: manifestUrl, problems: [], skipped: null };
+	const result = { app: app.name, url: manifestUrl, problems: [], notes: [], skipped: null };
 	let res;
 	try {
 		res = await fetch(manifestUrl, {
@@ -95,14 +95,20 @@ async function audit(app, manifestUrl) {
 		result.skipped = `challenge/gate page served instead of the manifest (unverifiable)`;
 		return result;
 	}
-	if (!/json/i.test(ctype)) result.problems.push(`Content-Type is not JSON (${ctype || 'none'})`);
 
 	let m;
 	try {
 		m = JSON.parse(text);
 	} catch (e) {
+		// A mislabelled manifest is only a problem if its body is not JSON
+		// either: browsers parse the body and ignore the content type, so a
+		// valid JSON document served as text/plain still installs.
+		if (!/json/i.test(ctype)) result.problems.push(`Content-Type is not JSON (${ctype || 'none'})`);
 		result.problems.push(`invalid JSON: ${e.message}`);
 		return result;
+	}
+	if (!/json/i.test(ctype)) {
+		result.notes.push(`Content-Type is not JSON (${ctype || 'none'}) but the body parses as JSON`);
 	}
 	if (typeof m.name !== 'string' || !m.name.trim()) result.problems.push('missing name');
 	if (typeof m.short_name !== 'string' || !m.short_name.trim()) result.problems.push('missing short_name');
@@ -163,6 +169,8 @@ async function main() {
 		if (r.problems.length) {
 			failed++;
 			console.log(`FAIL  ${r.app} (${r.url}): ${r.problems.join('; ')}`);
+		} else if (r.notes && r.notes.length) {
+			console.log(`warn  ${r.app} (${r.url}): ${r.notes.join('; ')}`);
 		}
 	}
 	console.log(`manifest audit: ${results.length - failed - skipped} ok, ${skipped} unverifiable, ${failed} failed`);
