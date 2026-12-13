@@ -490,7 +490,7 @@ export const categories = [
 
       },
       {
-        name: "Σπιτοθήκη — Το σπίτι σε τάξη",
+        name: "Spitothiki (Σπιτοθήκη)",
         nameKey: "spitothiki_name",
         descriptionKey: "spitothiki_desc",
         icon: "icons/pwa/spitothiki.webp",
@@ -602,7 +602,7 @@ export const categories = [
 
       },
       {
-        name: "ویهان پمپ تبریز",
+        name: "Vihan Pump Tabriz (ویهان پمپ تبریز)",
         nameKey: "wyhn_pmp_tbryz_name",
         descriptionKey: "wyhn_pmp_tbryz_desc",
         icon: "icons/pwa/wyhn_pmp_tbryz.webp",
@@ -840,7 +840,7 @@ export const categories = [
 
       },
       {
-        name: "قبلها | مواعيد التجديد",
+        name: "Qablaha (قبلها)",
         nameKey: "qblh_name",
         descriptionKey: "qblh_desc",
         icon: "icons/pwa/qblh.webp",
@@ -869,7 +869,7 @@ export const categories = [
 
       },
       {
-        name: "مزرعة دواجن - أدوات لمحل الفراخ والبيض: أسعار البورصة اليومية وتكلفة الذبح وسجل النفوق.",
+        name: "Poultry Farm (مزرعة دواجن)",
         nameKey: "dwjny_name",
         descriptionKey: "dwjny_desc",
         icon: "icons/pwa/dwjny.webp",
@@ -937,7 +937,7 @@ export const categories = [
 
       },
       {
-        name: "TimePin · 时光扣",
+        name: "TimePin",
         nameKey: "shi_guang_kou_timepin_name",
         descriptionKey: "shi_guang_kou_timepin_desc",
         icon: "icons/pwa/shi_guang_kou_timepin.webp",
@@ -1006,7 +1006,7 @@ export const categories = [
 
       },
       {
-        name: "محل خضار - أدوات لمحل الخضار والفاكهة: تسعير الصناديق وحساب الهالك وطلبية اليوم.",
+        name: "Greengrocer (محل خضار)",
         nameKey: "khdry_name",
         descriptionKey: "khdry_desc",
         icon: "icons/pwa/khdry.webp",
@@ -1017,7 +1017,7 @@ export const categories = [
 
       },
       {
-        name: "صاغة - أدوات لمحلات الذهب والمجوهرات: مصنعية وجرد وفواتير بالجرام.",
+        name: "Goldsmiths (صاغة)",
         nameKey: "sy_gy_name",
         descriptionKey: "sy_gy_desc",
         icon: "icons/pwa/sy_gy.webp",
@@ -1028,7 +1028,7 @@ export const categories = [
 
       },
       {
-        name: "مشغولات يدوية - أدوات لصناع المنتجات اليدوية: تسعير وطلبيات وخامات وبازارات.",
+        name: "Handicrafts (مشغولات يدوية)",
         nameKey: "mshgwlty_name",
         descriptionKey: "mshgwlty_desc",
         icon: "icons/pwa/mshgwlty.webp",
@@ -1050,7 +1050,7 @@ export const categories = [
 
       },
       {
-        name: "حساب الزرع - حاسبات وسجلات للمزارع والمربّي بالعربي، مجانًا",
+        name: "Crop Calculator (حساب الزرع)",
         nameKey: "mzraaty_name",
         descriptionKey: "mzraaty_desc",
         icon: "icons/pwa/mzraaty.webp",
@@ -1179,7 +1179,7 @@ export const categories = [
 
       },
       {
-        name: "دفتر الهدايا والنقوط | Gift Ledger",
+        name: "Gift Ledger (دفتر الهدايا والنقوط)",
         nameKey: "dftr_lhdy_wlnqwt_name",
         descriptionKey: "dftr_lhdy_wlnqwt_desc",
         icon: "icons/pwa/dftr_lhdy_wlnqwt.webp",
@@ -1226,7 +1226,7 @@ export const categories = [
 
       },
       {
-        name: "جزارة - أدوات للجزار ومحل اللحوم: صافي الذبيحة وتسعير الكيلو وسجلات التوريد.",
+        name: "Butchery (جزارة)",
         nameKey: "jzrty_name",
         descriptionKey: "jzrty_desc",
         icon: "icons/pwa/jzrty.webp",
@@ -1237,7 +1237,7 @@ export const categories = [
 
       },
       {
-        name: "عطور - أدوات لمحلات العطور والتركيب: تسعير وتركيبات وخامات وسجلات.",
+        name: "Perfumes (عطور)",
         nameKey: "aatwry_name",
         descriptionKey: "aatwry_desc",
         icon: "icons/pwa/aatwry.webp",
@@ -1248,7 +1248,7 @@ export const categories = [
 
       },
       {
-        name: "مطبعة - أدوات للمطبعة والمكتبة: تسعير الطباعة والتجليد والطلبيات.",
+        name: "Print Shop (مطبعة)",
         nameKey: "mtbaaty_name",
         descriptionKey: "mtbaaty_desc",
         icon: "icons/pwa/mtbaaty.webp",
@@ -1268,7 +1268,7 @@ export const categories = [
 
       },
       {
-        name: "بيت وأولاد - حسابات وجداول الأسرة المصرية بالعربي",
+        name: "Home and Kids (بيت وأولاد)",
         nameKey: "srty_name",
         descriptionKey: "srty_desc",
         icon: "icons/pwa/srty.webp",
@@ -1516,7 +1516,7 @@ export const categories = [
 
       },
       {
-        name: "TalabDesk | سجلّ العروض",
+        name: "TalabDesk",
         nameKey: "talabdesk_name",
         descriptionKey: "talabdesk_desc",
         icon: "icons/pwa/talabdesk.webp",
@@ -1648,7 +1648,7 @@ export const categories = [
 
       },
       {
-        name: "تموين - أدوات لتموين المطاعم والفنادق: تسعير الطلبيات وسجلات التوريدات والتحصيل.",
+        name: "Catering Supply (تموين)",
         nameKey: "tmwynty_name",
         descriptionKey: "tmwynty_desc",
         icon: "icons/pwa/tmwynty.webp",
@@ -1659,7 +1659,7 @@ export const categories = [
 
       },
       {
-        name: "تأهيل وعلاج - أدوات لمركز العلاج الطبيعي: تسعير الجلسات والباقات وسجلات المرضى والأجهزة.",
+        name: "Rehab and Therapy (تأهيل وعلاج)",
         nameKey: "aaljy_name",
         descriptionKey: "aaljy_desc",
         icon: "icons/pwa/aaljy.webp",
@@ -1670,7 +1670,7 @@ export const categories = [
 
       },
       {
-        name: "كاوتش - أدوات لمحل الكاوتش والبطاريات: التسعير والترصيص وسجلات الضمانات والمقاسات.",
+        name: "Tyre Shop (كاوتش)",
         nameKey: "kwtshy_name",
         descriptionKey: "kwtshy_desc",
         icon: "icons/pwa/kwtshy.webp",
@@ -1681,7 +1681,7 @@ export const categories = [
 
       },
       {
-        name: "ديكور - أدوات لمهندس الديكور والتشطيب: مقايسات ومراحل وسجلات ونماذج.",
+        name: "Interior Design (ديكور)",
         nameKey: "dykwry_name",
         descriptionKey: "dykwry_desc",
         icon: "icons/pwa/dykwry.webp",
@@ -1692,7 +1692,7 @@ export const categories = [
 
       },
       {
-        name: "هممنا - أدوات لخدمات ذوي الإعاقة: أوراق وحقوق ومواعيد وقوائم استرشادية.",
+        name: "Himamna (هممنا)",
         nameKey: "hmmn_name",
         descriptionKey: "hmmn_desc",
         icon: "icons/pwa/hmmn.webp",
@@ -1703,7 +1703,7 @@ export const categories = [
 
       },
       {
-        name: "ملعبنا - أدوات لأصحاب ملاعب الكرة: حجوزات وأسعار وبطولات وسجلات.",
+        name: "Our Pitch (ملعبنا)",
         nameKey: "mlaabn_name",
         descriptionKey: "mlaabn_desc",
         icon: "icons/pwa/mlaabn.webp",
@@ -1714,7 +1714,7 @@ export const categories = [
 
       },
       {
-        name: "صيانة - أدوات لفني صيانة الأجهزة المنزلية: زيارات وقطع غيار وضمانات.",
+        name: "Maintenance (صيانة)",
         nameKey: "synty_name",
         descriptionKey: "synty_desc",
         icon: "icons/pwa/synty.webp",
@@ -1725,7 +1725,7 @@ export const categories = [
 
       },
       {
-        name: "غسيل عربيات - أدوات لمغسلة العربيات: أسعار وباقات واشتراكات وسجلات.",
+        name: "Car Wash (غسيل عربيات)",
         nameKey: "gsyly_name",
         descriptionKey: "gsyly_desc",
         icon: "icons/pwa/gsyly.webp",
@@ -1736,7 +1736,7 @@ export const categories = [
 
       },
       {
-        name: "معمل تحاليل - أدوات لمعامل التحاليل: تسعير وعينات وكيتات وسجلات.",
+        name: "Medical Lab (معمل تحاليل)",
         nameKey: "maamly_name",
         descriptionKey: "maamly_desc",
         icon: "icons/pwa/maamly.webp",
@@ -1747,7 +1747,7 @@ export const categories = [
 
       },
       {
-        name: "عمارتنا - أدوات لاتحاد الشاغلين وإدارة العمارة: حصص ومصاريف وسجلات ونماذج.",
+        name: "Our Building (عمارتنا)",
         nameKey: "aamrtn_name",
         descriptionKey: "aamrtn_desc",
         icon: "icons/pwa/aamrtn.webp",
@@ -1758,7 +1758,7 @@ export const categories = [
 
       },
       {
-        name: "معرض سيارات - أدوات لمعارض السيارات: تسعير وتجهيز وسجلات بيع.",
+        name: "Car Showroom (معرض سيارات)",
         nameKey: "maardy_name",
         descriptionKey: "maardy_desc",
         icon: "icons/pwa/maardy.webp",
@@ -1769,7 +1769,7 @@ export const categories = [
 
       },
       {
-        name: "عمل خير - أدوات للجمعيات الخيرية: كفالات وحالات ومتطوعين وسجلات.",
+        name: "Charity Work (عمل خير)",
         nameKey: "khyrty_name",
         descriptionKey: "khyrty_desc",
         icon: "icons/pwa/khyrty.webp",
@@ -1780,7 +1780,7 @@ export const categories = [
 
       },
       {
-        name: "روتيني - أدوات للعادات اليومية: مؤقتات وقوائم وسجلات بسيطة.",
+        name: "My Routine (روتيني)",
         nameKey: "rwtyny_name",
         descriptionKey: "rwtyny_desc",
         icon: "icons/pwa/rwtyny.webp",
@@ -1791,7 +1791,7 @@ export const categories = [
 
       },
       {
-        name: "خياطتي - أدوات للترزي والمشغل: تسعير التفصيل وأمتار القماش ومتابعة الطلبيات.",
+        name: "My Tailoring (خياطتي)",
         nameKey: "khytty_name",
         descriptionKey: "khytty_desc",
         icon: "icons/pwa/khytty.webp",
@@ -1802,7 +1802,7 @@ export const categories = [
 
       },
       {
-        name: "رعاية الحيوان - أدوات للحيوانات الأليفة: أكل وتكلفة وتطعيمات وسجلات.",
+        name: "Animal Care (رعاية الحيوان)",
         nameKey: "hywny_name",
         descriptionKey: "hywny_desc",
         icon: "icons/pwa/hywny.webp",
@@ -1813,7 +1813,7 @@ export const categories = [
 
       },
       {
-        name: "خدماتي - أدوات تنظم لك مصالحك الحكومية: أوراق وخطوات وحاسبات رسوم بأرقامك.",
+        name: "My Services (خدماتي)",
         nameKey: "khdmty_name",
         descriptionKey: "khdmty_desc",
         icon: "icons/pwa/khdmty.webp",
@@ -1824,7 +1824,7 @@ export const categories = [
 
       },
       {
-        name: "نباتات الزينة - أدوات لزراعة البيت والبلكونة: أصص وتربة وسماد وتقويم.",
+        name: "Ornamental Plants (نباتات الزينة)",
         nameKey: "nbtty_name",
         descriptionKey: "nbtty_desc",
         icon: "icons/pwa/nbtty.webp",
@@ -1835,7 +1835,7 @@ export const categories = [
 
       },
       {
-        name: "مصنع - أدوات للمصنع الصغير: تكلفة الوحدة والطاقة الإنتاجية وأوامر التشغيل.",
+        name: "Small Factory (مصنع)",
         nameKey: "msnaay_name",
         descriptionKey: "msnaay_desc",
         icon: "icons/pwa/msnaay.webp",
@@ -1846,7 +1846,7 @@ export const categories = [
 
       },
       {
-        name: "محل موبايلات - أدوات لمحل الموبايلات والصيانة: أرباح وصيانة وضمانات وسجلات.",
+        name: "Mobile Shop (محل موبايلات)",
         nameKey: "mwbyly_name",
         descriptionKey: "mwbyly_desc",
         icon: "icons/pwa/mwbyly.webp",
@@ -1857,7 +1857,7 @@ export const categories = [
 
       },
       {
-        name: "مغسلة - أدوات للمغسلة: تسعير الغسيل والكي وطلبيات واستلام وتسليم.",
+        name: "Laundry (مغسلة)",
         nameKey: "mgslty_name",
         descriptionKey: "mgslty_desc",
         icon: "icons/pwa/mgslty.webp",
@@ -1868,7 +1868,7 @@ export const categories = [
 
       },
       {
-        name: "مخبز - أدوات للمخبز: تكلفة الرغيف والدقيق والورديات والسجلات.",
+        name: "Bakery (مخبز)",
         nameKey: "mkhbzy_name",
         descriptionKey: "mkhbzy_desc",
         icon: "icons/pwa/mkhbzy.webp",
@@ -1879,7 +1879,7 @@ export const categories = [
 
       },
       {
-        name: "محل حلويات - أدوات لمحل الحلويات: تسعير وطلبيات مناسبات وسجلات.",
+        name: "Sweet Shop (محل حلويات)",
         nameKey: "hlwny_name",
         descriptionKey: "hlwny_desc",
         icon: "icons/pwa/hlwny.webp",
@@ -1890,7 +1890,7 @@ export const categories = [
 
       },
       {
-        name: "صالون - أدوات للصالون: تسعير وحجوزات وسجلات عملاء وعمولات.",
+        name: "Salon (صالون)",
         nameKey: "slwny_name",
         descriptionKey: "slwny_desc",
         icon: "icons/pwa/slwny.webp",
@@ -1901,7 +1901,7 @@ export const categories = [
 
       },
       {
-        name: "عيادة بيطرية - أدوات للدكتور البيطري: جرعات وتكاليف ومواعيد تحصين وسجلات.",
+        name: "Veterinary Clinic (عيادة بيطرية)",
         nameKey: "bytry_name",
         descriptionKey: "bytry_desc",
         icon: "icons/pwa/bytry.webp",
@@ -1912,7 +1912,7 @@ export const categories = [
 
       },
       {
-        name: "إدارة العيادة - أدوات لصاحب العيادة: أسعار وتكاليف ومواعيد وسجلات ونماذج.",
+        name: "Clinic Management (إدارة العيادة)",
         nameKey: "aaydty_name",
         descriptionKey: "aaydty_desc",
         icon: "icons/pwa/aaydty.webp",
@@ -2032,7 +2032,7 @@ export const categories = [
 
       },
       {
-        name: "PDFHANA 무료 PDF 도구",
+        name: "PDFHANA Free PDF Tools (PDFHANA 무료 PDF 도구)",
         nameKey: "pdfhana_muryo_pdf_dogu_name",
         descriptionKey: "pdfhana_muryo_pdf_dogu_desc",
         icon: "icons/pwa/pdfhana_muryo_pdf_dogu.webp",
@@ -2501,7 +2501,7 @@ export const categories = [
 
       },
       {
-        name: "توريدات - أدوات لتاجر مواد البناء: تسعير الأصناف وسجلات العملاء والتوريدات.",
+        name: "Building Materials (توريدات)",
         nameKey: "twrydty_name",
         descriptionKey: "twrydty_desc",
         icon: "icons/pwa/twrydty.webp",
@@ -2512,7 +2512,7 @@ export const categories = [
 
       },
       {
-        name: "مركز تدريب - أدوات لمركز التدريب المهني: تسعير الكورسات وسجلات المتدربين والمدربين.",
+        name: "Training Centre (مركز تدريب)",
         nameKey: "tdryby_name",
         descriptionKey: "tdryby_desc",
         icon: "icons/pwa/tdryby.webp",
@@ -2523,7 +2523,7 @@ export const categories = [
 
       },
       {
-        name: "ورد وزهور - أدوات لمحل الزهور: تسعير الباقات وحجوزات المناسبات وسجلات الورد والموردين.",
+        name: "Flowers (ورد وزهور)",
         nameKey: "zhwry_name",
         descriptionKey: "zhwry_desc",
         icon: "icons/pwa/zhwry.webp",
@@ -2534,7 +2534,7 @@ export const categories = [
 
       },
       {
-        name: "نحل - أدوات لتربية النحل: تكلفة الخلايا ومواسم الجمع وسجلات العسل والملكات.",
+        name: "Beekeeping (نحل)",
         nameKey: "nhly_name",
         descriptionKey: "nhly_desc",
         icon: "icons/pwa/nhly.webp",
@@ -2545,7 +2545,7 @@ export const categories = [
 
       },
       {
-        name: "مركز تخاطب - أدوات لمركز التخاطب وتنمية المهارات: الجلسات والباقات وسجلات الأطفال والتقارير.",
+        name: "Speech Therapy Centre (مركز تخاطب)",
         nameKey: "tkhtby_name",
         descriptionKey: "tkhtby_desc",
         icon: "icons/pwa/tkhtby.webp",
@@ -2556,7 +2556,7 @@ export const categories = [
 
       },
       {
-        name: "مدرسة سواقة - أدوات لمدرسة تعليم القيادة: تسعير الباقات وجداول الحصص وسجلات المتدربين.",
+        name: "Driving School (مدرسة سواقة)",
         nameKey: "swqty_name",
         descriptionKey: "swqty_desc",
         icon: "icons/pwa/swqty.webp",
@@ -2567,7 +2567,7 @@ export const categories = [
 
       },
       {
-        name: "مكتب هندسة - أدوات للمكتب الهندسي: أتعاب التصميم والإشراف ومتابعة المشاريع واللوحات.",
+        name: "Engineering Office (مكتب هندسة)",
         nameKey: "mhndsy_name",
         descriptionKey: "mhndsy_desc",
         icon: "icons/pwa/mhndsy.webp",
@@ -2578,7 +2578,7 @@ export const categories = [
 
       },
       {
-        name: "نظارات - أدوات لمحل النظارات: تسعير العدسات والإطارات وسجلات القياسات والطلبيات.",
+        name: "Optician (نظارات)",
         nameKey: "nzrty_name",
         descriptionKey: "nzrty_desc",
         icon: "icons/pwa/nzrty.webp",
@@ -2589,7 +2589,7 @@ export const categories = [
 
       },
       {
-        name: "محطة بنزين - أدوات لمحطة الوقود: فروق التانكات والعدادات ومبيعات الورديات.",
+        name: "Petrol Station (محطة بنزين)",
         nameKey: "bnzynty_name",
         descriptionKey: "bnzynty_desc",
         icon: "icons/pwa/bnzynty.webp",
@@ -2600,7 +2600,7 @@ export const categories = [
 
       },
       {
-        name: "مشاوير - أدوات لسائقي تطبيقات النقل: ربح الرحلة والساعة وسجلات يومية.",
+        name: "Rides (مشاوير)",
         nameKey: "mshwyry_name",
         descriptionKey: "mshwyry_desc",
         icon: "icons/pwa/mshwyry.webp",
@@ -2611,7 +2611,7 @@ export const categories = [
 
       },
       {
-        name: "مقاولاتي",
+        name: "My Contracting (مقاولاتي)",
         nameKey: "mqwlty_name",
         descriptionKey: "mqwlty_desc",
         icon: "icons/wrappers/mqwlty.webp",
@@ -2621,7 +2621,7 @@ export const categories = [
         manifestUrl2: "../wrappers/mqwlty/manifest.json"
       },
       {
-        name: "استيراد - أدوات للاستيراد والتخليص: تقدير التكلفة ومتابعة الشحنات والمستندات.",
+        name: "Import (استيراد)",
         nameKey: "styrdy_name",
         descriptionKey: "styrdy_desc",
         icon: "icons/pwa/styrdy.webp",
@@ -2632,7 +2632,7 @@ export const categories = [
 
       },
       {
-        name: "إدارة الإيجارات - أدوات للمالك: تحصيل الإيجارات وعقود ومصاريف الوحدات.",
+        name: "Rental Management (إدارة الإيجارات)",
         nameKey: "yjry_name",
         descriptionKey: "yjry_desc",
         icon: "icons/pwa/yjry.webp",
@@ -2643,7 +2643,7 @@ export const categories = [
 
       },
       {
-        name: "شركة نقل - أدوات للنقل والشاحنات: تكلفة الرحلة وتسعير ومتابعة العربيات.",
+        name: "Transport Company (شركة نقل)",
         nameKey: "nqly_name",
         descriptionKey: "nqly_desc",
         icon: "icons/pwa/nqly.webp",
@@ -2654,7 +2654,7 @@ export const categories = [
 
       },
       {
-        name: "مندوب مبيعات - أدوات لمندوب المبيعات والتحصيل: خط سير وعمولات وفواتير.",
+        name: "Sales Rep (مندوب مبيعات)",
         nameKey: "mndwby_name",
         descriptionKey: "mndwby_desc",
         icon: "icons/pwa/mndwby.webp",
@@ -2665,7 +2665,7 @@ export const categories = [
 
       },
       {
-        name: "شركة نظافة - أدوات لشركة النظافة: تسعير العقود والعمال والخامات والمتابعة.",
+        name: "Cleaning Company (شركة نظافة)",
         nameKey: "nzfty_name",
         descriptionKey: "nzfty_desc",
         icon: "icons/pwa/nzfty.webp",
@@ -2676,7 +2676,7 @@ export const categories = [
 
       },
       {
-        name: "أكاديمية رياضة - أدوات للأكاديمية الرياضية: اشتراكات وحضور وتقييم وبطولات.",
+        name: "Sports Academy (أكاديمية رياضة)",
         nameKey: "kdymyty_name",
         descriptionKey: "kdymyty_desc",
         icon: "icons/pwa/kdymyty.webp",
@@ -2687,7 +2687,7 @@ export const categories = [
 
       },
       {
-        name: "إدارة المخزون - حسابات وخطابات الشغل بالعربي",
+        name: "Inventory Management (إدارة المخزون)",
         nameKey: "shgly_name",
         descriptionKey: "shgly_desc",
         icon: "icons/pwa/shgly.webp",
@@ -2698,7 +2698,7 @@ export const categories = [
 
       },
       {
-        name: "معاملات حكومية - معاملات السيارات والعقارات والتجارة بالعربي، خطوة بخطوة.",
+        name: "Government Transactions (معاملات حكومية)",
         nameKey: "maamlty_name",
         descriptionKey: "maamlty_desc",
         icon: "icons/pwa/maamlty.webp",
@@ -2709,7 +2709,7 @@ export const categories = [
 
       },
       {
-        name: "نماذج قانونية - نماذج وأدوات قانونية يومية مبسطة",
+        name: "Legal Templates (نماذج قانونية)",
         nameKey: "mhmy_name",
         descriptionKey: "mhmy_desc",
         icon: "icons/pwa/mhmy.webp",
@@ -2720,7 +2720,7 @@ export const categories = [
 
       },
       {
-        name: "تاجر أونلاين - أدوات البيع أونلاين بالعربي، مجانًا",
+        name: "Online Seller (تاجر أونلاين)",
         nameKey: "byaay_name",
         descriptionKey: "byaay_desc",
         icon: "icons/pwa/byaay.webp",
@@ -2851,7 +2851,7 @@ export const categories = [
 
       },
       {
-        name: "ПДФ вместе — объединить PDF",
+        name: "PDF Together (ПДФ вместе)",
         nameKey: "pdfka_name",
         descriptionKey: "pdfka_desc",
         icon: "icons/pwa/pdfka.webp",
@@ -2944,7 +2944,7 @@ export const categories = [
 
       },
       {
-        name: "ストッカ",
+        name: "Stokka (ストッカ)",
         nameKey: "sutotuka_name",
         descriptionKey: "sutotuka_desc",
         icon: "icons/pwa/sutotuka.webp",
@@ -3139,7 +3139,7 @@ export const categories = [
 
       },
       {
-        name: "Clipboard Share - 온라인 클립보드",
+        name: "Clipboard Share",
         nameKey: "clipboard_share_name",
         descriptionKey: "clipboard_share_desc",
         icon: "icons/pwa/clipboard_share.webp",
@@ -3506,7 +3506,7 @@ export const categories = [
 
       },
       {
-        name: "个人工作台 · Kinetic Life OS",
+        name: "Personal Workspace (个人工作台)",
         nameKey: "ge_ren_gong_zuo_tai_kinetic_life_os_name",
         descriptionKey: "ge_ren_gong_zuo_tai_kinetic_life_os_desc",
         icon: "icons/pwa/ge_ren_gong_zuo_tai_kinetic_life_os.webp",
@@ -3797,7 +3797,7 @@ export const categories = [
 
       },
       {
-        name: "ضغط - أدوات مجانية بالعربي",
+        name: "Compress (ضغط)",
         nameKey: "dgt_name",
         descriptionKey: "dgt_desc",
         icon: "icons/pwa/dgt.webp",
@@ -3808,7 +3808,7 @@ export const categories = [
 
       },
       {
-        name: "محل دراجات - أدوات لمحل العجل: تسعير العجل والإصلاحات وسجلات المخزون والعملاء.",
+        name: "Bike Shop (محل دراجات)",
         nameKey: "aajlty_name",
         descriptionKey: "aajlty_desc",
         icon: "icons/pwa/aajlty.webp",
@@ -3819,7 +3819,7 @@ export const categories = [
 
       },
       {
-        name: "محل رياضة - أدوات لمحل المستلزمات الرياضية: تسعير الأصناف وسجلات الأجهزة والمبيعات.",
+        name: "Sports Shop (محل رياضة)",
         nameKey: "sbwrty_name",
         descriptionKey: "sbwrty_desc",
         icon: "icons/pwa/sbwrty.webp",
@@ -3830,7 +3830,7 @@ export const categories = [
 
       },
       {
-        name: "أقمشة - أدوات لمحل الأقمشة: تسعير المتر وسجلات الأنواع والعملاء والطلبيات.",
+        name: "Fabric Shop (أقمشة)",
         nameKey: "qmshy_name",
         descriptionKey: "qmshy_desc",
         icon: "icons/pwa/qmshy.webp",
@@ -3841,7 +3841,7 @@ export const categories = [
 
       },
       {
-        name: "مستلزمات طبية - أدوات لمحل المستلزمات الطبية: تسعير الأصناف وسجلات المخزون والعملاء.",
+        name: "Medical Supplies (مستلزمات طبية)",
         nameKey: "mstlzmty_name",
         descriptionKey: "mstlzmty_desc",
         icon: "icons/pwa/mstlzmty.webp",
@@ -3852,7 +3852,7 @@ export const categories = [
 
       },
       {
-        name: "محل إكسسوار - أدوات لمحل الإكسسوارات: تسعير القطع وسجلات الأصناف والموردين والمبيعات.",
+        name: "Accessories Shop (محل إكسسوار)",
         nameKey: "ksswry_name",
         descriptionKey: "ksswry_desc",
         icon: "icons/pwa/ksswry.webp",
@@ -3863,7 +3863,7 @@ export const categories = [
 
       },
       {
-        name: "تصدير - أدوات لمكتب التصدير: تكلفة الشحنة وسجلات العملاء والشحنات والمستندات.",
+        name: "Export Office (تصدير)",
         nameKey: "tsdyry_name",
         descriptionKey: "tsdyry_desc",
         icon: "icons/pwa/tsdyry.webp",
@@ -3874,7 +3874,7 @@ export const categories = [
 
       },
       {
-        name: "سكن طلبة - أدوات لسكن الطلبة والمغتربين: تسعير الغرف وسجلات النزلاء والتحصيل.",
+        name: "Student Housing (سكن طلبة)",
         nameKey: "skny_name",
         descriptionKey: "skny_desc",
         icon: "icons/pwa/skny.webp",
@@ -3885,7 +3885,7 @@ export const categories = [
 
       },
       {
-        name: "نادينا - أدوات للنادي الاجتماعي الصغير: الاشتراكات والأنشطة وسجلات الأعضاء والملاعب.",
+        name: "Our Club (نادينا)",
         nameKey: "ndyn_name",
         descriptionKey: "ndyn_desc",
         icon: "icons/pwa/ndyn.webp",
@@ -3896,7 +3896,7 @@ export const categories = [
 
       },
       {
-        name: "رحلات صيد - أدوات لصيد السمك كهواية: تكلفة الرحلات وسجلات الصيد والأماكن والمعدات.",
+        name: "Fishing Trips (رحلات صيد)",
         nameKey: "sydy_name",
         descriptionKey: "sydy_desc",
         icon: "icons/pwa/sydy.webp",
@@ -3907,7 +3907,7 @@ export const categories = [
 
       },
       {
-        name: "مؤتمرات - أدوات لتنظيم المؤتمرات والمعارض: تكلفة الفعاليات وسجلات الرعاة والحضور.",
+        name: "Conferences (مؤتمرات)",
         nameKey: "mw_tmrty_name",
         descriptionKey: "mw_tmrty_desc",
         icon: "icons/pwa/mw_tmrty.webp",
@@ -3918,7 +3918,7 @@ export const categories = [
 
       },
       {
-        name: "محل دهانات - أدوات لمحل البويات: تسعير الدهانات وحساب الكميات وسجلات الألوان والعملاء.",
+        name: "Paint Shop (محل دهانات)",
         nameKey: "bwyty_name",
         descriptionKey: "bwyty_desc",
         icon: "icons/pwa/bwyty.webp",
@@ -3929,7 +3929,7 @@ export const categories = [
 
       },
       {
-        name: "رخام - أدوات لمحل الرخام والسيراميك: تسعير المتر وسجلات المقاسات والتركيبات.",
+        name: "Marble (رخام)",
         nameKey: "rkhmy_name",
         descriptionKey: "rkhmy_desc",
         icon: "icons/pwa/rkhmy.webp",
@@ -3940,7 +3940,7 @@ export const categories = [
 
       },
       {
-        name: "ساعات - أدوات لمحل الساعات: تسعير الساعات والبطاريات وسجلات الصيانة والمبيعات.",
+        name: "Watches (ساعات)",
         nameKey: "saaty_name",
         descriptionKey: "saaty_desc",
         icon: "icons/pwa/saaty.webp",
@@ -3951,7 +3951,7 @@ export const categories = [
 
       },
       {
-        name: "ألوميتال - أدوات لورشة الألوميتال: تسعير الشبابيك بالمتر وسجلات الطلبيات والتركيبات.",
+        name: "Alumetal (ألوميتال)",
         nameKey: "lwmytly_name",
         descriptionKey: "lwmytly_desc",
         icon: "icons/pwa/lwmytly.webp",
@@ -3962,7 +3962,7 @@ export const categories = [
 
       },
       {
-        name: "مفروشات - أدوات لمحل السجاد والمفروشات: تسعير القطع وسجلات المخزون والطلبيات.",
+        name: "Furnishings (مفروشات)",
         nameKey: "mfrwshty_name",
         descriptionKey: "mfrwshty_desc",
         icon: "icons/pwa/mfrwshty.webp",
@@ -3973,7 +3973,7 @@ export const categories = [
 
       },
       {
-        name: "مركز زيوت - أدوات لمركز تغيير الزيت: تسعير الخدمة وسجلات العربيات والفلاتر والمخزون.",
+        name: "Oil Center (مركز زيوت)",
         nameKey: "zyty_name",
         descriptionKey: "zyty_desc",
         icon: "icons/pwa/zyty.webp",
@@ -3984,7 +3984,7 @@ export const categories = [
 
       },
       {
-        name: "تأجير سيارات - أدوات لتأجير السيارات: تسعير اليومية والعقود وسجلات العربيات والعملاء.",
+        name: "Car Rental (تأجير سيارات)",
         nameKey: "t_jyry_name",
         descriptionKey: "t_jyry_desc",
         icon: "icons/pwa/t_jyry.webp",
@@ -3995,7 +3995,7 @@ export const categories = [
 
       },
       {
-        name: "جراج - أدوات للجراج: تسعير الانتظار والاشتراكات وسجلات السيارات والعمال.",
+        name: "Garage (جراج)",
         nameKey: "jrjy_name",
         descriptionKey: "jrjy_desc",
         icon: "icons/pwa/jrjy.webp",
@@ -4006,7 +4006,7 @@ export const categories = [
 
       },
       {
-        name: "شركة أتوبيسات - أدوات لأتوبيسات المدارس: تسعير الاشتراكات ومتابعة الخطوط والطلبة والصيانة.",
+        name: "Bus Company (شركة أتوبيسات)",
         nameKey: "twbysy_name",
         descriptionKey: "twbysy_desc",
         icon: "icons/pwa/twbysy.webp",
@@ -4017,7 +4017,7 @@ export const categories = [
 
       },
       {
-        name: "ليموزين - أدوات لليموزين ونقل المطار: تسعير الرحلات وسجلات العربيات والسواقين والحجوزات.",
+        name: "Limousine (ليموزين)",
         nameKey: "lymwzyny_name",
         descriptionKey: "lymwzyny_desc",
         icon: "icons/pwa/lymwzyny.webp",
@@ -4028,7 +4028,7 @@ export const categories = [
 
       },
       {
-        name: "بيت الحيوان - أدوات لمحل الحيوانات الأليفة: التسعير والتطعيمات وسجلات الحيوانات والمبيعات.",
+        name: "Pet House (بيت الحيوان)",
         nameKey: "lyfy_name",
         descriptionKey: "lyfy_desc",
         icon: "icons/pwa/lyfy.webp",
@@ -4039,7 +4039,7 @@ export const categories = [
 
       },
       {
-        name: "مشتل - أدوات للمشتل: تسعير الشتلات وجداول الري وسجلات النباتات والعملاء.",
+        name: "Plant Nursery (مشتل)",
         nameKey: "mshtly_name",
         descriptionKey: "mshtly_desc",
         icon: "icons/pwa/mshtly.webp",
@@ -4050,7 +4050,7 @@ export const categories = [
 
       },
       {
-        name: "سمك - أدوات لمحل الأسماك: التسعير من البورصة وسجلات التوريد والمبيعات اليومية.",
+        name: "Fish Shop (سمك)",
         nameKey: "smkty_name",
         descriptionKey: "smkty_desc",
         icon: "icons/pwa/smkty.webp",
@@ -4061,7 +4061,7 @@ export const categories = [
 
       },
       {
-        name: "محمصة - أدوات للمحمصة: تكلفة التحميص وتسعير البن وسجلات الدفعات والخلطات.",
+        name: "Roastery (محمصة)",
         nameKey: "mhmsty_name",
         descriptionKey: "mhmsty_desc",
         icon: "icons/pwa/mhmsty.webp",
@@ -4072,7 +4072,7 @@ export const categories = [
 
       },
       {
-        name: "تجارة الجملة - أدوات لمخزن الجملة: تسعير الكراتين وطلبيات التجار وسجلات الأصناف والآجل.",
+        name: "Wholesale (تجارة الجملة)",
         nameKey: "jmlty_name",
         descriptionKey: "jmlty_desc",
         icon: "icons/pwa/jmlty.webp",
@@ -4083,7 +4083,7 @@ export const categories = [
 
       },
       {
-        name: "عطارة - أدوات للعطارة: تسعير الخلطات وسجلات الأعشاب والعسل والموردين.",
+        name: "Herbalist (عطارة)",
         nameKey: "aatrty_name",
         descriptionKey: "aatrty_desc",
         icon: "icons/pwa/aatrty.webp",
@@ -4094,7 +4094,7 @@ export const categories = [
 
       },
       {
-        name: "محل هدايا - أدوات لمحل الهدايا: التسعير والتغليف والطلبات المخصصة وسجلات الموردين.",
+        name: "Gift Shop (محل هدايا)",
         nameKey: "hdyty_name",
         descriptionKey: "hdyty_desc",
         icon: "icons/pwa/hdyty.webp",
@@ -4105,7 +4105,7 @@ export const categories = [
 
       },
       {
-        name: "برج الحمام - أدوات لتربية الحمام: تكلفة التربية وجداول التطعيم والتزاوج وسجلات السلالات.",
+        name: "Pigeon Loft (برج الحمام)",
         nameKey: "hmmy_name",
         descriptionKey: "hmmy_desc",
         icon: "icons/pwa/hmmy.webp",
@@ -4116,7 +4116,7 @@ export const categories = [
 
       },
       {
-        name: "سمكرة ودوكو - أدوات لورشة السمكرة والدوكو: التسعير ومتابعة مراحل العربيات وسجلات التأمين.",
+        name: "Body & Paint Shop (سمكرة ودوكو)",
         nameKey: "smkrty_name",
         descriptionKey: "smkrty_desc",
         icon: "icons/pwa/smkrty.webp",
@@ -4127,7 +4127,7 @@ export const categories = [
 
       },
       {
-        name: "دار نشر - أدوات لدار النشر: تكلفة الطبع وحقوق المؤلف وسجلات الكتب والموزعين.",
+        name: "Publishing House (دار نشر)",
         nameKey: "nshry_name",
         descriptionKey: "nshry_desc",
         icon: "icons/pwa/nshry.webp",
@@ -4138,7 +4138,7 @@ export const categories = [
 
       },
       {
-        name: "محل أجهزة - أدوات لمعرض الأجهزة الكهربائية: التقسيط والتسعير وسجلات الضمانات والأقساط.",
+        name: "Appliance Store (محل أجهزة)",
         nameKey: "jhzty_name",
         descriptionKey: "jhzty_desc",
         icon: "icons/pwa/jhzty.webp",
@@ -4149,7 +4149,7 @@ export const categories = [
 
       },
       {
-        name: "محل لابتوب - أدوات لمحل وصيانة الكمبيوتر: تسعير التجميعات وسجلات الصيانة والقطع.",
+        name: "Laptop Shop (محل لابتوب)",
         nameKey: "lbtwby_name",
         descriptionKey: "lbtwby_desc",
         icon: "icons/pwa/lbtwby.webp",
@@ -4160,7 +4160,7 @@ export const categories = [
 
       },
       {
-        name: "عدتي - أدوات لمحل العدد والأدوات: التسعير والتأجير وسجلات المخزون والصنايعية.",
+        name: "My Tools (عدتي)",
         nameKey: "aadty_name",
         descriptionKey: "aadty_desc",
         icon: "icons/pwa/aadty.webp",
@@ -4171,7 +4171,7 @@ export const categories = [
 
       },
       {
-        name: "فساتين سهرة - أدوات لمحل إيجار بدل وفساتين السهرة: تسعير الإيجار والحجوزات والعقود.",
+        name: "Evening Gowns (فساتين سهرة)",
         nameKey: "shrty_name",
         descriptionKey: "shrty_desc",
         icon: "icons/pwa/shrty.webp",
@@ -4182,7 +4182,7 @@ export const categories = [
 
       },
       {
-        name: "أعلاف - أدوات لمحل الأعلاف: تكلفة الخلطات وسجلات المزارع والمخزون.",
+        name: "Feed Shop (أعلاف)",
         nameKey: "aalfy_name",
         descriptionKey: "aalfy_desc",
         icon: "icons/pwa/aalfy.webp",
@@ -4193,7 +4193,7 @@ export const categories = [
 
       },
       {
-        name: "موبيليا - أدوات لورشة ومعرض الموبيليا: تسعير الغرف ومتابعة التصنيع والتركيب.",
+        name: "Furniture Workshop (موبيليا)",
         nameKey: "mwbylyty_name",
         descriptionKey: "mwbylyty_desc",
         icon: "icons/pwa/mwbylyty.webp",
@@ -4204,7 +4204,7 @@ export const categories = [
 
       },
       {
-        name: "دار رعاية - أدوات لدار المسنين والرعاية المنزلية: تكلفة الرعاية وجداول المشرفات وسجلات المقيمين.",
+        name: "Care Home (دار رعاية)",
         nameKey: "raayty_name",
         descriptionKey: "raayty_desc",
         icon: "icons/pwa/raayty.webp",
@@ -4215,7 +4215,7 @@ export const categories = [
 
       },
       {
-        name: "ملاهينا - أدوات للملاهي والبلاي جراوند: تسعير التذاكر وحفلات الأعياد وسجلات الاشتراكات.",
+        name: "Our Amusement Park (ملاهينا)",
         nameKey: "mlhyn_name",
         descriptionKey: "mlhyn_desc",
         icon: "icons/pwa/mlhyn.webp",
@@ -4226,7 +4226,7 @@ export const categories = [
 
       },
       {
-        name: "عيادة أسنان - أدوات لعيادة الأسنان: تسعير التركيبات ومتابعة الجلسات وسجلات المرضى.",
+        name: "Dental Clinic (عيادة أسنان)",
         nameKey: "snny_name",
         descriptionKey: "snny_desc",
         icon: "icons/pwa/snny.webp",
@@ -4237,7 +4237,7 @@ export const categories = [
 
       },
       {
-        name: "مركز أشعة - أدوات لمركز الأشعة: تسعير الفحوص وجدولة الحجوزات وسجلات الأجهزة.",
+        name: "Radiology Center (مركز أشعة)",
         nameKey: "shaaty_name",
         descriptionKey: "shaaty_desc",
         icon: "icons/pwa/shaaty.webp",
@@ -4248,7 +4248,7 @@ export const categories = [
 
       },
       {
-        name: "وسيط تأمين - أدوات لوسيط التأمين: حساب الأقساط والعمولات ومتابعة التجديدات والمطالبات.",
+        name: "Insurance Broker (وسيط تأمين)",
         nameKey: "wsyty_name",
         descriptionKey: "wsyty_desc",
         icon: "icons/pwa/wsyty.webp",
@@ -4259,7 +4259,7 @@ export const categories = [
 
       },
       {
-        name: "شركة حراسة - أدوات لشركة الأمن والحراسة: تسعير العقود ومخطط الورديات وسجلات المواقع.",
+        name: "Security Company (شركة حراسة)",
         nameKey: "hrsty_name",
         descriptionKey: "hrsty_desc",
         icon: "icons/pwa/hrsty.webp",
@@ -4270,7 +4270,7 @@ export const categories = [
 
       },
       {
-        name: "شحن وتوصيل - أدوات لشركة الشحن والديليفري: تسعير الطرود ومتابعة الشحنات والتحصيل.",
+        name: "Shipping & Delivery (شحن وتوصيل)",
         nameKey: "shhny_name",
         descriptionKey: "shhny_desc",
         icon: "icons/pwa/shhny.webp",
@@ -4281,7 +4281,7 @@ export const categories = [
 
       },
       {
-        name: "مكتب سفريات - أدوات لمكتب السفريات: تسعير البرامج ومتابعة التأشيرات وحجوزات الرحلات.",
+        name: "Travel Agency (مكتب سفريات)",
         nameKey: "sfryty_name",
         descriptionKey: "sfryty_desc",
         icon: "icons/pwa/sfryty.webp",
@@ -4292,7 +4292,7 @@ export const categories = [
 
       },
       {
-        name: "فندق - أدوات للفندق الصغير والبنسيون: تسعير الغرفة ولوحة حالتها وسجلات النزلاء.",
+        name: "Hotel (فندق)",
         nameKey: "fndqy_name",
         descriptionKey: "fndqy_desc",
         icon: "icons/pwa/fndqy.webp",
@@ -4303,7 +4303,7 @@ export const categories = [
 
       },
       {
-        name: "المغترب - أدوات للمسافر للعمل بالخارج: مرتبات وتحويلات ومستندات وقوائم.",
+        name: "The Expat (المغترب)",
         nameKey: "grbty_name",
         descriptionKey: "grbty_desc",
         icon: "icons/pwa/grbty.webp",
@@ -4314,7 +4314,7 @@ export const categories = [
 
       },
       {
-        name: "قاعة أفراح - أدوات لقاعة الأفراح: تسعير الفرح والباقات والحجوزات وعقد الحجز.",
+        name: "Wedding Hall (قاعة أفراح)",
         nameKey: "qaaty_name",
         descriptionKey: "qaaty_desc",
         icon: "icons/pwa/qaaty.webp",
@@ -4325,7 +4325,7 @@ export const categories = [
 
       },
       {
-        name: "حقوق الموظف - أدوات للموظف: حقوقك ومرتبك ونماذج خطابات وشكاوى.",
+        name: "Employee Rights (حقوق الموظف)",
         nameKey: "mwzfy_name",
         descriptionKey: "mwzfy_desc",
         icon: "icons/pwa/mwzfy.webp",
@@ -4336,7 +4336,7 @@ export const categories = [
 
       },
       {
-        name: "محاضرات - أدوات لحياة الطالب الجامعي: مذاكرة ومصاريف وسكن ونماذج طلبات.",
+        name: "Lectures (محاضرات)",
         nameKey: "mhdrty_name",
         descriptionKey: "mhdrty_desc",
         icon: "icons/pwa/mhdrty.webp",
@@ -4347,7 +4347,7 @@ export const categories = [
 
       },
       {
-        name: "رسالة وبحث - أدوات للطالب والموظف بالعربي: بحث وشغل ومشاريع",
+        name: "Essay & Research (رسالة وبحث)",
         nameKey: "msyrty_name",
         descriptionKey: "msyrty_desc",
         icon: "icons/pwa/msyrty.webp",
@@ -4358,7 +4358,7 @@ export const categories = [
 
       },
       {
-        name: "مطبخ البيت - حاسبات مطبخ وسيارة وأرض وتشطيب بالعربي",
+        name: "Home Kitchen (مطبخ البيت)",
         nameKey: "mnzly_name",
         descriptionKey: "mnzly_desc",
         icon: "icons/pwa/mnzly.webp",
@@ -4369,7 +4369,7 @@ export const categories = [
 
       },
       {
-        name: "حساب الفلوس - حسابات الفلوس والشغل اليومية بالعربي",
+        name: "Money Math (حساب الفلوس)",
         nameKey: "flwsy_name",
         descriptionKey: "flwsy_desc",
         icon: "icons/pwa/flwsy.webp",
@@ -4380,7 +4380,7 @@ export const categories = [
 
       },
       {
-        name: "نقل وتشطيب - حاسبات بيت وفلوس وسوشيال بالعربي",
+        name: "Moving & Finishing (نقل وتشطيب)",
         nameKey: "dlyly_name",
         descriptionKey: "dlyly_desc",
         icon: "icons/pwa/dlyly.webp",
@@ -4391,7 +4391,7 @@ export const categories = [
 
       },
       {
-        name: "أوراق رسمية - الأوراق الحكومية والحسابات اليومية بالعربي",
+        name: "Official Papers (أوراق رسمية)",
         nameKey: "wrqy_name",
         descriptionKey: "wrqy_desc",
         icon: "icons/pwa/wrqy.webp",
@@ -4402,7 +4402,7 @@ export const categories = [
 
       },
       {
-        name: "إدارة الصيدلية - أدوات الصيدلي وإدارة المخزون الدوائي بالعربي",
+        name: "Pharmacy Management (إدارة الصيدلية)",
         nameKey: "sydlty_name",
         descriptionKey: "sydlty_desc",
         icon: "icons/pwa/sydlty.webp",
@@ -4413,7 +4413,7 @@ export const categories = [
 
       },
       {
-        name: "إنتاج فيديو - حاسبات وخطط وسجلات لصناع الفيديو والريلز، مجانًا",
+        name: "Video Production (إنتاج فيديو)",
         nameKey: "fydywhty_name",
         descriptionKey: "fydywhty_desc",
         icon: "icons/pwa/fydywhty.webp",
@@ -4424,7 +4424,7 @@ export const categories = [
 
       },
       {
-        name: "ورشة العربية - أدوات الميكانيكي ومالك الورشة بالعربي",
+        name: "Car Workshop (ورشة العربية)",
         nameKey: "syrty_brw_name",
         descriptionKey: "syrty_brw_desc",
         icon: "icons/pwa/syrty_brw.webp",
@@ -4435,7 +4435,7 @@ export const categories = [
 
       },
       {
-        name: "بودكاست - أدوات البودكاست والتعليق الصوتي بالعربي، مجانًا",
+        name: "Podcast (بودكاست)",
         nameKey: "swty_name",
         descriptionKey: "swty_desc",
         icon: "icons/pwa/swty.webp",
@@ -4446,7 +4446,7 @@ export const categories = [
 
       },
       {
-        name: "موارد بشرية - أدوات شؤون الموظفين والموارد البشرية بالعربي",
+        name: "Human Resources (موارد بشرية)",
         nameKey: "mwrdy_name",
         descriptionKey: "mwrdy_desc",
         icon: "icons/pwa/mwrdy.webp",
@@ -4457,7 +4457,7 @@ export const categories = [
 
       },
       {
-        name: "أدوات المطور - أدوات المبرمج اليومية بالعربي، بدون إعلانات ولا تسجيل",
+        name: "Developer Tools (أدوات المطور)",
         nameKey: "mtwry_name",
         descriptionKey: "mtwry_desc",
         icon: "icons/pwa/mtwry.webp",
@@ -4468,7 +4468,7 @@ export const categories = [
 
       },
       {
-        name: "تسويق - أدوات المسوق وصاحب المشروع بالعربي",
+        name: "Marketing (تسويق)",
         nameKey: "mswqy_name",
         descriptionKey: "mswqy_desc",
         icon: "icons/pwa/mswqy.webp",
@@ -4479,7 +4479,7 @@ export const categories = [
 
       },
       {
-        name: "ترجمة - أدوات المترجم ومتعلم اللغة بالعربي",
+        name: "Translation (ترجمة)",
         nameKey: "mtrjmy_name",
         descriptionKey: "mtrjmy_desc",
         icon: "icons/pwa/mtrjmy.webp",
@@ -4490,7 +4490,7 @@ export const categories = [
 
       },
       {
-        name: "كاميرا وأسعار - حاسبات وسجلات للمصورين بالعربي، مجانًا",
+        name: "Camera & Pricing (كاميرا وأسعار)",
         nameKey: "mswry_name",
         descriptionKey: "mswry_desc",
         icon: "icons/pwa/mswry.webp",
@@ -4501,7 +4501,7 @@ export const categories = [
 
       },
       {
-        name: "ألوان وتصميم - أدوات المصمم بالعربي: ألوان ومقاسات وطباعة",
+        name: "Color & Design (ألوان وتصميم)",
         nameKey: "msmmy_name",
         descriptionKey: "msmmy_desc",
         icon: "icons/pwa/msmmy.webp",
@@ -4512,7 +4512,7 @@ export const categories = [
 
       },
       {
-        name: "دفتر المحاسب - أدوات المحاسب وصاحب الدفاتر بالعربي",
+        name: "Accountant's Ledger (دفتر المحاسب)",
         nameKey: "mhsby_name",
         descriptionKey: "mhsby_desc",
         icon: "icons/pwa/mhsby.webp",
@@ -4523,7 +4523,7 @@ export const categories = [
 
       },
       {
-        name: "صانع المحتوى - أدوات صانع المحتوى بالعربي",
+        name: "Content Creator (صانع المحتوى)",
         nameKey: "mhtwy_name",
         descriptionKey: "mhtwy_desc",
         icon: "icons/pwa/mhtwy.webp",
@@ -4534,7 +4534,7 @@ export const categories = [
 
       },
       {
-        name: "إدارة السنتر - أدوات مدرس الدروس الخصوصية والسنتر بالعربي",
+        name: "Center Management (إدارة السنتر)",
         nameKey: "mdrsy_name",
         descriptionKey: "mdrsy_desc",
         icon: "icons/pwa/mdrsy.webp",
@@ -4545,7 +4545,7 @@ export const categories = [
 
       },
       {
-        name: "إدارة المطعم - أدوات المطاعم والكافيهات الصغيرة بالعربي، مجانًا",
+        name: "Restaurant Management (إدارة المطعم)",
         nameKey: "mtaamy_name",
         descriptionKey: "mtaamy_desc",
         icon: "icons/pwa/mtaamy.webp",
@@ -4556,7 +4556,7 @@ export const categories = [
 
       },
       {
-        name: "قلم - أدوات الكاتب والمدوّن بالعربي",
+        name: "Pen (قلم)",
         nameKey: "ktby_name",
         descriptionKey: "ktby_desc",
         icon: "icons/pwa/ktby.webp",
@@ -4567,7 +4567,7 @@ export const categories = [
 
       },
       {
-        name: "إدارة الحضانة - أدوات إدارة الحضانة بالعربي",
+        name: "Nursery Management (إدارة الحضانة)",
         nameKey: "hdnty_name",
         descriptionKey: "hdnty_desc",
         icon: "icons/pwa/hdnty.webp",
@@ -4578,7 +4578,7 @@ export const categories = [
 
       },
       {
-        name: "إدارة الجيم - أدوات مدرب الجيم والكابتن بالعربي",
+        name: "Gym Management (إدارة الجيم)",
         nameKey: "jymy_name",
         descriptionKey: "jymy_desc",
         icon: "icons/pwa/jymy.webp",
@@ -4589,7 +4589,7 @@ export const categories = [
 
       },
       {
-        name: "أسطى - حاسبات وسجلات للصنايعية والحرفيين بالعربي، مجانًا",
+        name: "Osta (أسطى)",
         nameKey: "hrfty_name",
         descriptionKey: "hrfty_desc",
         icon: "icons/pwa/hrfty.webp",
@@ -4600,7 +4600,7 @@ export const categories = [
 
       },
       {
-        name: "براند صغير - أدوات بناء اسم وهوية مشروعك بالعربي، مجانًا",
+        name: "Small Brand (براند صغير)",
         nameKey: "brndty_name",
         descriptionKey: "brndty_desc",
         icon: "icons/pwa/brndty.webp",
@@ -4611,7 +4611,7 @@ export const categories = [
 
       },
       {
-        name: "ابدأ فريلانس - ابدأ شغلك الحر أونلاين",
+        name: "Start Freelancing (ابدأ فريلانس)",
         nameKey: "bdyty_name",
         descriptionKey: "bdyty_desc",
         icon: "icons/pwa/bdyty.webp",
@@ -4622,7 +4622,7 @@ export const categories = [
 
       },
       {
-        name: "مفتاح الشقة - حاسبات وقوائم العقار بالعربي: شراء وإيجار وتجهيز",
+        name: "Apartment Key (مفتاح الشقة)",
         nameKey: "aaqry_name",
         descriptionKey: "aaqry_desc",
         icon: "icons/pwa/aaqry.webp",
@@ -4633,7 +4633,7 @@ export const categories = [
 
       },
       {
-        name: "سوق العقار - حاسبات وسجلات للسمسار والمستثمر العقاري الصغير بالعربي، مجانًا",
+        name: "Property Market (سوق العقار)",
         nameKey: "aaqry_1tsji5e_name",
         descriptionKey: "aaqry_1tsji5e_desc",
         icon: "icons/pwa/aaqry_1tsji5e.webp",
@@ -4644,7 +4644,7 @@ export const categories = [
 
       },
       {
-        name: "ضرايب بسيطة - أدلة وأدوات الضرائب لصاحب المشروع الصغير بالعربي.",
+        name: "Simple Taxes (ضرايب بسيطة)",
         nameKey: "dryby_name",
         descriptionKey: "dryby_desc",
         icon: "icons/pwa/dryby.webp",
@@ -4655,7 +4655,7 @@ export const categories = [
 
       },
       {
-        name: "تأمين - دليلك للتأمينات الاجتماعية والمعاشات بالعربي.",
+        name: "Insurance (تأمين)",
         nameKey: "t_mynty_name",
         descriptionKey: "t_mynty_desc",
         icon: "icons/pwa/t_mynty.webp",
@@ -4666,7 +4666,7 @@ export const categories = [
 
       },
       {
-        name: "مرور وعربيات - حاسبات وقوائم لشراء العربية وتكلفتها بالعربي.",
+        name: "Traffic and Cars (مرور وعربيات)",
         nameKey: "mrwry_name",
         descriptionKey: "mrwry_desc",
         icon: "icons/pwa/mrwry.webp",
@@ -4677,7 +4677,7 @@ export const categories = [
 
       },
       {
-        name: "توثيق ورق - نظّم ورقك الرسمي وجهّز نماذج الصياغة بالعربي.",
+        name: "Paperwork (توثيق ورق)",
         nameKey: "twthyqy_name",
         descriptionKey: "twthyqy_desc",
         icon: "icons/pwa/twthyqy.webp",
@@ -4688,7 +4688,7 @@ export const categories = [
 
       },
       {
-        name: "إنجاز - عادات ومهام وأهداف ويوميات بالعربي، مجانًا",
+        name: "Achieve (إنجاز)",
         nameKey: "ntjyty_name",
         descriptionKey: "ntjyty_desc",
         icon: "icons/pwa/ntjyty.webp",
@@ -4699,7 +4699,7 @@ export const categories = [
 
       },
       {
-        name: "مستقل - حسابات ونماذج المستقل بالعربي",
+        name: "Mostaqil (مستقل)",
         nameKey: "mstql_name",
         descriptionKey: "mstql_desc",
         icon: "icons/pwa/mstql.webp",
@@ -4710,7 +4710,7 @@ export const categories = [
 
       },
       {
-        name: "تسعير المشروع - حسابات ودفاتر صاحب المشروع الصغير بالعربي",
+        name: "Project Pricing (تسعير المشروع)",
         nameKey: "mshrwaay_name",
         descriptionKey: "mshrwaay_desc",
         icon: "icons/pwa/mshrwaay.webp",
@@ -4721,7 +4721,7 @@ export const categories = [
 
       },
       {
-        name: "حاسبة التمويل - حاسبات الفلوس والأقساط والادخار بالعربي",
+        name: "Finance Calculator (حاسبة التمويل)",
         nameKey: "hsbty_name",
         descriptionKey: "hsbty_desc",
         icon: "icons/pwa/hsbty.webp",
@@ -4732,7 +4732,7 @@ export const categories = [
 
       },
       {
-        name: "مناسبات - مواعيدك ومناسباتك ومتابعاتك",
+        name: "Occasions (مناسبات)",
         nameKey: "mwaaydy_name",
         descriptionKey: "mwaaydy_desc",
         icon: "icons/pwa/mwaaydy.webp",
@@ -4743,7 +4743,7 @@ export const categories = [
 
       },
       {
-        name: "فواتير وكهربا - حسابات الفواتير والاستهلاك والاشتراكات بالعربي",
+        name: "Bills and Power (فواتير وكهربا)",
         nameKey: "fwtyry_name",
         descriptionKey: "fwtyry_desc",
         icon: "icons/pwa/fwtyry.webp",
@@ -4754,7 +4754,7 @@ export const categories = [
 
       },
       {
-        name: "ورشة الكلمات - أدوات النصوص والحروف العربية",
+        name: "Word Workshop (ورشة الكلمات)",
         nameKey: "klmty_name",
         descriptionKey: "klmty_desc",
         icon: "icons/pwa/klmty.webp",
@@ -4765,7 +4765,7 @@ export const categories = [
 
       },
       {
-        name: "ساعات وأيام - أدوات سريعة لتفاصيل يومك",
+        name: "Hours and Days (ساعات وأيام)",
         nameKey: "ywmy_name",
         descriptionKey: "ywmy_desc",
         icon: "icons/pwa/ywmy.webp",
@@ -4776,7 +4776,7 @@ export const categories = [
 
       },
       {
-        name: "يومية وأجر - أدوات العامل والموظف بالعربي",
+        name: "Daily Wage (يومية وأجر)",
         nameKey: "aamly_name",
         descriptionKey: "aamly_desc",
         icon: "icons/pwa/aamly.webp",
@@ -4787,7 +4787,7 @@ export const categories = [
 
       },
       {
-        name: "عملات رقمية - حاسبات وتتبع العملات الرقمية للتعلم فقط",
+        name: "Crypto (عملات رقمية)",
         nameKey: "aamlty_name",
         descriptionKey: "aamlty_desc",
         icon: "icons/pwa/aamlty.webp",
@@ -4835,7 +4835,7 @@ export const categories = [
 
       },
       {
-        name: "Кьюрик — генератор QR-кодов",
+        name: "Kyurik (Кьюрик)",
         nameKey: "kyurik_name",
         descriptionKey: "kyurik_desc",
         icon: "icons/pwa/kyurik.webp",
@@ -5171,7 +5171,7 @@ export const categories = [
 
       },
       {
-        name: "GCC Split - Haval & Tank",
+        name: "GCC Split",
         nameKey: "gcc_split_haval_tank_name",
         descriptionKey: "gcc_split_haval_tank_desc",
         icon: "icons/pwa/gcc_split_haval_tank.webp",
@@ -5357,7 +5357,7 @@ export const categories = [
 
       },
       {
-        name: "pochipochi",
+        name: "Pochipochi",
         nameKey: "pochipochi_name",
         descriptionKey: "pochipochi_desc",
         icon: "icons/pwa/pochipochi.webp",
@@ -9587,7 +9587,7 @@ export const categories = [
 
       },
       {
-        name: "Futgo — найди футбольное поле и игроков рядом",
+        name: "Futgo",
         nameKey: "futgo_name",
         descriptionKey: "futgo_desc",
         icon: "icons/pwa/futgo.webp",
@@ -9620,7 +9620,7 @@ export const categories = [
 
       },
       {
-        name: "Ֆորում - Bararan.am",
+        name: "Forum (Ֆորում)",
         nameKey: "forum_name",
         descriptionKey: "forum_desc",
         icon: "icons/pwa/forum.webp",
@@ -9642,7 +9642,7 @@ export const categories = [
 
       },
       {
-        name: "սփիւռք*",
+        name: "Diaspora* (սփիւռք*)",
         nameKey: "diaspora_name",
         descriptionKey: "diaspora_desc",
         icon: "icons/pwa/diaspora.webp",
@@ -10500,7 +10500,7 @@ export const categories = [
 
       },
       {
-        name: "مصروفك",
+        name: "Your Pocket Money (مصروفك)",
         nameKey: "msrwfk_name",
         descriptionKey: "msrwfk_desc",
         icon: "icons/pwa/msrwfk.webp",
@@ -10765,7 +10765,7 @@ export const categories = [
 
       },
       {
-        name: "سعرك - الدولار والذهب والفضة",
+        name: "Your Price (سعرك)",
         nameKey: "saark_name",
         descriptionKey: "saark_desc",
         icon: "icons/pwa/saark.webp",
@@ -10776,7 +10776,7 @@ export const categories = [
 
       },
       {
-        name: "دليل البنوك - حسابات البنك والبطاقات والأسهم بالعربي، مجانًا",
+        name: "Banking Guide (دليل البنوك)",
         nameKey: "bnky_name",
         descriptionKey: "bnky_desc",
         icon: "icons/pwa/bnky.webp",
@@ -11015,7 +11015,7 @@ export const categories = [
 
       },
       {
-        name: "付款管家 Payment Reminder",
+        name: "Payment Reminder (付款管家 Payment Reminder)",
         nameKey: "payment_reminder_name",
         descriptionKey: "payment_reminder_desc",
         icon: "icons/pwa/payment_reminder.webp",
@@ -13425,7 +13425,7 @@ export const categories = [
 
       },
       {
-        name: "موزیکیفا",
+        name: "Musikifa (موزیکیفا)",
         nameKey: "mwzykhyf_name",
         descriptionKey: "mwzykhyf_desc",
         icon: "icons/pwa/mwzykhyf.webp",
@@ -14282,7 +14282,7 @@ export const categories = [
         manifestUrl2: "../wrappers/sunsentinel/manifest.json"
       },
       {
-        name: "يلا شوت Yalla Shoot - مباريات اليوم",
+        name: "Yalla Shoot (يلا شوت Yalla Shoot)",
         nameKey: "yl_shwt_yalla_shoot_name",
         descriptionKey: "yl_shwt_yalla_shoot_desc",
         icon: "icons/pwa/yl_shwt_yalla_shoot.webp",
@@ -14291,7 +14291,7 @@ export const categories = [
 
       },
       {
-        name: "سوتاموتشي",
+        name: "Sutamotchi (سوتاموتشي)",
         nameKey: "mtsfh_swtmwtshy_name",
         descriptionKey: "mtsfh_swtmwtshy_desc",
         icon: "icons/pwa/mtsfh_swtmwtshy.webp",
@@ -14344,7 +14344,7 @@ export const categories = [
 
       },
       {
-        name: "كورة اليوم",
+        name: "Football Today (كورة اليوم)",
         nameKey: "kwr_lywm_name",
         descriptionKey: "kwr_lywm_desc",
         icon: "icons/pwa/kwr_lywm.webp",
@@ -14456,7 +14456,7 @@ export const categories = [
 
       },
       {
-        name: "finepro.am — Հետաքրքիր Հոդվածներ",
+        name: "finepro.am",
         nameKey: "fineproam_name",
         descriptionKey: "fineproam_desc",
         icon: "icons/pwa/fineproam.webp",
@@ -14507,7 +14507,7 @@ export const categories = [
 
       },
       {
-        name: "Prognos — Կանխատեսումներ",
+        name: "Prognos",
         nameKey: "prognos_name",
         descriptionKey: "prognos_desc",
         icon: "icons/pwa/prognos.webp",
@@ -14569,7 +14569,7 @@ export const categories = [
 
       },
       {
-        name: "Ինֆոկոմ",
+        name: "Infocom (Ինֆոկոմ)",
         nameKey: "infocom_name",
         descriptionKey: "infocom_desc",
         icon: "icons/pwa/infocom.webp",
@@ -14602,7 +14602,7 @@ export const categories = [
 
       },
       {
-        name: "elect.am — Հայաստանի ընտրությունները",
+        name: "elect.am",
         nameKey: "electam_2026_name",
         descriptionKey: "electam_2026_desc",
         icon: "icons/pwa/electam_2026.webp",
@@ -14707,7 +14707,7 @@ export const categories = [
 
       },
       {
-        name: "Газета Республика Армения",
+        name: "Republic of Armenia Newspaper (Газета Республика Армения)",
         nameKey: "gazeta_respublika_armeniya_name",
         descriptionKey: "gazeta_respublika_armeniya_desc",
         icon: "icons/pwa/gazeta_respublika_armeniya.webp",
@@ -14718,7 +14718,7 @@ export const categories = [
 
       },
       {
-        name: "Ազատություն ռադիոկայան",
+        name: "Azatutyun Radio (Ազատություն ռադիոկայան)",
         nameKey: "azatowt_yown_rhadiokayan_name",
         descriptionKey: "azatowt_yown_rhadiokayan_desc",
         icon: "icons/pwa/azatowt_yown_rhadiokayan.webp",
@@ -15683,7 +15683,7 @@ export const categories = [
 
       },
       {
-        name: "ألعابنا | Arcade",
+        name: "Our Games (ألعابنا)",
         nameKey: "laabn_name",
         descriptionKey: "laabn_desc",
         icon: "icons/pwa/laabn.webp",
@@ -15703,7 +15703,7 @@ export const categories = [
 
       },
       {
-        name: "Matchaty - ماتشاتي",
+        name: "Matchaty",
         nameKey: "khrj_lkhtwt_name",
         descriptionKey: "khrj_lkhtwt_desc",
         icon: "icons/pwa/khrj_lkhtwt.webp",
@@ -15859,7 +15859,7 @@ export const categories = [
 
       },
       {
-        name: "了了了游",
+        name: "Liao Liao Liao You (了了了游)",
         nameKey: "liao_liao_liao_you_name",
         descriptionKey: "liao_liao_liao_you_desc",
         icon: "icons/pwa/liao_liao_liao_you.webp",
@@ -15964,7 +15964,7 @@ export const categories = [
 
       },
       {
-        name: "CrashFun — краш и слоты на виртуальные монеты",
+        name: "CrashFun",
         nameKey: "crashfun_name",
         descriptionKey: "crashfun_desc",
         icon: "icons/pwa/crashfun.webp",
@@ -16214,7 +16214,7 @@ export const categories = [
 
       },
       {
-        name: "ארץ המשחקים",
+        name: "Game Land (ארץ המשחקים)",
         nameKey: "rts_hmshkhqym_name",
         descriptionKey: "rts_hmshkhqym_desc",
         icon: "icons/pwa/rts_hmshkhqym.webp",
@@ -16440,7 +16440,7 @@ export const categories = [
 
       },
       {
-        name: "Kenku — лист персонажа D&D 5e",
+        name: "Kenku",
         nameKey: "kenku_name",
         descriptionKey: "kenku_desc",
         icon: "icons/pwa/kenku.webp",
@@ -18056,7 +18056,7 @@ export const categories = [
 
       },
       {
-        name: "日語路徑 Nihongo Path",
+        name: "Nihongo Path (日語路徑 Nihongo Path)",
         nameKey: "ri_yu_lu_jing_nihongo_path_name",
         descriptionKey: "ri_yu_lu_jing_nihongo_path_desc",
         icon: "icons/pwa/ri_yu_lu_jing_nihongo_path.webp",
@@ -18074,7 +18074,7 @@ export const categories = [
 
       },
       {
-        name: "موسوعة السماء العربية",
+        name: "Arab Sky Encyclopedia (موسوعة السماء العربية)",
         nameKey: "mwswaa_lsm_laarby_name",
         descriptionKey: "mwswaa_lsm_laarby_desc",
         icon: "icons/pwa/mwswaa_lsm_laarby.webp",
@@ -18101,7 +18101,7 @@ export const categories = [
 
       },
       {
-        name: "시켄룸 (Shiken Room)",
+        name: "Shiken Room (시켄룸 (Shiken Room))",
         nameKey: "shiken_room_name",
         descriptionKey: "shiken_room_desc",
         icon: "icons/pwa/shiken_room.webp",
@@ -18246,7 +18246,7 @@ export const categories = [
 
       },
       {
-        name: "المكتبة الميسرة",
+        name: "Al-Maktaba Al-Muyassara (المكتبة الميسرة)",
         nameKey: "lmktb_lmysr_name",
         descriptionKey: "lmktb_lmysr_desc",
         icon: "icons/wrappers/lmktb_lmysr.webp",
@@ -18406,7 +18406,7 @@ export const categories = [
 
       },
       {
-        name: "رحيق | القرآن والأذكار",
+        name: "Raheeq (رحيق)",
         nameKey: "rhyq_name",
         descriptionKey: "rhyq_desc",
         icon: "icons/pwa/rhyq.webp",
@@ -18444,7 +18444,7 @@ export const categories = [
 
       },
       {
-        name: "إملاء - أدوات اللغة العربية والتدقيق",
+        name: "Imla (إملاء)",
         nameKey: "lgty_name",
         descriptionKey: "lgty_desc",
         icon: "icons/pwa/lgty.webp",
@@ -18666,7 +18666,7 @@ export const categories = [
 
       },
       {
-        name: "معدلك - أدوات الطالب الجامعي بالعربي: معدلات ومذاكرة ومصاريف",
+        name: "Moadalak (معدلك)",
         nameKey: "jmaaty_name",
         descriptionKey: "jmaaty_desc",
         icon: "icons/pwa/jmaaty.webp",
@@ -18677,7 +18677,7 @@ export const categories = [
 
       },
       {
-        name: "درجات الفصل - أدوات المدرس داخل المدرسة بالعربي",
+        name: "Class Grades (درجات الفصل)",
         nameKey: "maalmy_name",
         descriptionKey: "maalmy_desc",
         icon: "icons/pwa/maalmy.webp",
@@ -18688,7 +18688,7 @@ export const categories = [
 
       },
       {
-        name: "مصاريف المدرسة - أدوات الأهالي والطلاب للمدرسة بالعربي",
+        name: "School Expenses (مصاريف المدرسة)",
         nameKey: "mdrsty_name",
         descriptionKey: "mdrsty_desc",
         icon: "icons/pwa/mdrsty.webp",
@@ -18699,7 +18699,7 @@ export const categories = [
 
       },
       {
-        name: "مجموعك - حاسبات ثانوية وكلية وتنسيق بالعربي",
+        name: "Magmooak (مجموعك)",
         nameKey: "klyty_name",
         descriptionKey: "klyty_desc",
         icon: "icons/pwa/klyty.webp",
@@ -18719,7 +18719,7 @@ export const categories = [
 
       },
       {
-        name: "مكتبة الخيال - Bookza Library",
+        name: "Maktabat Al-Khayal (مكتبة الخيال)",
         nameKey: "mktb_lkhyl_name",
         descriptionKey: "mktb_lkhyl_desc",
         icon: "icons/pwa/mktb_lkhyl.webp",
@@ -18965,7 +18965,7 @@ export const categories = [
 
       },
       {
-        name: "Trading.am - Հայկական Թրեյդինգ Պլատֆորմ",
+        name: "Trading.am",
         nameKey: "tradingam_name",
         descriptionKey: "tradingam_desc",
         icon: "icons/pwa/tradingam.webp",
@@ -20102,7 +20102,7 @@ export const categories = [
 
       },
       {
-        name: "онлайн-кинотеатр",
+        name: "Online Cinema (онлайн-кинотеатр)",
         nameKey: "onlayn_kinoteatr_name",
         descriptionKey: "onlayn_kinoteatr_desc",
         icon: "icons/pwa/onlayn_kinoteatr.webp",
@@ -21319,7 +21319,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "moskovij — находки рядом",
+        name: "moskovij",
         nameKey: "moskovij_name",
         descriptionKey: "moskovij_desc",
         icon: "icons/pwa/moskovij.webp",
@@ -21359,7 +21359,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "نشتري - بوابة المتاجر والتطبيقات",
+        name: "Nishtari (نشتري)",
         nameKey: "nshtry_name",
         descriptionKey: "nshtry_desc",
         icon: "icons/pwa/nshtry.webp",
@@ -21368,7 +21368,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "סטייל מתגלגל",
+        name: "Rolling Style (סטייל מתגלגל)",
         nameKey: "styyl_mtglgl_name",
         descriptionKey: "styyl_mtglgl_desc",
         icon: "icons/pwa/styyl_mtglgl.webp",
@@ -21546,7 +21546,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "GinRate — сравнение цен в Армении",
+        name: "GinRate",
         nameKey: "ginrate_name",
         descriptionKey: "ginrate_desc",
         icon: "icons/pwa/ginrate.webp",
@@ -21617,7 +21617,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Leather Luxe — Saphir & Tarrago",
+        name: "Leather Luxe",
         nameKey: "leatherluxe_saphir_tarrago_name",
         descriptionKey: "leatherluxe_saphir_tarrago_desc",
         icon: "icons/pwa/leatherluxe_saphir_tarrago.webp",
@@ -21716,7 +21716,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Kavabanga.by — карта кофеен Минска",
+        name: "Kavabanga.by",
         nameKey: "kavabanga_by_name",
         descriptionKey: "kavabanga_by_desc",
         icon: "icons/pwa/kavabanga_by.webp",
@@ -22245,7 +22245,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "GateHop · 出国中转工具",
+        name: "GateHop",
         nameKey: "gatehop_chu_guo_zhong_zhuan_gong_ju_name",
         descriptionKey: "gatehop_chu_guo_zhong_zhuan_gong_ju_desc",
         icon: "icons/pwa/gatehop_chu_guo_zhong_zhuan_gong_ju.webp",
@@ -22330,7 +22330,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "رحلات - أدوات للسفر جوه مصر: ميزانية الرحلة وترتيب الأماكن وسجلات الزيارات.",
+        name: "Rehlat (رحلات)",
         nameKey: "rhlty_name",
         descriptionKey: "rhlty_desc",
         icon: "icons/pwa/rhlty.webp",
@@ -22341,7 +22341,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "سفر - أدوات السفر بالعربي: تكلفة وجمارك وقوائم وتخطيط",
+        name: "Safar (سفر)",
         nameKey: "sfry_name",
         descriptionKey: "sfry_desc",
         icon: "icons/pwa/sfry.webp",
@@ -22965,7 +22965,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "АСЫpro.ru · YourTaskPro",
+        name: "ASYpro.ru (АСЫpro.ru)",
         nameKey: "asypro_ru_yourtaskpro_name",
         descriptionKey: "asypro_ru_yourtaskpro_desc",
         icon: "icons/pwa/asypro_ru_yourtaskpro.webp",
@@ -23036,7 +23036,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "مكتب توظيف - أدوات لمكتب التوظيف: عمولات التعيين ومتابعة المرشحين والوظائف المفتوحة.",
+        name: "Recruitment Office (مكتب توظيف)",
         nameKey: "twzyfy_name",
         descriptionKey: "twzyfy_desc",
         icon: "icons/pwa/twzyfy.webp",
@@ -23047,7 +23047,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "وظايف - أدوات الباحث عن شغل بالعربي",
+        name: "Job Seekers Toolkit (وظايف)",
         nameKey: "wzyfy_name",
         descriptionKey: "wzyfy_desc",
         icon: "icons/pwa/wzyfy.webp",
@@ -24547,7 +24547,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Бегоснова — план беговых тренировок",
+        name: "Begosnova (Бегоснова)",
         nameKey: "begosnova_name",
         descriptionKey: "begosnova_desc",
         icon: "icons/pwa/begosnova.webp",
@@ -24650,7 +24650,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "어디런",
+        name: "Eodireon (어디런)",
         nameKey: "eodireon_name",
         descriptionKey: "eodireon_desc",
         icon: "icons/pwa/eodireon.webp",
@@ -24800,7 +24800,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "BabyApp Celebrity - מעקב תינוק",
+        name: "BabyApp Celebrity",
         nameKey: "babyapp_celebrity_name",
         descriptionKey: "babyapp_celebrity_desc",
         icon: "icons/pwa/babyapp_celebrity.webp",
@@ -25069,7 +25069,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Archery Note — 得点記録 & サイト調整",
+        name: "Archery Note",
         nameKey: "archery_note_name",
         descriptionKey: "archery_note_desc",
         icon: "icons/pwa/archery_note.webp",
@@ -25091,7 +25091,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Fit Balance - حاسبة سعرات الأكل المصرية",
+        name: "Fit Balance",
         nameKey: "fit_balance_name",
         descriptionKey: "fit_balance_desc",
         icon: "icons/pwa/fit_balance.webp",
@@ -25100,7 +25100,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "صحة يومية - حاسبات صحة وأسرة وعبادات بالعربي",
+        name: "Daily Health (صحة يومية)",
         nameKey: "shty_name",
         descriptionKey: "shty_desc",
         icon: "icons/pwa/shty.webp",
@@ -25111,7 +25111,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "لياقة - حاسبات وسجلات ومؤقتات للتمرين بالعربي، مجانًا",
+        name: "Fitness (لياقة)",
         nameKey: "rydty_name",
         descriptionKey: "rydty_desc",
         icon: "icons/pwa/rydty.webp",
@@ -25122,7 +25122,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "مواعيد الدوا - تذكير ومتابعة الأدوية بالعربي",
+        name: "Medication Schedule (مواعيد الدوا)",
         nameKey: "dwy_y_name",
         descriptionKey: "dwy_y_desc",
         icon: "icons/pwa/dwy_y.webp",
@@ -25594,7 +25594,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Մասիսի բժշկական կենտրոն",
+        name: "Masis Medical Center (Մասիսի բժշկական կենտրոն)",
         nameKey: "masisi_bzhshkakan_kentron_name",
         descriptionKey: "masisi_bzhshkakan_kentron_desc",
         icon: "icons/pwa/masisi_bzhshkakan_kentron.webp",
@@ -25623,7 +25623,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Իմ Բժիշկ",
+        name: "My Doctor (Իմ Բժիշկ)",
         nameKey: "im_bzhishk_name",
         descriptionKey: "im_bzhishk_desc",
         icon: "icons/pwa/im_bzhishk.webp",
@@ -25937,7 +25937,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "黄历查查",
+        name: "Huangli Chacha (黄历查查)",
         nameKey: "huang_li_cha_cha_name",
         descriptionKey: "huang_li_cha_cha_desc",
         icon: "icons/wrappers/huang_li_cha_cha.webp",
@@ -25977,7 +25977,7 @@ manifestId: "https://rossmanngroup.com/"
         manifestUrl2: "../wrappers/webdir_si/manifest.json"
       },
       {
-        name: "Все своим — услуги в Испании",
+        name: "Vse Svoim (Все своим)",
         nameKey: "vse_svoim_name",
         descriptionKey: "vse_svoim_desc",
         icon: "icons/pwa/vse_svoim.webp",
@@ -25986,7 +25986,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Моя полка",
+        name: "My Shelf (Моя полка)",
         nameKey: "moya_polka_name",
         descriptionKey: "moya_polka_desc",
         icon: "icons/pwa/moya_polka.webp",
@@ -26006,7 +26006,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "وينو / Winoo",
+        name: "Winoo (وينو / Winoo)",
         nameKey: "wynw_winoo_name",
         descriptionKey: "wynw_winoo_desc",
         icon: "icons/pwa/wynw_winoo.webp",
@@ -26112,7 +26112,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "عبادات - أدوات متابعة العبادة والتخطيط للمواسم بالعربي",
+        name: "Worship Tracker (عبادات)",
         nameKey: "dynyty_name",
         descriptionKey: "dynyty_desc",
         icon: "icons/pwa/dynyty.webp",
@@ -26153,7 +26153,7 @@ manifestId: "https://rossmanngroup.com/"
         manifestUrl2: "../wrappers/hortario/manifest.json"
       },
       {
-        name: "潮汐之眼 Tideris",
+        name: "Tideris (潮汐之眼 Tideris)",
         nameKey: "chao_xi_zhi_yan_tideris_name",
         descriptionKey: "chao_xi_zhi_yan_tideris_desc",
         icon: "icons/pwa/chao_xi_zhi_yan_tideris.webp",
@@ -26451,7 +26451,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Chance Realty - Անշարժ գույք Հայաստանում",
+        name: "Chance Realty",
         nameKey: "chance_realty_armenia_real_estate_name",
         descriptionKey: "chance_realty_armenia_real_estate_desc",
         icon: "icons/pwa/chance_realty_armenia_real_estate.webp",
@@ -26595,7 +26595,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Վարչական Դատարան Համակարգ",
+        name: "Administrative Court System (Վարչական Դատարան Համակարգ)",
         nameKey: "varch_akan_dataran_hamakarg_name",
         descriptionKey: "varch_akan_dataran_hamakarg_desc",
         icon: "icons/pwa/varch_akan_dataran_hamakarg.webp",
@@ -26606,7 +26606,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "星読み",
+        name: "Hoshiyomi (星読み)",
         nameKey: "xing_du_mi_name",
         descriptionKey: "xing_du_mi_desc",
         icon: "icons/pwa/xing_du_mi.webp",
@@ -26615,7 +26615,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "哄小孩神器",
+        name: "Kid Distraction Toolkit (哄小孩神器)",
         nameKey: "kid_coax_name",
         descriptionKey: "kid_coax_desc",
         icon: "icons/pwa/kid_coax.webp",
@@ -27464,7 +27464,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "既婚者ラウンジ",
+        name: "Married Lounge (既婚者ラウンジ)",
         nameKey: "ji_hun_zhe_raunzi_name",
         descriptionKey: "ji_hun_zhe_raunzi_desc",
         icon: "icons/pwa/ji_hun_zhe_raunzi.webp",
@@ -27486,7 +27486,7 @@ manifestId: "https://rossmanngroup.com/"
 
       },
       {
-        name: "Место — люди и разговоры",
+        name: "Place (Место)",
         nameKey: "mesto_name",
         descriptionKey: "mesto_desc",
         icon: "icons/pwa/mesto.webp",
