@@ -415,3833 +415,6 @@ export const categories = [
     ]
   },
   {
-    name: "Utilities",
-    nameKey: "utilities_name",
-    apps: [
-      {
-        name: "PdfLuxe — Free PDF Tools, AI Presentation Maker & Design Tools",
-        nameKey: "pdfluxe_name",
-        descriptionKey: "pdfluxe_desc",
-        icon: "icons/pwa/pdfluxe.webp",
-        url: "https://pdfluxe.com/",
-        manifestUrl: "https://pdfluxe.com/assets/manifest.webmanifest"
-,
-        manifestId: "https://pdfluxe.com/"
-
-      },
-      {
-        name: "piclabs tools",
-        nameKey: "piclabs_tools_name",
-        descriptionKey: "piclabs_tools_desc",
-        icon: "icons/pwa/piclabs_tools.webp",
-        url: "https://piclabs.app/",
-        manifestUrl: "https://piclabs.app/manifest.webmanifest"
-
-      },
-      {
-        name: "PB Timer",
-        nameKey: "pb_timer_name",
-        descriptionKey: "pb_timer_desc",
-        icon: "icons/pwa/pb_timer.webp",
-        url: "https://pbtimer.com/",
-        manifestUrl: "https://pbtimer.com/manifest.json?v=19.56"
-
-      },
-      {
-        name: "Toastcounter - Toastmasters Timer",
-        nameKey: "toastcounter_10bwjly_name",
-        descriptionKey: "toastcounter_10bwjly_desc",
-        icon: "icons/pwa/toastcounter_10bwjly.webp",
-        url: "https://toastcounter-dev.michsan.web.id/",
-        manifestUrl: "https://toastcounter-dev.michsan.web.id/manifest.webmanifest"
-
-      },
-      {
-        name: "MeteoVia 2.3 International",
-        nameKey: "meteovia_2_3_international_name",
-        descriptionKey: "meteovia_2_3_international_desc",
-        icon: "icons/pwa/meteovia_2_3_international.webp",
-        url: "https://meteovia.app/",
-        manifestUrl: "https://meteovia.app/manifest.webmanifest"
-
-      },
-      {
-        name: "PienoVia · Prezzi carburanti",
-        nameKey: "pienovia_prezzi_carburanti_name",
-        descriptionKey: "pienovia_prezzi_carburanti_desc",
-        icon: "icons/pwa/pienovia_prezzi_carburanti.webp",
-        url: "https://pienovia-mobile.vercel.app/",
-        manifestUrl: "https://pienovia-mobile.vercel.app/manifest.webmanifest"
-
-      },
-      {
-        name: "SMDownloader — Social Media Downloader",
-        nameKey: "smdownloader_name",
-        descriptionKey: "smdownloader_desc",
-        icon: "icons/pwa/smdownloader.webp",
-        url: "https://www.smdownloader.com/",
-        manifestUrl: "https://www.smdownloader.com/manifest.webmanifest"
-,
-        manifestId: "https://www.smdownloader.com/"
-
-      },
-      {
-        name: "SavePop",
-        nameKey: "savepop_name",
-        descriptionKey: "savepop_desc",
-        icon: "icons/pwa/savepop.webp",
-        url: "https://savepop.app/",
-        manifestUrl: "https://savepop.app/manifest.webmanifest?v=v9"
-
-      },
-      {
-        name: "PienoVia · Prezzi carburanti",
-        nameKey: "pienovia_prezzi_carburanti_1dnu2w5_name",
-        descriptionKey: "pienovia_prezzi_carburanti_1dnu2w5_desc",
-        icon: "icons/pwa/pienovia_prezzi_carburanti_1dnu2w5.webp",
-        url: "https://pienovia-mobile-standard.vercel.app/",
-        manifestUrl: "https://pienovia-mobile-standard.vercel.app/manifest.webmanifest"
-
-      },
-      {
-        name: "Vihan Pump Tabriz (ویهان پمپ تبریز)",
-        nameKey: "wyhn_pmp_tbryz_name",
-        descriptionKey: "wyhn_pmp_tbryz_desc",
-        icon: "icons/pwa/wyhn_pmp_tbryz.webp",
-        url: "https://vihanpump.ir/",
-        manifestUrl: "https://vihanpump.ir/manifest.webmanifest"
-
-      },
-      {
-        name: "Phoenix Webcam",
-        nameKey: "phoenix_webcam_name",
-        descriptionKey: "phoenix_webcam_desc",
-        icon: "icons/pwa/phoenix_webcam.webp",
-        url: "https://ahnuphoenixwebcam.com/",
-        manifestUrl: "https://ahnuphoenixwebcam.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Dönüştür.net",
-        nameKey: "donustur_net_name",
-        descriptionKey: "donustur_net_desc",
-        icon: "icons/pwa/donustur_net.webp",
-        url: "https://donustur.net/",
-        manifestUrl: "https://donustur.net/manifest.webmanifest"
-
-      },
-      {
-        name: "FileRoost PDF",
-        nameKey: "fileroost_pdf_name",
-        descriptionKey: "fileroost_pdf_desc",
-        icon: "icons/pwa/fileroost_pdf.webp",
-        url: "https://fileroost-pdf.pages.dev/",
-        manifestUrl: "https://fileroost-pdf.pages.dev/manifest.webmanifest"
-
-      },
-      {
-        name: "ArcDex",
-        nameKey: "arcdex_name",
-        descriptionKey: "arcdex_desc",
-        icon: "icons/pwa/arcdex.webp",
-        url: "https://arcdex.app/",
-        manifestUrl: "https://arcdex.app/api/apps/6a21d9b12959b1066ce1f19d/functions/getPwaManifest?v=arcdex-build-1797146941301"
-,
-        manifestId: "https://arcdex.app/?source=pwa"
-
-      },
-      {
-        name: "BrakeTime",
-        nameKey: "braketime_name",
-        descriptionKey: "braketime_desc",
-        icon: "icons/pwa/braketime.webp",
-        url: "https://www.flybraketime.com/",
-        manifestUrl: "https://www.flybraketime.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Scan & Collect",
-        nameKey: "scan_collect_name",
-        descriptionKey: "scan_collect_desc",
-        icon: "icons/pwa/scan_collect.webp",
-        url: "https://www.mtgdecktools.com/scan-and-collect",
-        manifestUrl: "https://www.mtgdecktools.com/scan-and-collect/manifest.webmanifest"
-
-      },
-      {
-        name: "Siteward",
-        nameKey: "siteward_name",
-        descriptionKey: "siteward_desc",
-        icon: "icons/pwa/siteward.webp",
-        url: "https://siteward.pages.dev/",
-        manifestUrl: "https://siteward.pages.dev/manifest.webmanifest"
-
-      },
-      {
-        name: "Savoclip – Video Downloader",
-        nameKey: "savoclip_name",
-        descriptionKey: "savoclip_desc",
-        icon: "icons/pwa/savoclip.webp",
-        url: "https://savoclip.com/",
-        manifestUrl: "https://savoclip.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Y2Mate Official",
-        nameKey: "y2mate_official_name",
-        descriptionKey: "y2mate_official_desc",
-        icon: "icons/pwa/y2mate_official.webp",
-        url: "https://y2mate-official.com/",
-        manifestUrl: "https://y2mate-official.com/site.webmanifest"
-
-      },
-      {
-        name: "P7mapri",
-        nameKey: "p7mapri_name",
-        descriptionKey: "p7mapri_desc",
-        icon: "icons/pwa/p7mapri.webp",
-        url: "https://p7mapri.zinobits.com/",
-        manifestUrl: "https://p7mapri.zinobits.com/manifest.webmanifest"
-,
-        manifestId: "https://p7mapri.zinobits.com/"
-
-      },
-      {
-        name: "Eggspected",
-        nameKey: "eggspected_name",
-        descriptionKey: "eggspected_desc",
-        icon: "icons/pwa/eggspected.webp",
-        url: "https://app.eggspected.com/",
-        manifestUrl: "https://app.eggspected.com/manifest.webmanifest"
-
-      },
-      {
-        name: "LSFP Converter",
-        nameKey: "lsfp_converter_name",
-        descriptionKey: "lsfp_converter_desc",
-        icon: "icons/pwa/lsfp_converter.webp",
-        url: "https://lsfp.leleleling.site/",
-        manifestUrl: "https://lsfp.leleleling.site/manifest.json"
-,
-        manifestId: "https://lsfp.leleleling.site/index.html"
-
-      },
-      {
-        name: "Speedometer",
-        nameKey: "speedometer_name",
-        descriptionKey: "speedometer_desc",
-        icon: "icons/pwa/speedometer.webp",
-        url: "https://speed.hertzmc.com/",
-        manifestUrl: "https://speed.hertzmc.com/manifest.webmanifest"
-
-      },
-      {
-        name: "fixmint — instant fixes",
-        nameKey: "fixmint_name",
-        descriptionKey: "fixmint_desc",
-        icon: "icons/pwa/fixmint.webp",
-        url: "https://fixmint.cc/",
-        manifestUrl: "https://fixmint.cc/manifest.webmanifest"
-
-      },
-      {
-        name: "Fizzdoc — private document tools",
-        nameKey: "fizzdoc_name",
-        descriptionKey: "fizzdoc_desc",
-        icon: "icons/pwa/fizzdoc.webp",
-        url: "https://fizzdoc.com",
-        manifestUrl: "https://fizzdoc.com/manifest.webmanifest"
-,
-        manifestId: "https://fizzdoc.com/"
-
-      },
-      {
-        name: "IA Gratis",
-        nameKey: "ia_gratis_name",
-        descriptionKey: "ia_gratis_desc",
-        icon: "icons/pwa/ia_gratis.webp",
-        url: "https://iagratis.app/",
-        manifestUrl: "https://iagratis.app/manifest.webmanifest?l=es"
-
-      },
-      {
-        name: "Poultry Farm (مزرعة دواجن)",
-        nameKey: "dwjny_name",
-        descriptionKey: "dwjny_desc",
-        icon: "icons/pwa/dwjny.webp",
-        url: "https://mohadarti.pages.dev/dawajeni/",
-        manifestUrl: "https://mohadarti.pages.dev/dawajeni/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/dawajeni?utm=pwa"
-
-      },
-      {
-        name: "Meter Folio",
-        nameKey: "meter_folio_name",
-        descriptionKey: "meter_folio_desc",
-        icon: "icons/pwa/meter_folio.webp",
-        url: "https://kapapps-utilities.web.app/meterfolio/try/",
-        manifestUrl: "https://kapapps-utilities.web.app/meterfolio/try/manifest.webmanifest"
-
-      },
-      {
-        name: "Jellymeter",
-        nameKey: "jellymeter_name",
-        descriptionKey: "jellymeter_desc",
-        icon: "icons/pwa/jellymeter.webp",
-        url: "https://jellymeter.com/en",
-        manifestUrl: "https://jellymeter.com/manifest/en.webmanifest"
-
-      },
-      {
-        name: "LighterPics",
-        nameKey: "lighterpics_name",
-        descriptionKey: "lighterpics_desc",
-        icon: "icons/pwa/lighterpics.webp",
-        url: "https://lighterpics.com/",
-        manifestUrl: "https://lighterpics.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Easy Calling",
-        nameKey: "easy_calling_name",
-        descriptionKey: "easy_calling_desc",
-        icon: "icons/pwa/easy_calling.webp",
-        url: "https://www.easyinternationalcalls.com/en/",
-        manifestUrl: "https://www.easyinternationalcalls.com/site.webmanifest?v=5"
-
-      },
-      {
-        name: "SchengenDummyTicket.com",
-        nameKey: "schengendummyticket_com_name",
-        descriptionKey: "schengendummyticket_com_desc",
-        icon: "icons/pwa/schengendummyticket_com.webp",
-        url: "https://schengendummyticket.com/",
-        manifestUrl: "https://schengendummyticket.com/site.webmanifest"
-,
-        manifestId: "https://schengendummyticket.com/"
-
-      },
-      {
-        name: "FlyTool",
-        nameKey: "flytool_name",
-        descriptionKey: "flytool_desc",
-        icon: "icons/pwa/flytool.webp",
-        url: "http://impatrick.blog/FlyTool/",
-        manifestUrl: "http://impatrick.blog/FlyTool/manifest.webmanifest"
-
-      },
-      {
-        name: "3D Stage Lighting Simulator — WUYESTAGE",
-        nameKey: "app_3d_stage_lighting_simulator_name",
-        descriptionKey: "app_3d_stage_lighting_simulator_desc",
-        icon: "icons/pwa/app_3d_stage_lighting_simulator.webp",
-        url: "https://wuyestage.com/stage-lighting-simulator/",
-        manifestUrl: "https://wuyestage.com/wp-content/themes/ai-site-theme/assets/pwa/stage-lighting-simulator.webmanifest"
-
-      },
-      {
-        name: "Life counter",
-        nameKey: "life_counter_name",
-        descriptionKey: "life_counter_desc",
-        icon: "icons/pwa/life_counter.webp",
-        url: "https://nenadalm.github.io/life-counter/",
-        manifestUrl: "https://nenadalm.github.io/life-counter/manifest.json?v=fb7127f5f3319d5b5e86dc5e7fc328c83395273c"
-,
-        manifestId: "https://nenadalm.github.io/life-counter/index.html"
-
-      },
-      {
-        name: "Greengrocer (محل خضار)",
-        nameKey: "khdry_name",
-        descriptionKey: "khdry_desc",
-        icon: "icons/pwa/khdry.webp",
-        url: "https://mohadarti.pages.dev/khodari/",
-        manifestUrl: "https://mohadarti.pages.dev/khodari/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/khodari?utm=pwa"
-
-      },
-      {
-        name: "Goldsmiths (صاغة)",
-        nameKey: "sy_gy_name",
-        descriptionKey: "sy_gy_desc",
-        icon: "icons/pwa/sy_gy.webp",
-        url: "https://mohadarti.pages.dev/sayeghi/",
-        manifestUrl: "https://mohadarti.pages.dev/sayeghi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/sayeghi?utm=pwa"
-
-      },
-      {
-        name: "Confere Rescisão — Confira sua rescisão",
-        nameKey: "confere_rescisao_name",
-        descriptionKey: "confere_rescisao_desc",
-        icon: "icons/pwa/confere_rescisao.webp",
-        url: "https://confererescisao.com.br/",
-        manifestUrl: "https://confererescisao.com.br/manifest.webmanifest"
-,
-        manifestId: "https://confererescisao.com.br/?source=pwa"
-
-      },
-      {
-        name: "Crop Calculator (حساب الزرع)",
-        nameKey: "mzraaty_name",
-        descriptionKey: "mzraaty_desc",
-        icon: "icons/pwa/mzraaty.webp",
-        url: "https://mazra3ty.pages.dev/",
-        manifestUrl: "https://mazra3ty.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://mazra3ty.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Nexus Web Utilities",
-        nameKey: "nexus_web_utilities_name",
-        descriptionKey: "nexus_web_utilities_desc",
-        icon: "icons/pwa/nexus_web_utilities.webp",
-        url: "https://nexuswebutilities.com/",
-        manifestUrl: "https://nexuswebutilities.com/manifest.webmanifest?rev=20261204-1"
-,
-        manifestId: "https://nexuswebutilities.com/"
-
-      },
-      {
-        name: "PullClip Video Downloader",
-        nameKey: "pullclip_video_downloader_name",
-        descriptionKey: "pullclip_video_downloader_desc",
-        icon: "icons/pwa/pullclip_video_downloader.webp",
-        url: "https://pullclipvid.com/",
-        manifestUrl: "https://pullclipvid.com/manifest.webmanifest"
-
-      },
-      {
-        name: "MouseTestLab",
-        nameKey: "mousetestlab_name",
-        descriptionKey: "mousetestlab_desc",
-        icon: "icons/pwa/mousetestlab.webp",
-        url: "https://mousetestlab.com/",
-        manifestUrl: "https://mousetestlab.com/site.webmanifest"
-,
-        manifestId: "https://mousetestlab.com/"
-
-      },
-      {
-        name: "Stylish Name Checker",
-        nameKey: "stylish_name_checker_name",
-        descriptionKey: "stylish_name_checker_desc",
-        icon: "icons/pwa/stylish_name_checker.webp",
-        url: "https://stylishnamechecker.com/",
-        manifestUrl: "https://stylishnamechecker.com/manifest.webmanifest"
-
-      },
-      {
-        name: "The Art of Time with brijesh",
-        nameKey: "the_art_of_time_with_brijesh_name",
-        descriptionKey: "the_art_of_time_with_brijesh_desc",
-        icon: "icons/pwa/the_art_of_time_with_brijesh.webp",
-        url: "https://strong-marzipan-12e18a.netlify.app/",
-        manifestUrl: "https://strong-marzipan-12e18a.netlify.app/manifest.json"
-
-      },
-      {
-        name: "Thingvita",
-        nameKey: "thingvita_name",
-        descriptionKey: "thingvita_desc",
-        icon: "icons/pwa/thingvita.webp",
-        url: "https://thingvita.com/",
-        manifestUrl: "https://thingvita.com/manifest.webmanifest"
-
-      },
-      {
-        name: "JellyKit: free online tools",
-        nameKey: "jellykit_name",
-        descriptionKey: "jellykit_desc",
-        icon: "icons/pwa/jellykit.webp",
-        url: "https://jellykit.tech/",
-        manifestUrl: "https://jellykit.tech/manifest.webmanifest"
-
-      },
-      {
-        name: "İlmek — örgü ve tığ işi araç kutusu",
-        nameKey: "ilmek_name",
-        descriptionKey: "ilmek_desc",
-        icon: "icons/pwa/ilmek.webp",
-        url: "https://rehunt55.github.io/ilmek/",
-        manifestUrl: "https://rehunt55.github.io/ilmek/manifest.webmanifest"
-
-      },
-      {
-        name: "WindBob",
-        nameKey: "windbob_name",
-        descriptionKey: "windbob_desc",
-        icon: "icons/pwa/windbob.webp",
-        url: "https://wind.loudvector.com/?demo",
-        manifestUrl: "https://wind.loudvector.com/manifest-wind.webmanifest"
-
-      },
-      {
-        name: "Butchery (جزارة)",
-        nameKey: "jzrty_name",
-        descriptionKey: "jzrty_desc",
-        icon: "icons/pwa/jzrty.webp",
-        url: "https://mohadarti.pages.dev/jazarti/",
-        manifestUrl: "https://mohadarti.pages.dev/jazarti/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/jazarti?utm=pwa"
-
-      },
-      {
-        name: "Perfumes (عطور)",
-        nameKey: "aatwry_name",
-        descriptionKey: "aatwry_desc",
-        icon: "icons/pwa/aatwry.webp",
-        url: "https://mohadarti.pages.dev/otori/",
-        manifestUrl: "https://mohadarti.pages.dev/otori/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/otori?utm=pwa"
-
-      },
-      {
-        name: "Print Shop (مطبعة)",
-        nameKey: "mtbaaty_name",
-        descriptionKey: "mtbaaty_desc",
-        icon: "icons/pwa/mtbaaty.webp",
-        url: "https://matbaati.pages.dev/",
-        manifestUrl: "https://matbaati.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://matbaati.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "GPX Editor",
-        nameKey: "gpx_editor_name",
-        descriptionKey: "gpx_editor_desc",
-        icon: "icons/pwa/gpx_editor.webp",
-        url: "https://gpxeditor.app/",
-        manifestUrl: "https://gpxeditor.app/site.webmanifest"
-,
-        manifestId: "https://gpxeditor.app/"
-
-      },
-      {
-        name: "Altimeter",
-        nameKey: "altimeter_name",
-        descriptionKey: "altimeter_desc",
-        icon: "icons/pwa/altimeter.webp",
-        url: "https://altitude.hertzmc.com/",
-        manifestUrl: "https://altitude.hertzmc.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Nautica RdP",
-        nameKey: "nautica_rdp_name",
-        descriptionKey: "nautica_rdp_desc",
-        icon: "icons/pwa/nautica_rdp.webp",
-        url: "https://nauticardp.com.ar/",
-        manifestUrl: "https://nauticardp.com.ar/manifest.webmanifest"
-,
-        manifestId: "https://nauticardp.com.ar/"
-
-      },
-      {
-        name: "Label Lens — iPhone Privacy Labels",
-        nameKey: "label_lens_name",
-        descriptionKey: "label_lens_desc",
-        icon: "icons/pwa/label_lens.webp",
-        url: "https://headless-pxrahghuuog-simpletonfacts-140e.wix-site-host.com/label-lens/index.html",
-        manifestUrl: "https://headless-pxrahghuuog-simpletonfacts-140e.wix-site-host.com/label-lens/manifest.json"
-
-      },
-      {
-        name: "Weigh — decide between options in 3 minutes",
-        nameKey: "weigh_name",
-        descriptionKey: "weigh_desc",
-        icon: "icons/pwa/weigh.webp",
-        url: "https://weigh-pwa.web.app/",
-        manifestUrl: "https://weigh-pwa.web.app/manifest.json"
-,
-        manifestId: "https://weigh-pwa.web.app/"
-
-      },
-      {
-        name: "Scan.now",
-        nameKey: "scan_now_name",
-        descriptionKey: "scan_now_desc",
-        icon: "icons/pwa/scan_now.webp",
-        url: "https://scan.now/",
-        manifestUrl: "https://scan.now/site.webmanifest"
-,
-        manifestId: "https://scan.now/"
-
-      },
-      {
-        name: "WP Begleiter – Wärmepumpe.tech",
-        nameKey: "wp_begleiter_name",
-        descriptionKey: "wp_begleiter_desc",
-        icon: "icons/pwa/wp_begleiter.webp",
-        url: "https://xn--wrmepumpe-v2a.tech/app",
-        manifestUrl: "https://xn--wrmepumpe-v2a.tech/wp-app.webmanifest"
-
-      },
-      {
-        name: "Confileo: PDF tools and documents",
-        nameKey: "confileo_name",
-        descriptionKey: "confileo_desc",
-        icon: "icons/pwa/confileo.webp",
-        url: "https://confileo.com/",
-        manifestUrl: "https://confileo.com/assets/app/manifest.en.252d9329.webmanifest"
-
-      },
-      {
-        name: "CrateShift",
-        nameKey: "crateshift_name",
-        descriptionKey: "crateshift_desc",
-        icon: "icons/pwa/crateshift.webp",
-        url: "https://y4hmvmb3ayoh4.ok.kimi.link/",
-        manifestUrl: "https://y4hmvmb3ayoh4.ok.kimi.link/manifest.webmanifest"
-
-      },
-      {
-        name: "China Travel Prep",
-        nameKey: "china_travel_prep_name",
-        descriptionKey: "china_travel_prep_desc",
-        icon: "icons/pwa/china_travel_prep.webp",
-        url: "https://chinatravelprep.com/?utm_source=pwastore&utm_medium=directory&utm_campaign=first100&utm_content=listing_v1",
-        manifestUrl: "https://chinatravelprep.com/manifest.webmanifest"
-,
-        manifestId: "https://chinatravelprep.com/"
-
-      },
-      {
-        name: "Glowy · soft ring light for video calls",
-        nameKey: "glowy_name",
-        descriptionKey: "glowy_desc",
-        icon: "icons/pwa/glowy.webp",
-        url: "https://glowy.t21.dev/",
-        manifestUrl: "https://glowy.t21.dev/manifest.webmanifest"
-
-      },
-      {
-        name: "Look Scanned",
-        nameKey: "look_scanned_name",
-        descriptionKey: "look_scanned_desc",
-        icon: "icons/pwa/look_scanned.webp",
-        url: "https://lookscanned.io/",
-        manifestUrl: "https://lookscanned.io/manifest.webmanifest"
-,
-        manifestId: "https://lookscanned.io/"
-
-      },
-      {
-        name: "Andrii Zhukovskyi",
-        nameKey: "andrii_zhukovskyi_name",
-        descriptionKey: "andrii_zhukovskyi_desc",
-        icon: "icons/wrappers/andrii_zhukovskyi.webp",
-        url2: "../wrappers/andrii_zhukovskyi",
-        apptype2: "wrapper",
-        url: "https://zhukovskyi.space/tools/fileforge/",
-        manifestUrl2: "../wrappers/andrii_zhukovskyi/manifest.json"
-      },
-      {
-        name: "My card wallet",
-        nameKey: "my_card_wallet_name",
-        descriptionKey: "my_card_wallet_desc",
-        icon: "icons/pwa/my_card_wallet.webp",
-        url: "https://cards.1525.pro/wallet/",
-        manifestUrl: "https://cards.1525.pro/wallet/manifest.php?v=256"
-
-      },
-      {
-        name: "Toastcounter - Toastmasters Timer",
-        nameKey: "toastcounter_name",
-        descriptionKey: "toastcounter_desc",
-        icon: "icons/pwa/toastcounter.webp",
-        url: "https://toastcounter.michsan.web.id/",
-        manifestUrl: "https://toastcounter.michsan.web.id/manifest.webmanifest"
-,
-        manifestId: "https://toastcounter.michsan.web.id/"
-
-      },
-      {
-        name: "Golden Hour Activity Tools",
-        nameKey: "golden_hour_activity_tools_name",
-        descriptionKey: "golden_hour_activity_tools_desc",
-        icon: "icons/pwa/golden_hour_activity_tools.webp",
-        url: "https://apps.usefulgoodsco.com/golden-hour-activity-tools/",
-        manifestUrl: "https://apps.usefulgoodsco.com/golden-hour-activity-tools/manifest.webmanifest"
-
-      },
-      {
-        name: "Fieldnote Math Calculators",
-        nameKey: "fieldnote_math_calculators_name",
-        descriptionKey: "fieldnote_math_calculators_desc",
-        icon: "icons/pwa/fieldnote_math_calculators.webp",
-        url: "https://apps.usefulgoodsco.com/fieldnote-math-calculators/",
-        manifestUrl: "https://apps.usefulgoodsco.com/fieldnote-math-calculators/manifest.webmanifest"
-
-      },
-      {
-        name: "SnapTikTK – TikTok Downloader",
-        nameKey: "snaptiktk_name",
-        descriptionKey: "snaptiktk_desc",
-        icon: "icons/pwa/snaptiktk.webp",
-        url: "https://snaptiktk.com/",
-        manifestUrl: "https://snaptiktk.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Generador de Letras",
-        nameKey: "generador_de_letras_name",
-        descriptionKey: "generador_de_letras_desc",
-        icon: "icons/pwa/generador_de_letras.webp",
-        url: "https://generadordeletras.online/",
-        manifestUrl: "https://generadordeletras.online/manifest.webmanifest"
-
-      },
-      {
-        name: "Land Area Measure",
-        nameKey: "land_area_measure_name",
-        descriptionKey: "land_area_measure_desc",
-        icon: "icons/pwa/land_area_measure.webp",
-        url: "https://land.hertzmc.com/",
-        manifestUrl: "https://land.hertzmc.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Dukan: Today in Kurdistan",
-        nameKey: "dukan_name",
-        descriptionKey: "dukan_desc",
-        icon: "icons/pwa/dukan.webp",
-        url: "https://dukanerbil.com/en/today/",
-        manifestUrl: "https://dukanerbil.com/manifest-en.webmanifest"
-
-      },
-      {
-        name: "QRApplet",
-        nameKey: "qrapplet_name",
-        descriptionKey: "qrapplet_desc",
-        icon: "icons/pwa/qrapplet.webp",
-        url: "https://qrapplet.com/",
-        manifestUrl: "https://qrapplet.com/manifest.webmanifest"
-,
-        manifestId: "https://qrapplet.com/index.html"
-
-      },
-      {
-        name: "OnePassApps — Free online tools, calculators and browser studios",
-        nameKey: "onepassapps_name",
-        descriptionKey: "onepassapps_desc",
-        icon: "icons/pwa/onepassapps.webp",
-        url: "https://app.onepassapps.com/",
-        manifestUrl: "https://app.onepassapps.com/site.webmanifest"
-
-      },
-      {
-        name: "Penvy",
-        nameKey: "penvy_name",
-        descriptionKey: "penvy_desc",
-        icon: "icons/pwa/penvy.webp",
-        url: "https://penvy.app/",
-        manifestUrl: "https://penvy.app/manifest.webmanifest"
-
-      },
-      {
-        name: "Rehab and Therapy (تأهيل وعلاج)",
-        nameKey: "aaljy_name",
-        descriptionKey: "aaljy_desc",
-        icon: "icons/pwa/aaljy.webp",
-        url: "https://mohadarti.pages.dev/elagi/",
-        manifestUrl: "https://mohadarti.pages.dev/elagi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/elagi?utm=pwa"
-
-      },
-      {
-        name: "Tyre Shop (كاوتش)",
-        nameKey: "kwtshy_name",
-        descriptionKey: "kwtshy_desc",
-        icon: "icons/pwa/kwtshy.webp",
-        url: "https://mohadarti.pages.dev/kawatchi/",
-        manifestUrl: "https://mohadarti.pages.dev/kawatchi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/kawatchi?utm=pwa"
-
-      },
-      {
-        name: "Himamna (هممنا)",
-        nameKey: "hmmn_name",
-        descriptionKey: "hmmn_desc",
-        icon: "icons/pwa/hmmn.webp",
-        url: "https://mohadarti.pages.dev/hamamna/",
-        manifestUrl: "https://mohadarti.pages.dev/hamamna/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/hamamna?utm=pwa"
-
-      },
-      {
-        name: "Maintenance (صيانة)",
-        nameKey: "synty_name",
-        descriptionKey: "synty_desc",
-        icon: "icons/pwa/synty.webp",
-        url: "https://mohadarti.pages.dev/seyanti/",
-        manifestUrl: "https://mohadarti.pages.dev/seyanti/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/seyanti?utm=pwa"
-
-      },
-      {
-        name: "Car Wash (غسيل عربيات)",
-        nameKey: "gsyly_name",
-        descriptionKey: "gsyly_desc",
-        icon: "icons/pwa/gsyly.webp",
-        url: "https://mohadarti.pages.dev/ghaseeli/",
-        manifestUrl: "https://mohadarti.pages.dev/ghaseeli/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/ghaseeli?utm=pwa"
-
-      },
-      {
-        name: "Medical Lab (معمل تحاليل)",
-        nameKey: "maamly_name",
-        descriptionKey: "maamly_desc",
-        icon: "icons/pwa/maamly.webp",
-        url: "https://mohadarti.pages.dev/maamali/",
-        manifestUrl: "https://mohadarti.pages.dev/maamali/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/maamali?utm=pwa"
-
-      },
-      {
-        name: "Our Building (عمارتنا)",
-        nameKey: "aamrtn_name",
-        descriptionKey: "aamrtn_desc",
-        icon: "icons/pwa/aamrtn.webp",
-        url: "https://emartna.pages.dev/",
-        manifestUrl: "https://emartna.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://emartna.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Car Showroom (معرض سيارات)",
-        nameKey: "maardy_name",
-        descriptionKey: "maardy_desc",
-        icon: "icons/pwa/maardy.webp",
-        url: "https://mohadarti.pages.dev/maaradi/",
-        manifestUrl: "https://mohadarti.pages.dev/maaradi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/maaradi?utm=pwa"
-
-      },
-      {
-        name: "Charity Work (عمل خير)",
-        nameKey: "khyrty_name",
-        descriptionKey: "khyrty_desc",
-        icon: "icons/pwa/khyrty.webp",
-        url: "https://mohadarti.pages.dev/khayrati/",
-        manifestUrl: "https://mohadarti.pages.dev/khayrati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/khayrati?utm=pwa"
-
-      },
-      {
-        name: "My Routine (روتيني)",
-        nameKey: "rwtyny_name",
-        descriptionKey: "rwtyny_desc",
-        icon: "icons/pwa/rwtyny.webp",
-        url: "https://routini-epc.pages.dev/",
-        manifestUrl: "https://routini-epc.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://routini-epc.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Animal Care (رعاية الحيوان)",
-        nameKey: "hywny_name",
-        descriptionKey: "hywny_desc",
-        icon: "icons/pwa/hywny.webp",
-        url: "https://hayawani.pages.dev/",
-        manifestUrl: "https://hayawani.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://hayawani.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "My Services (خدماتي)",
-        nameKey: "khdmty_name",
-        descriptionKey: "khdmty_desc",
-        icon: "icons/pwa/khdmty.webp",
-        url: "https://khadamati-5te.pages.dev/",
-        manifestUrl: "https://khadamati-5te.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://khadamati-5te.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Ornamental Plants (نباتات الزينة)",
-        nameKey: "nbtty_name",
-        descriptionKey: "nbtty_desc",
-        icon: "icons/pwa/nbtty.webp",
-        url: "https://nabatati.pages.dev/",
-        manifestUrl: "https://nabatati.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://nabatati.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Mobile Shop (محل موبايلات)",
-        nameKey: "mwbyly_name",
-        descriptionKey: "mwbyly_desc",
-        icon: "icons/pwa/mwbyly.webp",
-        url: "https://mobayli.pages.dev/",
-        manifestUrl: "https://mobayli.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://mobayli.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Laundry (مغسلة)",
-        nameKey: "mgslty_name",
-        descriptionKey: "mgslty_desc",
-        icon: "icons/pwa/mgslty.webp",
-        url: "https://maghsalti.pages.dev/",
-        manifestUrl: "https://maghsalti.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://maghsalti.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Bakery (مخبز)",
-        nameKey: "mkhbzy_name",
-        descriptionKey: "mkhbzy_desc",
-        icon: "icons/pwa/mkhbzy.webp",
-        url: "https://makhbazi.pages.dev/",
-        manifestUrl: "https://makhbazi.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://makhbazi.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Sweet Shop (محل حلويات)",
-        nameKey: "hlwny_name",
-        descriptionKey: "hlwny_desc",
-        icon: "icons/pwa/hlwny.webp",
-        url: "https://halawani.pages.dev/",
-        manifestUrl: "https://halawani.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://halawani.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Salon (صالون)",
-        nameKey: "slwny_name",
-        descriptionKey: "slwny_desc",
-        icon: "icons/pwa/slwny.webp",
-        url: "https://saloni-eg.pages.dev/",
-        manifestUrl: "https://saloni-eg.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://saloni-eg.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Veterinary Clinic (عيادة بيطرية)",
-        nameKey: "bytry_name",
-        descriptionKey: "bytry_desc",
-        icon: "icons/pwa/bytry.webp",
-        url: "https://baytari.pages.dev/",
-        manifestUrl: "https://baytari.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://baytari.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "TypeMatchup Pokémon Type Calculator",
-        nameKey: "typematchup_name",
-        descriptionKey: "typematchup_desc",
-        icon: "icons/pwa/typematchup.webp",
-        url: "https://www.typematchup.org/",
-        manifestUrl: "https://www.typematchup.org/manifest.webmanifest"
-,
-        manifestId: "https://www.typematchup.org/"
-
-      },
-      {
-        name: "TwirlPick: spin the wheel and random pickers",
-        nameKey: "twirlpick_name",
-        descriptionKey: "twirlpick_desc",
-        icon: "icons/pwa/twirlpick.webp",
-        url: "https://twirlpick.com/",
-        manifestUrl: "https://twirlpick.com/manifest.webmanifest"
-,
-        manifestId: "https://twirlpick.com/"
-
-      },
-      {
-        name: "Offcut Ledger",
-        nameKey: "offcut_ledger_name",
-        descriptionKey: "offcut_ledger_desc",
-        icon: "icons/pwa/offcut_ledger.webp",
-        url: "https://kapapps-utilities.web.app/offcutledger/try/",
-        manifestUrl: "https://kapapps-utilities.web.app/offcutledger/try/manifest.webmanifest"
-
-      },
-      {
-        name: "CarFix.am — AI car damage assessment",
-        nameKey: "carfix_am_name",
-        descriptionKey: "carfix_am_desc",
-        icon: "icons/pwa/carfix_am.webp",
-        url: "https://carfix.am/",
-        manifestUrl: "https://carfix.am/manifest.webmanifest"
-,
-        manifestId: "https://carfix.am/"
-
-      },
-      {
-        name: "Sound Meter",
-        nameKey: "sound_meter_name",
-        descriptionKey: "sound_meter_desc",
-        icon: "icons/pwa/sound_meter.webp",
-        url: "https://sound.hertzmc.com/",
-        manifestUrl: "https://sound.hertzmc.com/manifest.webmanifest"
-
-      },
-      {
-        name: "PiSpace Tools",
-        nameKey: "pispace_tools_name",
-        descriptionKey: "pispace_tools_desc",
-        icon: "icons/pwa/pispace_tools.webp",
-        url: "https://tools.pispace.eu/",
-        manifestUrl: "https://tools.pispace.eu/manifest.webmanifest"
-,
-        manifestId: "https://tools.pispace.eu/"
-
-      },
-      {
-        name: "PDFHANA Free PDF Tools (PDFHANA 무료 PDF 도구)",
-        nameKey: "pdfhana_muryo_pdf_dogu_name",
-        descriptionKey: "pdfhana_muryo_pdf_dogu_desc",
-        icon: "icons/pwa/pdfhana_muryo_pdf_dogu.webp",
-        url: "https://pdfhana.com/",
-        manifestUrl: "https://pdfhana.com/site.webmanifest"
-
-      },
-      {
-        name: "Thumbs PDF",
-        nameKey: "thumbs_pdf_name",
-        descriptionKey: "thumbs_pdf_desc",
-        icon: "icons/pwa/thumbs_pdf.webp",
-        url: "https://thumbspdf.com/",
-        manifestUrl: "https://thumbspdf.com/manifest.webmanifest"
-
-      },
-      {
-        name: "BountyScope",
-        nameKey: "bountyscope_name",
-        descriptionKey: "bountyscope_desc",
-        icon: "icons/pwa/bountyscope.webp",
-        url: "https://app.bountyscope.app/",
-        manifestUrl: "https://app.bountyscope.app/manifest.webmanifest"
-
-      },
-      {
-        name: "Pix Fácil",
-        nameKey: "pix_facil_name",
-        descriptionKey: "pix_facil_desc",
-        icon: "icons/pwa/pix_facil.webp",
-        url: "https://pix-facil.wasmer.app/",
-        manifestUrl: "https://pix-facil.wasmer.app/manifest.json"
-
-      },
-      {
-        name: "NUIKA ScanGuard",
-        nameKey: "nuika_scanguard_name",
-        descriptionKey: "nuika_scanguard_desc",
-        icon: "icons/pwa/nuika_scanguard.webp",
-        url: "https://headless-gbohbtcmzfw-nuika85ai-1409.wix-site-host.com/",
-        manifestUrl: "https://headless-gbohbtcmzfw-nuika85ai-1409.wix-site-host.com/manifest.json"
-,
-        manifestId: "https://headless-gbohbtcmzfw-nuika85ai-1409.wix-site-host.com/"
-
-      },
-      {
-        name: "E7 Imenik",
-        nameKey: "e7_imenik_name",
-        descriptionKey: "e7_imenik_desc",
-        icon: "icons/pwa/e7_imenik.webp",
-        url: "https://e7imenik.tumenko.net/",
-        manifestUrl: "https://e7imenik.tumenko.net/manifest.webmanifest"
-
-      },
-      {
-        name: "ZIPZAX: Free Online Tools",
-        nameKey: "zipzax_name",
-        descriptionKey: "zipzax_desc",
-        icon: "icons/pwa/zipzax.webp",
-        url: "https://zipzax.com/",
-        manifestUrl: "https://zipzax.com/manifest.webmanifest"
-,
-        manifestId: "https://zipzax.com/"
-
-      },
-      {
-        name: "Pony Natur Guide",
-        nameKey: "pony_natur_guide_name",
-        descriptionKey: "pony_natur_guide_desc",
-        icon: "icons/pwa/pony_natur_guide.webp",
-        url: "https://ponynatur.de/ponyguide/",
-        manifestUrl: "https://ponynatur.de/ponyguide/manifest.webmanifest"
-,
-        manifestId: "https://ponynatur.de/ponyguide/"
-
-      },
-      {
-        name: "CheckWeedNY",
-        nameKey: "checkweedny_name",
-        descriptionKey: "checkweedny_desc",
-        icon: "icons/pwa/checkweedny.webp",
-        url: "https://checkweedny.com/",
-        manifestUrl: "https://checkweedny.com/manifest.webmanifest"
-
-      },
-      {
-        name: "g.Studio",
-        nameKey: "g_studio_name",
-        descriptionKey: "g_studio_desc",
-        icon: "icons/pwa/g_studio.webp",
-        url: "https://googlebook.studio/",
-        manifestUrl: "https://googlebook.studio/manifest.webmanifest"
-
-      },
-      {
-        name: "ProofOfHuman",
-        nameKey: "proofofhuman_name",
-        descriptionKey: "proofofhuman_desc",
-        icon: "icons/pwa/proofofhuman.webp",
-        url: "https://proof-of-human.org/",
-        manifestUrl: "https://proof-of-human.org/manifest.json"
-,
-        manifestId: "https://proof-of-human.org/?source=pwa"
-
-      },
-      {
-        name: "ZIPN",
-        nameKey: "zipn_name",
-        descriptionKey: "zipn_desc",
-        icon: "icons/wrappers/zipn.webp",
-        url2: "../wrappers/zipn",
-        apptype2: "wrapper",
-        url: "https://zipn.app/lang.en",
-        manifestUrl2: "../wrappers/zipn/manifest.json"
-      },
-      {
-        name: "500ToolBox",
-        nameKey: "app_500toolbox_name",
-        descriptionKey: "app_500toolbox_desc",
-        icon: "icons/pwa/app_500toolbox.webp",
-        url: "https://www.500toolbox.com/",
-        manifestUrl: "https://www.500toolbox.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Steady Trades Material Estimators",
-        nameKey: "steady_trades_name",
-        descriptionKey: "steady_trades_desc",
-        icon: "icons/pwa/steady_trades.webp",
-        url: "https://apps.usefulgoodsco.com/steady-trades-material-estimators/",
-        manifestUrl: "https://apps.usefulgoodsco.com/steady-trades-material-estimators/manifest.webmanifest"
-
-      },
-      {
-        name: "Steady Home Kitchen Calculators",
-        nameKey: "steady_home_name",
-        descriptionKey: "steady_home_desc",
-        icon: "icons/pwa/steady_home.webp",
-        url: "https://apps.usefulgoodsco.com/steady-home-kitchen-calculators/",
-        manifestUrl: "https://apps.usefulgoodsco.com/steady-home-kitchen-calculators/manifest.webmanifest"
-
-      },
-      {
-        name: "Steady Days Date and Pay Calculators",
-        nameKey: "steady_days_name",
-        descriptionKey: "steady_days_desc",
-        icon: "icons/pwa/steady_days.webp",
-        url: "https://apps.usefulgoodsco.com/steady-days-date-and-pay-calculators/",
-        manifestUrl: "https://apps.usefulgoodsco.com/steady-days-date-and-pay-calculators/manifest.webmanifest"
-
-      },
-      {
-        name: "Paper & Pattern Quilt Calculators",
-        nameKey: "paper_pattern_name",
-        descriptionKey: "paper_pattern_desc",
-        icon: "icons/pwa/paper_pattern.webp",
-        url: "https://apps.usefulgoodsco.com/paper-and-pattern-quilt-calculators/",
-        manifestUrl: "https://apps.usefulgoodsco.com/paper-and-pattern-quilt-calculators/manifest.webmanifest"
-
-      },
-      {
-        name: "Small Signal Audio Calculators",
-        nameKey: "audio_calc_name",
-        descriptionKey: "audio_calc_desc",
-        icon: "icons/pwa/audio_calc.webp",
-        url: "https://apps.usefulgoodsco.com/small-signal-audio-calculators/",
-        manifestUrl: "https://apps.usefulgoodsco.com/small-signal-audio-calculators/manifest.webmanifest"
-
-      },
-      {
-        name: "TodayTally",
-        nameKey: "todaytally_name",
-        descriptionKey: "todaytally_desc",
-        icon: "icons/pwa/todaytally.webp",
-        url: "https://todaytally.com/",
-        manifestUrl: "https://todaytally.com/site.webmanifest"
-
-      },
-      {
-        name: "ToolBuddy Smart, Private & Instant Tools",
-        nameKey: "toolbuddy_name",
-        descriptionKey: "toolbuddy_desc",
-        icon: "icons/pwa/toolbuddy.webp",
-        url: "https://www.toolbuddy.io/",
-        manifestUrl: "https://www.toolbuddy.io/manifest.webmanifest"
-,
-        manifestId: "https://www.toolbuddy.io/"
-
-      },
-      {
-        name: "Labelarium",
-        nameKey: "labelarium_name",
-        descriptionKey: "labelarium_desc",
-        icon: "icons/pwa/labelarium.webp",
-        url: "https://labelarium.com/",
-        manifestUrl: "https://labelarium.com/manifest.webmanifest"
-
-      },
-      {
-        name: "CALC",
-        nameKey: "calc_name",
-        descriptionKey: "calc_desc",
-        icon: "icons/pwa/calc.webp",
-        url: "https://calc.lat/",
-        manifestUrl: "https://calc.lat/manifest.json"
-,
-        manifestId: "https://calc.lat/"
-
-      },
-      {
-        name: "PDF Compressor",
-        nameKey: "pdf_compressor_name",
-        descriptionKey: "pdf_compressor_desc",
-        icon: "icons/pwa/pdf_compressor.webp",
-        url: "https://pdfcompressor.cc/",
-        manifestUrl: "https://pdfcompressor.cc/manifest.webmanifest"
-,
-        manifestId: "https://pdfcompressor.cc/"
-
-      },
-      {
-        name: "NorthernBeaches.Surf",
-        nameKey: "northernbeaches_surf_name",
-        descriptionKey: "northernbeaches_surf_desc",
-        icon: "icons/pwa/northernbeaches_surf.webp",
-        url: "https://conditions.northernbeaches.surf/",
-        manifestUrl: "https://conditions.northernbeaches.surf/manifest.webmanifest"
-,
-        manifestId: "https://conditions.northernbeaches.surf/"
-
-      },
-      {
-        name: "TimerKit",
-        nameKey: "timerkit_name",
-        descriptionKey: "timerkit_desc",
-        icon: "icons/pwa/timerkit.webp",
-        url: "https://timerkit.app/",
-        manifestUrl: "https://timerkit.app/manifest.webmanifest"
-
-      },
-      {
-        name: "ToolKnit - 129 Free Browser-Based Online Tools",
-        nameKey: "toolknit_name",
-        descriptionKey: "toolknit_desc",
-        icon: "icons/pwa/toolknit.webp",
-        url: "https://toolknit.com/",
-        manifestUrl: "https://toolknit.com/manifest.json"
-,
-        manifestId: "https://toolknit.com/"
-
-      },
-      {
-        name: "SkyBob",
-        nameKey: "skybob_name",
-        descriptionKey: "skybob_desc",
-        icon: "icons/pwa/skybob.webp",
-        url: "https://sky.loudvector.com/?demo",
-        manifestUrl: "https://sky.loudvector.com/manifest-sky.webmanifest"
-
-      },
-      {
-        name: "Alarm DJ",
-        nameKey: "alarm_dj_name",
-        descriptionKey: "alarm_dj_desc",
-        icon: "icons/pwa/alarm_dj.webp",
-        url: "https://alarmdj.com",
-        manifestUrl: "https://alarmdj.com/manifest.json"
-,
-        manifestId: "https://alarmdj.com/?utm_source=web_app_manifest"
-
-      },
-      {
-        name: "Anyfeat",
-        nameKey: "anyfeat_name",
-        descriptionKey: "anyfeat_desc",
-        icon: "icons/pwa/anyfeat.webp",
-        url: "https://anyfeat.com/",
-        manifestUrl: "https://anyfeat.com/manifest-en.webmanifest"
-
-      },
-      {
-        name: "DevOmniTools",
-        nameKey: "devomnitools_name",
-        descriptionKey: "devomnitools_desc",
-        icon: "icons/pwa/devomnitools.webp",
-        url: "https://www.devomnitools.com/en/",
-        manifestUrl: "https://www.devomnitools.com/site.webmanifest"
-,
-        manifestId: "https://www.devomnitools.com/en/"
-
-      },
-      {
-        name: "ArtboardLab",
-        nameKey: "artboardlab_name",
-        descriptionKey: "artboardlab_desc",
-        icon: "icons/pwa/artboardlab.webp",
-        url: "https://artboardlab.com",
-        manifestUrl: "https://artboardlab.com/manifest.webmanifest"
-,
-        manifestId: "https://artboardlab.com/"
-
-      },
-      {
-        name: "Currency Converter",
-        nameKey: "currency_converter_name",
-        descriptionKey: "currency_converter_desc",
-        icon: "icons/pwa/currency_converter.webp",
-        url: "https://currency-converter.vercel.app/",
-        manifestUrl: "https://currency-converter.vercel.app/manifest.json"
-,
-        manifestId: "https://currency-converter.vercel.app/"
-
-      },
-      {
-        name: "LED Wall Calculator — WUYESTAGE",
-        nameKey: "led_wall_calculator_name",
-        descriptionKey: "led_wall_calculator_desc",
-        icon: "icons/pwa/led_wall_calculator.webp",
-        url: "https://wuyestage.com/led-wall-calculator/",
-        manifestUrl: "https://wuyestage.com/wp-content/themes/ai-site-theme/assets/pwa/led-wall-calculator.webmanifest"
-
-      },
-      {
-        name: "Flowers (ورد وزهور)",
-        nameKey: "zhwry_name",
-        descriptionKey: "zhwry_desc",
-        icon: "icons/pwa/zhwry.webp",
-        url: "https://mohadarti.pages.dev/zohori/",
-        manifestUrl: "https://mohadarti.pages.dev/zohori/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/zohori?utm=pwa"
-
-      },
-      {
-        name: "Beekeeping (نحل)",
-        nameKey: "nhly_name",
-        descriptionKey: "nhly_desc",
-        icon: "icons/pwa/nhly.webp",
-        url: "https://mohadarti.pages.dev/nahali/",
-        manifestUrl: "https://mohadarti.pages.dev/nahali/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/nahali?utm=pwa"
-
-      },
-      {
-        name: "Driving School (مدرسة سواقة)",
-        nameKey: "swqty_name",
-        descriptionKey: "swqty_desc",
-        icon: "icons/pwa/swqty.webp",
-        url: "https://mohadarti.pages.dev/sawaqati/",
-        manifestUrl: "https://mohadarti.pages.dev/sawaqati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/sawaqati?utm=pwa"
-
-      },
-      {
-        name: "Engineering Office (مكتب هندسة)",
-        nameKey: "mhndsy_name",
-        descriptionKey: "mhndsy_desc",
-        icon: "icons/pwa/mhndsy.webp",
-        url: "https://mohadarti.pages.dev/mohandesi/",
-        manifestUrl: "https://mohadarti.pages.dev/mohandesi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/mohandesi?utm=pwa"
-
-      },
-      {
-        name: "Optician (نظارات)",
-        nameKey: "nzrty_name",
-        descriptionKey: "nzrty_desc",
-        icon: "icons/pwa/nzrty.webp",
-        url: "https://mohadarti.pages.dev/nazarti/",
-        manifestUrl: "https://mohadarti.pages.dev/nazarti/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/nazarti?utm=pwa"
-
-      },
-      {
-        name: "Rides (مشاوير)",
-        nameKey: "mshwyry_name",
-        descriptionKey: "mshwyry_desc",
-        icon: "icons/pwa/mshwyry.webp",
-        url: "https://mohadarti.pages.dev/moshaweri/",
-        manifestUrl: "https://mohadarti.pages.dev/moshaweri/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/moshaweri?utm=pwa"
-
-      },
-      {
-        name: "Import (استيراد)",
-        nameKey: "styrdy_name",
-        descriptionKey: "styrdy_desc",
-        icon: "icons/pwa/styrdy.webp",
-        url: "https://istiradi.pages.dev/",
-        manifestUrl: "https://istiradi.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://istiradi.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Rental Management (إدارة الإيجارات)",
-        nameKey: "yjry_name",
-        descriptionKey: "yjry_desc",
-        icon: "icons/pwa/yjry.webp",
-        url: "https://eigari.pages.dev/",
-        manifestUrl: "https://eigari.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://eigari.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Transport Company (شركة نقل)",
-        nameKey: "nqly_name",
-        descriptionKey: "nqly_desc",
-        icon: "icons/pwa/nqly.webp",
-        url: "https://naqli-eg.pages.dev/",
-        manifestUrl: "https://naqli-eg.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://naqli-eg.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Government Transactions (معاملات حكومية)",
-        nameKey: "maamlty_name",
-        descriptionKey: "maamlty_desc",
-        icon: "icons/pwa/maamlty.webp",
-        url: "https://maamalati.pages.dev/",
-        manifestUrl: "https://maamalati.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://maamalati.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Online Seller (تاجر أونلاين)",
-        nameKey: "byaay_name",
-        descriptionKey: "byaay_desc",
-        icon: "icons/pwa/byaay.webp",
-        url: "https://bayya3i.pages.dev/",
-        manifestUrl: "https://bayya3i.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://bayya3i.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Elba Sub & Snorkeling – Isola d'Elba",
-        nameKey: "elba_sub_snorkeling_name",
-        descriptionKey: "elba_sub_snorkeling_desc",
-        icon: "icons/pwa/elba_sub_snorkeling.webp",
-        url: "https://elbanet.org/elbanetapp/elbasub/",
-        manifestUrl: "https://elbanet.org/elbanetapp/elbasub/manifest.json"
-
-      },
-      {
-        name: "Fit Margin",
-        nameKey: "fit_margin_name",
-        descriptionKey: "fit_margin_desc",
-        icon: "icons/pwa/fit_margin.webp",
-        url: "https://kapapps-utilities.web.app/fitmargin/try/",
-        manifestUrl: "https://kapapps-utilities.web.app/fitmargin/try/manifest.webmanifest"
-
-      },
-      {
-        name: "PrivQR - Professional QR Code Generator",
-        nameKey: "privqr_name",
-        descriptionKey: "privqr_desc",
-        icon: "icons/pwa/privqr.webp",
-        url: "https://privqr.com/",
-        manifestUrl: "https://privqr.com/manifest.json"
-,
-        manifestId: "https://privqr.com/"
-
-      },
-      {
-        name: "Long Division Calculator",
-        nameKey: "long_division_calculator_name",
-        descriptionKey: "long_division_calculator_desc",
-        icon: "icons/pwa/long_division_calculator.webp",
-        url: "https://longdivision.app/app/",
-        manifestUrl: "https://longdivision.app/app/manifest.json"
-,
-        manifestId: "https://longdivision.app/app/?source=pwa"
-
-      },
-      {
-        name: "TempinMail - Instant Temporary Email",
-        nameKey: "tempinmail_name",
-        descriptionKey: "tempinmail_desc",
-        icon: "icons/pwa/tempinmail.webp",
-        url: "https://tempinmail.org/",
-        manifestUrl: "https://tempinmail.org/manifest.json"
-,
-        manifestId: "https://tempinmail.org/"
-
-      },
-      {
-        name: "Accumulator Calculator",
-        nameKey: "accumulator_calculator_name",
-        descriptionKey: "accumulator_calculator_desc",
-        icon: "icons/pwa/accumulator_calculator.webp",
-        url: "https://dynamixgo.com/global/accumulator-calculator/",
-        manifestUrl: "https://dynamixgo.com/calc-manifest.json"
-
-      },
-      {
-        name: "ViperIDE",
-        nameKey: "viperide_name",
-        descriptionKey: "viperide_desc",
-        icon: "icons/pwa/viperide.webp",
-        url: "https://viper-ide.org/",
-        manifestUrl: "https://viper-ide.org/manifest.json"
-,
-        manifestId: "https://viper-ide.org/index.html"
-
-      },
-      {
-        name: "PDkef - Free Online PDF Tools",
-        nameKey: "pdkef_name",
-        descriptionKey: "pdkef_desc",
-        icon: "icons/pwa/pdkef.webp",
-        url: "https://pdkef.com/",
-        manifestUrl: "https://pdkef.com/manifest.webmanifest"
-,
-        manifestId: "https://pdkef.com/"
-
-      },
-      {
-        name: "PDF Together (ПДФ вместе)",
-        nameKey: "pdfka_name",
-        descriptionKey: "pdfka_desc",
-        icon: "icons/pwa/pdfka.webp",
-        url: "https://xn--b1adea7apsin.xn--p1ai/",
-        manifestUrl: "https://xn--b1adea7apsin.xn--p1ai/manifest.webmanifest"
-
-      },
-      {
-        name: "Thumbs Video",
-        nameKey: "thumbs_video_name",
-        descriptionKey: "thumbs_video_desc",
-        icon: "icons/pwa/thumbs_video.webp",
-        url: "https://thumbsvideo.com/",
-        manifestUrl: "https://thumbsvideo.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Thumbs QR",
-        nameKey: "thumbs_qr_name",
-        descriptionKey: "thumbs_qr_desc",
-        icon: "icons/pwa/thumbs_qr.webp",
-        url: "https://thumbsqr.com/",
-        manifestUrl: "https://thumbsqr.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Thumbs Text",
-        nameKey: "thumbs_text_name",
-        descriptionKey: "thumbs_text_desc",
-        icon: "icons/pwa/thumbs_text.webp",
-        url: "https://thumbstext.com/",
-        manifestUrl: "https://thumbstext.com/manifest.webmanifest"
-
-      },
-      {
-        name: "listme.name: ranked apps, software and books",
-        nameKey: "listme_name_name",
-        descriptionKey: "listme_name_desc",
-        icon: "icons/pwa/listme_name.webp",
-        url: "https://listme.name/",
-        manifestUrl: "https://listme.name/site.webmanifest"
-
-      },
-      {
-        name: "Adtraxo",
-        nameKey: "adtraxo_name",
-        descriptionKey: "adtraxo_desc",
-        icon: "icons/pwa/adtraxo.webp",
-        url: "https://adtraxo.com/",
-        manifestUrl: "https://adtraxo.com/manifest.webmanifest"
-
-      },
-      {
-        name: "What the QR?",
-        nameKey: "what_the_qr_name",
-        descriptionKey: "what_the_qr_desc",
-        icon: "icons/pwa/what_the_qr.webp",
-        url: "https://wtqr.org/",
-        manifestUrl: "https://wtqr.org/manifest.webmanifest"
-
-      },
-      {
-        name: "QRvote",
-        nameKey: "qrvote_name",
-        descriptionKey: "qrvote_desc",
-        icon: "icons/pwa/qrvote.webp",
-        url: "https://qrvote.org/",
-        manifestUrl: "https://qrvote.org/manifest.webmanifest"
-
-      },
-      {
-        name: "Sydney East and South Local knowledge",
-        nameKey: "sydneysouth_localknowledge_surf_name",
-        descriptionKey: "sydneysouth_localknowledge_surf_desc",
-        icon: "icons/pwa/sydneysouth_localknowledge_surf.webp",
-        url: "https://sydneysouth.localknowledge.surf/",
-        manifestUrl: "https://sydneysouth.localknowledge.surf/manifest.webmanifest"
-,
-        manifestId: "https://sydneysouth.localknowledge.surf/"
-
-      },
-      {
-        name: "Termdeck",
-        nameKey: "termdeck_name",
-        descriptionKey: "termdeck_desc",
-        icon: "icons/pwa/termdeck.webp",
-        url: "https://termdeck.io",
-        manifestUrl: "https://termdeck.io/manifest.webmanifest"
-
-      },
-      {
-        name: "LanzAudio Reader",
-        nameKey: "lanzaudio_reader_name",
-        descriptionKey: "lanzaudio_reader_desc",
-        icon: "icons/pwa/lanzaudio_reader.webp",
-        url: "https://lanzaudio.app/",
-        manifestUrl: "https://lanzaudio.app/manifest.json"
-
-      },
-      {
-        name: "FormatBay – Private File Tools",
-        nameKey: "formatbay_name",
-        descriptionKey: "formatbay_desc",
-        icon: "icons/pwa/formatbay.webp",
-        url: "https://formatbay.com",
-        manifestUrl: "https://formatbay.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Avain",
-        nameKey: "avain_name",
-        descriptionKey: "avain_desc",
-        icon: "icons/pwa/avain.webp",
-        url: "https://avain.app",
-        manifestUrl: "https://avain.app/manifest.json"
-,
-        manifestId: "https://avain.app/"
-
-      },
-      {
-        name: "FilesProcess – Private PDF, Image & Audio Tools",
-        nameKey: "filesprocess_name",
-        descriptionKey: "filesprocess_desc",
-        icon: "icons/pwa/filesprocess.webp",
-        url: "https://filesprocess.com",
-        manifestUrl: "https://filesprocess.com/manifest.webmanifest"
-
-      },
-      {
-        name: "pdfmoo",
-        nameKey: "pdfmoo_name",
-        descriptionKey: "pdfmoo_desc",
-        icon: "icons/pwa/pdfmoo.webp",
-        url: "https://pdfmoo.com/",
-        manifestUrl: "https://pdfmoo.com/site.webmanifest"
-,
-        manifestId: "https://pdfmoo.com/"
-
-      },
-      {
-        name: "UniDocApp",
-        nameKey: "unidocapp_name",
-        descriptionKey: "unidocapp_desc",
-        icon: "icons/pwa/unidocapp.webp",
-        url: "https://unidocapp.com/web_encrypt/",
-        manifestUrl: "https://unidocapp.com/web_encrypt/manifest.json"
-
-      },
-      {
-        name: "Clipboard Share",
-        nameKey: "clipboard_share_name",
-        descriptionKey: "clipboard_share_desc",
-        icon: "icons/pwa/clipboard_share.webp",
-        url: "https://www.clipboardapp.org",
-        manifestUrl: "https://www.clipboardapp.org/manifest.json"
-
-      },
-      {
-        name: "PDFSherpa – Free PDF Tools",
-        nameKey: "pdfsherpa_name",
-        descriptionKey: "pdfsherpa_desc",
-        icon: "icons/pwa/pdfsherpa.webp",
-        url: "https://pdfsherpa.com/",
-        manifestUrl: "https://pdfsherpa.com/manifest.webmanifest"
-,
-        manifestId: "https://pdfsherpa.com/"
-
-      },
-      {
-        name: "Drop & Clean - Local Video & Audio Cleaner",
-        nameKey: "drop_clean_name",
-        descriptionKey: "drop_clean_desc",
-        icon: "icons/pwa/drop_clean.webp",
-        url: "https://dropcleandone.com/",
-        manifestUrl: "https://dropcleandone.com/manifest.webmanifest"
-,
-        manifestId: "https://dropcleandone.com/"
-
-      },
-      {
-        name: "4Dev.Net — Converters & Developer Tools",
-        nameKey: "app_4dev_net_name",
-        descriptionKey: "app_4dev_net_desc",
-        icon: "icons/pwa/app_4dev_net.webp",
-        url: "https://4dev.net/",
-        manifestUrl: "https://4dev.net/site.webmanifest"
-
-      },
-      {
-        name: "FreeBookConvert",
-        nameKey: "freebookconvert_name",
-        descriptionKey: "freebookconvert_desc",
-        icon: "icons/pwa/freebookconvert.webp",
-        url: "https://freebookconvert.com",
-        manifestUrl: "https://freebookconvert.com/manifest.webmanifest"
-
-      },
-      {
-        name: "AccuPDF — Private Client-Side PDF Tools",
-        nameKey: "accupdf_name",
-        descriptionKey: "accupdf_desc",
-        icon: "icons/pwa/accupdf.webp",
-        url: "https://accupdf.com/",
-        manifestUrl: "https://accupdf.com/manifest.json"
-
-      },
-      {
-        name: "Smells like Rain",
-        nameKey: "smells_like_rain_name",
-        descriptionKey: "smells_like_rain_desc",
-        icon: "icons/pwa/smells_like_rain.webp",
-        url: "https://rain.loudvector.com/?demo",
-        manifestUrl: "https://rain.loudvector.com/manifest.webmanifest"
-
-      },
-      {
-        name: "ZTable.io",
-        nameKey: "ztable_io_name",
-        descriptionKey: "ztable_io_desc",
-        icon: "icons/pwa/ztable_io.webp",
-        url: "https://ztable.io/",
-        manifestUrl: "https://ztable.io/manifest.webmanifest"
-,
-        manifestId: "https://ztable.io/"
-
-      },
-      {
-        name: "PDF Mavericks — Free Online PDF Tools",
-        nameKey: "pdf_mavericks_name",
-        descriptionKey: "pdf_mavericks_desc",
-        icon: "icons/pwa/pdf_mavericks.webp",
-        url: "https://www.pdfmavericks.com/",
-        manifestUrl: "https://www.pdfmavericks.com/manifest.webmanifest"
-,
-        manifestId: "https://www.pdfmavericks.com/"
-
-      },
-      {
-        name: "UniStyle",
-        nameKey: "unistyle_name",
-        descriptionKey: "unistyle_desc",
-        icon: "icons/pwa/unistyle.webp",
-        url: "https://unistyle.io",
-        manifestUrl: "https://unistyle.io/manifest.json"
-,
-        manifestId: "https://unistyle.io/index.html"
-
-      },
-      {
-        name: "Tool Kumar · JSON Formatter & Viewer",
-        nameKey: "tool_kumar_name",
-        descriptionKey: "tool_kumar_desc",
-        icon: "icons/pwa/tool_kumar.webp",
-        url: "https://tools.vikasmaur.com/",
-        manifestUrl: "https://tools.vikasmaur.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Stayput file tools",
-        nameKey: "stayput_file_tools_name",
-        descriptionKey: "stayput_file_tools_desc",
-        icon: "icons/pwa/stayput_file_tools.webp",
-        url: "https://stayput.dev/",
-        manifestUrl: "https://stayput.dev/manifest.webmanifest"
-,
-        manifestId: "https://stayput.dev/"
-
-      },
-      {
-        name: "Slay PDF",
-        nameKey: "slay_pdf_name",
-        descriptionKey: "slay_pdf_desc",
-        icon: "icons/pwa/slay_pdf.webp",
-        url: "https://slaypdf.com/",
-        manifestUrl: "https://slaypdf.com/manifest.webmanifest"
-
-      },
-      {
-        name: "SafeUnfollow.app",
-        nameKey: "safeunfollow_app_name",
-        descriptionKey: "safeunfollow_app_desc",
-        icon: "icons/pwa/safeunfollow_app.webp",
-        url: "https://safeunfollow.app",
-        manifestUrl: "https://safeunfollow.app/manifest.webmanifest"
-
-      },
-      {
-        name: "RedactPal — redact before you share",
-        nameKey: "redactpal_name",
-        descriptionKey: "redactpal_desc",
-        icon: "icons/pwa/redactpal.webp",
-        url: "https://redactpal.com",
-        manifestUrl: "https://redactpal.com/manifest.webmanifest"
-
-      },
-      {
-        name: "RealtimeClipboard",
-        nameKey: "realtimeclipboard_name",
-        descriptionKey: "realtimeclipboard_desc",
-        icon: "icons/pwa/realtimeclipboard.webp",
-        url: "https://realtimeclipboard.com/",
-        manifestUrl: "https://realtimeclipboard.com/manifest.webmanifest"
-,
-        manifestId: "https://realtimeclipboard.com/app"
-
-      },
-      {
-        name: "QR Code Crafter",
-        nameKey: "qr_code_crafter_name",
-        descriptionKey: "qr_code_crafter_desc",
-        icon: "icons/pwa/qr_code_crafter.webp",
-        url: "https://qrcodecrafter.com/",
-        manifestUrl: "https://qrcodecrafter.com/manifest.json"
-
-      },
-      {
-        name: "QR Code Generator",
-        nameKey: "qr_code_generator_name",
-        descriptionKey: "qr_code_generator_desc",
-        icon: "icons/pwa/qr_code_generator.webp",
-        url: "https://qr-code-generator.vercel.app/",
-        manifestUrl: "https://qr-code-generator.vercel.app/manifest.json"
-,
-        manifestId: "https://qr-code-generator.vercel.app/"
-
-      },
-      {
-        name: "Markdown to PDF",
-        nameKey: "markdown_to_pdf_name",
-        descriptionKey: "markdown_to_pdf_desc",
-        icon: "icons/pwa/markdown_to_pdf.webp",
-        url: "https://md2pdf.marcopontili.com",
-        manifestUrl: "https://md2pdf.marcopontili.com/manifest.json"
-
-      },
-      {
-        name: "gottrix — file tools",
-        nameKey: "gottrix_name",
-        descriptionKey: "gottrix_desc",
-        icon: "icons/pwa/gottrix.webp",
-        url: "https://gottrix.app",
-        manifestUrl: "https://gottrix.app/manifest.webmanifest"
-,
-        manifestId: "https://gottrix.app/"
-
-      },
-      {
-        name: "GIF Resizer",
-        nameKey: "gif_resizer_name",
-        descriptionKey: "gif_resizer_desc",
-        icon: "icons/pwa/gif_resizer.webp",
-        url: "https://gifresize.com",
-        manifestUrl: "https://gifresize.com/manifest.webmanifest"
-,
-        manifestId: "https://gifresize.com/"
-
-      },
-      {
-        name: "StepUpLaw tools",
-        nameKey: "stepuplaw_tools_name",
-        descriptionKey: "stepuplaw_tools_desc",
-        icon: "icons/pwa/stepuplaw_tools.webp",
-        url: "https://stepuplaw.com/credit-freeze-letter-generator/",
-        manifestUrl: "https://stepuplaw.com/manifest.webmanifest"
-
-      },
-      {
-        name: "abox.tools",
-        nameKey: "abox_tools_name",
-        descriptionKey: "abox_tools_desc",
-        icon: "icons/pwa/abox_tools.webp",
-        url: "https://abox.tools/",
-        manifestUrl: "https://abox.tools/manifest.json"
-
-      },
-      {
-        name: "OmniTool Hub | All-in-One Utility Suite",
-        nameKey: "omnitool_hub_name",
-        descriptionKey: "omnitool_hub_desc",
-        icon: "icons/pwa/omnitool_hub.webp",
-        url: "https://omnitool.worldsneed.com/",
-        manifestUrl: "https://omnitool.worldsneed.com/manifest.json"
-,
-        manifestId: "https://omnitool.worldsneed.com/"
-
-      },
-      {
-        name: "ShouldIO — Should I? Or not.",
-        nameKey: "shouldio_name",
-        descriptionKey: "shouldio_desc",
-        icon: "icons/pwa/shouldio.webp",
-        url: "https://shouldio.com/",
-        manifestUrl: "https://shouldio.com/manifest.webmanifest"
-
-      },
-      {
-        name: "ZİRVƏ",
-        nameKey: "zirv_name",
-        descriptionKey: "zirv_desc",
-        icon: "icons/pwa/zirv.webp",
-        url: "https://zirve-pro.netlify.app",
-        manifestUrl: "https://zirve-pro.netlify.app/manifest.json"
-
-      },
-      {
-        name: "eSIM Compatibility Check by NXTL eSIM",
-        nameKey: "esim_check_name",
-        descriptionKey: "esim_check_desc",
-        icon: "icons/pwa/esim_check.webp",
-        url: "https://nxtlsim.github.io/esim-compatibility-check/",
-        manifestUrl: "https://nxtlsim.github.io/esim-compatibility-check/manifest.json"
-
-      },
-      {
-        name: "Atlassio",
-        nameKey: "atlassio_name",
-        descriptionKey: "atlassio_desc",
-        icon: "icons/pwa/atlassio.webp",
-        url: "https://atlassio.co.uk",
-        manifestUrl: "https://atlassio.co.uk/manifest.webmanifest"
-,
-        manifestId: "https://atlassio.co.uk/"
-
-      },
-      {
-        name: "EPUB Player",
-        nameKey: "epub_player_name",
-        descriptionKey: "epub_player_desc",
-        icon: "icons/pwa/epub_player.webp",
-        url: "https://www.epubplayer.com/",
-        manifestUrl: "https://www.epubplayer.com/manifest.webmanifest"
-
-      },
-      {
-        name: "MagicBell",
-        nameKey: "magicbell_name",
-        descriptionKey: "magicbell_desc",
-        icon: "icons/pwa/magicbell.webp",
-        url: "https://www.magicbell.com/test/web-push",
-        manifestUrl: "https://www.magicbell.com/static/manifest.json"
-,
-        manifestId: "https://www.magicbell.com/test/web-push"
-
-      },
-      {
-        name: "Vibe Slip",
-        nameKey: "vibe_slip_name",
-        descriptionKey: "vibe_slip_desc",
-        icon: "icons/pwa/vibe_slip.webp",
-        url: "https://vibeslip.app",
-        manifestUrl: "https://vibeslip.app/manifest.json"
-
-      },
-      {
-        name: "themer",
-        nameKey: "themer_name",
-        descriptionKey: "themer_desc",
-        icon: "icons/pwa/themer.webp",
-        url: "https://themer.dev",
-        manifestUrl: "https://themer.dev/manifest.json"
-,
-        manifestId: "https://themer.dev/"
-
-      },
-      {
-        name: "regex101",
-        nameKey: "regex101_name",
-        descriptionKey: "regex101_desc",
-        icon: "icons/pwa/regex101.webp",
-        url: "https://regex101.com/",
-        manifestUrl: "https://regex101.com/static/assets/manifest.webmanifest"
-,
-        manifestId: "https://regex101.com/"
-
-      },
-      {
-        name: "Shademix - Color Palette Lab",
-        nameKey: "shademix_name",
-        descriptionKey: "shademix_desc",
-        icon: "icons/pwa/shademix.webp",
-        url: "https://shademix.com",
-        manifestUrl: "https://shademix.com/manifest.json"
-,
-        manifestId: "https://shademix.com/index.html"
-
-      },
-      {
-        name: "Launchlet",
-        nameKey: "launchlet_name",
-        descriptionKey: "launchlet_desc",
-        icon: "icons/wrappers/launchlet.webp",
-        url2: "../wrappers/launchlet",
-        apptype2: "wrapper",
-        url: "https://launchlet.dev",
-        manifestUrl2: "../wrappers/launchlet/manifest.json"
-      },
-      {
-        name: "MYHELLOIOT",
-        nameKey: "myhelloiot_name",
-        descriptionKey: "myhelloiot_desc",
-        icon: "icons/pwa/myhelloiot.webp",
-        url: "https://adrianromero.github.io/myhelloiot/",
-        manifestUrl: "https://adrianromero.github.io/myhelloiot/manifest.webmanifest"
-,
-        manifestId: "https://adrianromero.github.io/myhelloiot/"
-
-      },
-      {
-        name: "JSON Formatter Live",
-        nameKey: "json_formatter_live_name",
-        descriptionKey: "json_formatter_live_desc",
-        icon: "icons/pwa/json_formatter_live.webp",
-        url: "https://jsonformatter.com/",
-        manifestUrl: "https://jsonformatter.com/manifest.json"
-,
-        manifestId: "https://jsonformatter.com/"
-
-      },
-      {
-        name: "bundlejs",
-        nameKey: "bundlejs_name",
-        descriptionKey: "bundlejs_desc",
-        icon: "icons/pwa/bundlejs.webp",
-        url: "https://bundle.js.org/",
-        manifestUrl: "https://bundle.js.org/manifest.json"
-
-      },
-      {
-        name: "iRIS Voice",
-        nameKey: "iris_voice_name",
-        descriptionKey: "iris_voice_desc",
-        icon: "icons/pwa/iris_voice.webp",
-        url: "https://iris.neonnull.xyz/app/2026-12-12-b1342",
-        manifestUrl: "https://iris.neonnull.xyz/manifest.json"
-,
-        manifestId: "https://iris.neonnull.xyz/voice"
-
-      },
-      {
-        name: "Gerador PIX QR Code",
-        nameKey: "gerador_pix_qr_code_name",
-        descriptionKey: "gerador_pix_qr_code_desc",
-        icon: "icons/pwa/gerador_pix_qr_code.webp",
-        url: "https://pix2qr.xyz/",
-        manifestUrl: "https://pix2qr.xyz/manifest.webmanifest"
-,
-        manifestId: "https://pix2qr.xyz/"
-
-      },
-      {
-        name: "FinCalc — Free Financial Calculators",
-        nameKey: "fincalc_name",
-        descriptionKey: "fincalc_desc",
-        icon: "icons/pwa/fincalc.webp",
-        url: "https://fincalc.cc",
-        manifestUrl: "https://fincalc.cc/manifest.json"
-,
-        manifestId: "https://fincalc.cc/"
-
-      },
-      {
-        name: "Air Zmanim",
-        nameKey: "air_zmanim_name",
-        descriptionKey: "air_zmanim_desc",
-        icon: "icons/pwa/air_zmanim.webp",
-        url: "https://airzmanim.com/en/",
-        manifestUrl: "https://airzmanim.com/en/manifest.webmanifest"
-
-      },
-      {
-        name: "Hyperspeed",
-        nameKey: "hyperspeed_name",
-        descriptionKey: "hyperspeed_desc",
-        icon: "icons/pwa/hyperspeed.webp",
-        url: "https://hyperspeedtest.com/",
-        manifestUrl: "https://hyperspeedtest.com/manifest.webmanifest"
-
-      },
-      {
-        name: "TraceGlobe · Visual Traceroute",
-        nameKey: "traceglobe_name",
-        descriptionKey: "traceglobe_desc",
-        icon: "icons/pwa/traceglobe.webp",
-        url: "https://traceglobe.net/",
-        manifestUrl: "https://traceglobe.net/manifest.webmanifest"
-
-      },
-      {
-        name: "Compress (ضغط)",
-        nameKey: "dgt_name",
-        descriptionKey: "dgt_desc",
-        icon: "icons/pwa/dgt.webp",
-        url: "https://daght.pages.dev/",
-        manifestUrl: "https://daght.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://daght.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Bike Shop (محل دراجات)",
-        nameKey: "aajlty_name",
-        descriptionKey: "aajlty_desc",
-        icon: "icons/pwa/aajlty.webp",
-        url: "https://mohadarti.pages.dev/aggalati/",
-        manifestUrl: "https://mohadarti.pages.dev/aggalati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/aggalati?utm=pwa"
-
-      },
-      {
-        name: "Sports Shop (محل رياضة)",
-        nameKey: "sbwrty_name",
-        descriptionKey: "sbwrty_desc",
-        icon: "icons/pwa/sbwrty.webp",
-        url: "https://mohadarti.pages.dev/sporti/",
-        manifestUrl: "https://mohadarti.pages.dev/sporti/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/sporti?utm=pwa"
-
-      },
-      {
-        name: "Fabric Shop (أقمشة)",
-        nameKey: "qmshy_name",
-        descriptionKey: "qmshy_desc",
-        icon: "icons/pwa/qmshy.webp",
-        url: "https://mohadarti.pages.dev/omashi/",
-        manifestUrl: "https://mohadarti.pages.dev/omashi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/omashi?utm=pwa"
-
-      },
-      {
-        name: "Student Housing (سكن طلبة)",
-        nameKey: "skny_name",
-        descriptionKey: "skny_desc",
-        icon: "icons/pwa/skny.webp",
-        url: "https://mohadarti.pages.dev/sakani/",
-        manifestUrl: "https://mohadarti.pages.dev/sakani/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/sakani?utm=pwa"
-
-      },
-      {
-        name: "Our Club (نادينا)",
-        nameKey: "ndyn_name",
-        descriptionKey: "ndyn_desc",
-        icon: "icons/pwa/ndyn.webp",
-        url: "https://mohadarti.pages.dev/nadina/",
-        manifestUrl: "https://mohadarti.pages.dev/nadina/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/nadina?utm=pwa"
-
-      },
-      {
-        name: "Fishing Trips (رحلات صيد)",
-        nameKey: "sydy_name",
-        descriptionKey: "sydy_desc",
-        icon: "icons/pwa/sydy.webp",
-        url: "https://mohadarti.pages.dev/sayadi/",
-        manifestUrl: "https://mohadarti.pages.dev/sayadi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/sayadi?utm=pwa"
-
-      },
-      {
-        name: "Conferences (مؤتمرات)",
-        nameKey: "mw_tmrty_name",
-        descriptionKey: "mw_tmrty_desc",
-        icon: "icons/pwa/mw_tmrty.webp",
-        url: "https://mohadarti.pages.dev/moatmarati/",
-        manifestUrl: "https://mohadarti.pages.dev/moatmarati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/moatmarati?utm=pwa"
-
-      },
-      {
-        name: "Paint Shop (محل دهانات)",
-        nameKey: "bwyty_name",
-        descriptionKey: "bwyty_desc",
-        icon: "icons/pwa/bwyty.webp",
-        url: "https://mohadarti.pages.dev/boyati/",
-        manifestUrl: "https://mohadarti.pages.dev/boyati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/boyati?utm=pwa"
-
-      },
-      {
-        name: "Marble (رخام)",
-        nameKey: "rkhmy_name",
-        descriptionKey: "rkhmy_desc",
-        icon: "icons/pwa/rkhmy.webp",
-        url: "https://mohadarti.pages.dev/rakhhami/",
-        manifestUrl: "https://mohadarti.pages.dev/rakhhami/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/rakhhami?utm=pwa"
-
-      },
-      {
-        name: "Watches (ساعات)",
-        nameKey: "saaty_name",
-        descriptionKey: "saaty_desc",
-        icon: "icons/pwa/saaty.webp",
-        url: "https://mohadarti.pages.dev/saati/",
-        manifestUrl: "https://mohadarti.pages.dev/saati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/saati?utm=pwa"
-
-      },
-      {
-        name: "Alumetal (ألوميتال)",
-        nameKey: "lwmytly_name",
-        descriptionKey: "lwmytly_desc",
-        icon: "icons/pwa/lwmytly.webp",
-        url: "https://mohadarti.pages.dev/alumitali/",
-        manifestUrl: "https://mohadarti.pages.dev/alumitali/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/alumitali?utm=pwa"
-
-      },
-      {
-        name: "Furnishings (مفروشات)",
-        nameKey: "mfrwshty_name",
-        descriptionKey: "mfrwshty_desc",
-        icon: "icons/pwa/mfrwshty.webp",
-        url: "https://mohadarti.pages.dev/mafroshati/",
-        manifestUrl: "https://mohadarti.pages.dev/mafroshati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/mafroshati?utm=pwa"
-
-      },
-      {
-        name: "Oil Center (مركز زيوت)",
-        nameKey: "zyty_name",
-        descriptionKey: "zyty_desc",
-        icon: "icons/pwa/zyty.webp",
-        url: "https://mohadarti.pages.dev/zayati/",
-        manifestUrl: "https://mohadarti.pages.dev/zayati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/zayati?utm=pwa"
-
-      },
-      {
-        name: "Car Rental (تأجير سيارات)",
-        nameKey: "t_jyry_name",
-        descriptionKey: "t_jyry_desc",
-        icon: "icons/pwa/t_jyry.webp",
-        url: "https://mohadarti.pages.dev/taajiri/",
-        manifestUrl: "https://mohadarti.pages.dev/taajiri/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/taajiri?utm=pwa"
-
-      },
-      {
-        name: "Garage (جراج)",
-        nameKey: "jrjy_name",
-        descriptionKey: "jrjy_desc",
-        icon: "icons/pwa/jrjy.webp",
-        url: "https://mohadarti.pages.dev/garagi/",
-        manifestUrl: "https://mohadarti.pages.dev/garagi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/garagi?utm=pwa"
-
-      },
-      {
-        name: "Bus Company (شركة أتوبيسات)",
-        nameKey: "twbysy_name",
-        descriptionKey: "twbysy_desc",
-        icon: "icons/pwa/twbysy.webp",
-        url: "https://mohadarti.pages.dev/atobisi/",
-        manifestUrl: "https://mohadarti.pages.dev/atobisi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/atobisi?utm=pwa"
-
-      },
-      {
-        name: "Limousine (ليموزين)",
-        nameKey: "lymwzyny_name",
-        descriptionKey: "lymwzyny_desc",
-        icon: "icons/pwa/lymwzyny.webp",
-        url: "https://mohadarti.pages.dev/limuzini/",
-        manifestUrl: "https://mohadarti.pages.dev/limuzini/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/limuzini?utm=pwa"
-
-      },
-      {
-        name: "Pet House (بيت الحيوان)",
-        nameKey: "lyfy_name",
-        descriptionKey: "lyfy_desc",
-        icon: "icons/pwa/lyfy.webp",
-        url: "https://mohadarti.pages.dev/alifi/",
-        manifestUrl: "https://mohadarti.pages.dev/alifi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/alifi?utm=pwa"
-
-      },
-      {
-        name: "Plant Nursery (مشتل)",
-        nameKey: "mshtly_name",
-        descriptionKey: "mshtly_desc",
-        icon: "icons/pwa/mshtly.webp",
-        url: "https://mohadarti.pages.dev/mashtali/",
-        manifestUrl: "https://mohadarti.pages.dev/mashtali/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/mashtali?utm=pwa"
-
-      },
-      {
-        name: "Fish Shop (سمك)",
-        nameKey: "smkty_name",
-        descriptionKey: "smkty_desc",
-        icon: "icons/pwa/smkty.webp",
-        url: "https://mohadarti.pages.dev/samakati/",
-        manifestUrl: "https://mohadarti.pages.dev/samakati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/samakati?utm=pwa"
-
-      },
-      {
-        name: "Roastery (محمصة)",
-        nameKey: "mhmsty_name",
-        descriptionKey: "mhmsty_desc",
-        icon: "icons/pwa/mhmsty.webp",
-        url: "https://mohadarti.pages.dev/mahmasati/",
-        manifestUrl: "https://mohadarti.pages.dev/mahmasati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/mahmasati?utm=pwa"
-
-      },
-      {
-        name: "Wholesale (تجارة الجملة)",
-        nameKey: "jmlty_name",
-        descriptionKey: "jmlty_desc",
-        icon: "icons/pwa/jmlty.webp",
-        url: "https://mohadarti.pages.dev/gomalti/",
-        manifestUrl: "https://mohadarti.pages.dev/gomalti/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/gomalti?utm=pwa"
-
-      },
-      {
-        name: "Herbalist (عطارة)",
-        nameKey: "aatrty_name",
-        descriptionKey: "aatrty_desc",
-        icon: "icons/pwa/aatrty.webp",
-        url: "https://mohadarti.pages.dev/attarati/",
-        manifestUrl: "https://mohadarti.pages.dev/attarati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/attarati?utm=pwa"
-
-      },
-      {
-        name: "Gift Shop (محل هدايا)",
-        nameKey: "hdyty_name",
-        descriptionKey: "hdyty_desc",
-        icon: "icons/pwa/hdyty.webp",
-        url: "https://mohadarti.pages.dev/hadayati/",
-        manifestUrl: "https://mohadarti.pages.dev/hadayati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/hadayati?utm=pwa"
-
-      },
-      {
-        name: "Pigeon Loft (برج الحمام)",
-        nameKey: "hmmy_name",
-        descriptionKey: "hmmy_desc",
-        icon: "icons/pwa/hmmy.webp",
-        url: "https://mohadarti.pages.dev/hamami/",
-        manifestUrl: "https://mohadarti.pages.dev/hamami/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/hamami?utm=pwa"
-
-      },
-      {
-        name: "Body & Paint Shop (سمكرة ودوكو)",
-        nameKey: "smkrty_name",
-        descriptionKey: "smkrty_desc",
-        icon: "icons/pwa/smkrty.webp",
-        url: "https://mohadarti.pages.dev/samkarti/",
-        manifestUrl: "https://mohadarti.pages.dev/samkarti/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/samkarti?utm=pwa"
-
-      },
-      {
-        name: "Publishing House (دار نشر)",
-        nameKey: "nshry_name",
-        descriptionKey: "nshry_desc",
-        icon: "icons/pwa/nshry.webp",
-        url: "https://mohadarti.pages.dev/nasheri/",
-        manifestUrl: "https://mohadarti.pages.dev/nasheri/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/nasheri?utm=pwa"
-
-      },
-      {
-        name: "Appliance Store (محل أجهزة)",
-        nameKey: "jhzty_name",
-        descriptionKey: "jhzty_desc",
-        icon: "icons/pwa/jhzty.webp",
-        url: "https://mohadarti.pages.dev/aghezati/",
-        manifestUrl: "https://mohadarti.pages.dev/aghezati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/aghezati?utm=pwa"
-
-      },
-      {
-        name: "Laptop Shop (محل لابتوب)",
-        nameKey: "lbtwby_name",
-        descriptionKey: "lbtwby_desc",
-        icon: "icons/pwa/lbtwby.webp",
-        url: "https://mohadarti.pages.dev/laptopi/",
-        manifestUrl: "https://mohadarti.pages.dev/laptopi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/laptopi?utm=pwa"
-
-      },
-      {
-        name: "My Tools (عدتي)",
-        nameKey: "aadty_name",
-        descriptionKey: "aadty_desc",
-        icon: "icons/pwa/aadty.webp",
-        url: "https://mohadarti.pages.dev/adati/",
-        manifestUrl: "https://mohadarti.pages.dev/adati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/adati?utm=pwa"
-
-      },
-      {
-        name: "Evening Gowns (فساتين سهرة)",
-        nameKey: "shrty_name",
-        descriptionKey: "shrty_desc",
-        icon: "icons/pwa/shrty.webp",
-        url: "https://mohadarti.pages.dev/sahrati/",
-        manifestUrl: "https://mohadarti.pages.dev/sahrati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/sahrati?utm=pwa"
-
-      },
-      {
-        name: "Feed Shop (أعلاف)",
-        nameKey: "aalfy_name",
-        descriptionKey: "aalfy_desc",
-        icon: "icons/pwa/aalfy.webp",
-        url: "https://mohadarti.pages.dev/aalafi/",
-        manifestUrl: "https://mohadarti.pages.dev/aalafi/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/aalafi?utm=pwa"
-
-      },
-      {
-        name: "Care Home (دار رعاية)",
-        nameKey: "raayty_name",
-        descriptionKey: "raayty_desc",
-        icon: "icons/pwa/raayty.webp",
-        url: "https://mohadarti.pages.dev/reayati/",
-        manifestUrl: "https://mohadarti.pages.dev/reayati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/reayati?utm=pwa"
-
-      },
-      {
-        name: "Our Amusement Park (ملاهينا)",
-        nameKey: "mlhyn_name",
-        descriptionKey: "mlhyn_desc",
-        icon: "icons/pwa/mlhyn.webp",
-        url: "https://mohadarti.pages.dev/malahina/",
-        manifestUrl: "https://mohadarti.pages.dev/malahina/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/malahina?utm=pwa"
-
-      },
-      {
-        name: "Radiology Center (مركز أشعة)",
-        nameKey: "shaaty_name",
-        descriptionKey: "shaaty_desc",
-        icon: "icons/pwa/shaaty.webp",
-        url: "https://mohadarti.pages.dev/ashaati/",
-        manifestUrl: "https://mohadarti.pages.dev/ashaati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/ashaati?utm=pwa"
-
-      },
-      {
-        name: "Shipping & Delivery (شحن وتوصيل)",
-        nameKey: "shhny_name",
-        descriptionKey: "shhny_desc",
-        icon: "icons/pwa/shhny.webp",
-        url: "https://mohadarti.pages.dev/shahni/",
-        manifestUrl: "https://mohadarti.pages.dev/shahni/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/shahni?utm=pwa"
-
-      },
-      {
-        name: "Travel Agency (مكتب سفريات)",
-        nameKey: "sfryty_name",
-        descriptionKey: "sfryty_desc",
-        icon: "icons/pwa/sfryty.webp",
-        url: "https://mohadarti.pages.dev/safareyati/",
-        manifestUrl: "https://mohadarti.pages.dev/safareyati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/safareyati?utm=pwa"
-
-      },
-      {
-        name: "Wedding Hall (قاعة أفراح)",
-        nameKey: "qaaty_name",
-        descriptionKey: "qaaty_desc",
-        icon: "icons/pwa/qaaty.webp",
-        url: "https://mohadarti.pages.dev/qaati/",
-        manifestUrl: "https://mohadarti.pages.dev/qaati/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/qaati?utm=pwa"
-
-      },
-      {
-        name: "Lectures (محاضرات)",
-        nameKey: "mhdrty_name",
-        descriptionKey: "mhdrty_desc",
-        icon: "icons/pwa/mhdrty.webp",
-        url: "https://mohadarti.pages.dev/",
-        manifestUrl: "https://mohadarti.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://mohadarti.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Home Kitchen (مطبخ البيت)",
-        nameKey: "mnzly_name",
-        descriptionKey: "mnzly_desc",
-        icon: "icons/pwa/mnzly.webp",
-        url: "https://manzeli.pages.dev/",
-        manifestUrl: "https://manzeli.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://manzeli.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Money Math (حساب الفلوس)",
-        nameKey: "flwsy_name",
-        descriptionKey: "flwsy_desc",
-        icon: "icons/pwa/flwsy.webp",
-        url: "https://falousy.pages.dev/",
-        manifestUrl: "https://falousy.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://falousy.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Moving & Finishing (نقل وتشطيب)",
-        nameKey: "dlyly_name",
-        descriptionKey: "dlyly_desc",
-        icon: "icons/pwa/dlyly.webp",
-        url: "https://dalili-masr.pages.dev/",
-        manifestUrl: "https://dalili-masr.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://dalili-masr.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Official Papers (أوراق رسمية)",
-        nameKey: "wrqy_name",
-        descriptionKey: "wrqy_desc",
-        icon: "icons/pwa/wrqy.webp",
-        url: "https://awraqi.pages.dev/",
-        manifestUrl: "https://awraqi.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://awraqi.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Video Production (إنتاج فيديو)",
-        nameKey: "fydywhty_name",
-        descriptionKey: "fydywhty_desc",
-        icon: "icons/pwa/fydywhty.webp",
-        url: "https://videohati.pages.dev/",
-        manifestUrl: "https://videohati.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://videohati.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Podcast (بودكاست)",
-        nameKey: "swty_name",
-        descriptionKey: "swty_desc",
-        icon: "icons/pwa/swty.webp",
-        url: "https://sawty.pages.dev/",
-        manifestUrl: "https://sawty.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://sawty.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Developer Tools (أدوات المطور)",
-        nameKey: "mtwry_name",
-        descriptionKey: "mtwry_desc",
-        icon: "icons/pwa/mtwry.webp",
-        url: "https://motawweri.pages.dev/",
-        manifestUrl: "https://motawweri.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://motawweri.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Marketing (تسويق)",
-        nameKey: "mswqy_name",
-        descriptionKey: "mswqy_desc",
-        icon: "icons/pwa/mswqy.webp",
-        url: "https://mosawweqi.pages.dev/",
-        manifestUrl: "https://mosawweqi.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://mosawweqi.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Camera & Pricing (كاميرا وأسعار)",
-        nameKey: "mswry_name",
-        descriptionKey: "mswry_desc",
-        icon: "icons/pwa/mswry.webp",
-        url: "https://mosaweri.pages.dev/",
-        manifestUrl: "https://mosaweri.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://mosaweri.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Color & Design (ألوان وتصميم)",
-        nameKey: "msmmy_name",
-        descriptionKey: "msmmy_desc",
-        icon: "icons/pwa/msmmy.webp",
-        url: "https://mosammemi.pages.dev/",
-        manifestUrl: "https://mosammemi.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://mosammemi.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Content Creator (صانع المحتوى)",
-        nameKey: "mhtwy_name",
-        descriptionKey: "mhtwy_desc",
-        icon: "icons/pwa/mhtwy.webp",
-        url: "https://mohtaway.pages.dev/",
-        manifestUrl: "https://mohtaway.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://mohtaway.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Pen (قلم)",
-        nameKey: "ktby_name",
-        descriptionKey: "ktby_desc",
-        icon: "icons/pwa/ktby.webp",
-        url: "https://katebi.pages.dev/",
-        manifestUrl: "https://katebi.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://katebi.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Osta (أسطى)",
-        nameKey: "hrfty_name",
-        descriptionKey: "hrfty_desc",
-        icon: "icons/pwa/hrfty.webp",
-        url: "https://herafati.pages.dev/",
-        manifestUrl: "https://herafati.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://herafati.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Apartment Key (مفتاح الشقة)",
-        nameKey: "aaqry_name",
-        descriptionKey: "aaqry_desc",
-        icon: "icons/pwa/aaqry.webp",
-        url: "https://a3qary.pages.dev/",
-        manifestUrl: "https://a3qary.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://a3qary.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Property Market (سوق العقار)",
-        nameKey: "aaqry_1tsji5e_name",
-        descriptionKey: "aaqry_1tsji5e_desc",
-        icon: "icons/pwa/aaqry_1tsji5e.webp",
-        url: "https://3a2ari.pages.dev/",
-        manifestUrl: "https://3a2ari.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://3a2ari.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Insurance (تأمين)",
-        nameKey: "t_mynty_name",
-        descriptionKey: "t_mynty_desc",
-        icon: "icons/pwa/t_mynty.webp",
-        url: "https://tameenati.pages.dev/",
-        manifestUrl: "https://tameenati.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://tameenati.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Traffic and Cars (مرور وعربيات)",
-        nameKey: "mrwry_name",
-        descriptionKey: "mrwry_desc",
-        icon: "icons/pwa/mrwry.webp",
-        url: "https://morori.pages.dev/",
-        manifestUrl: "https://morori.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://morori.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Finance Calculator (حاسبة التمويل)",
-        nameKey: "hsbty_name",
-        descriptionKey: "hsbty_desc",
-        icon: "icons/pwa/hsbty.webp",
-        url: "https://hasbaty.pages.dev/",
-        manifestUrl: "https://hasbaty.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://hasbaty.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Occasions (مناسبات)",
-        nameKey: "mwaaydy_name",
-        descriptionKey: "mwaaydy_desc",
-        icon: "icons/pwa/mwaaydy.webp",
-        url: "https://mawaeedi-eg.pages.dev/",
-        manifestUrl: "https://mawaeedi-eg.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://mawaeedi-eg.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Bills and Power (فواتير وكهربا)",
-        nameKey: "fwtyry_name",
-        descriptionKey: "fwtyry_desc",
-        icon: "icons/pwa/fwtyry.webp",
-        url: "https://fawatiri-eg.pages.dev/",
-        manifestUrl: "https://fawatiri-eg.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://fawatiri-eg.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Word Workshop (ورشة الكلمات)",
-        nameKey: "klmty_name",
-        descriptionKey: "klmty_desc",
-        icon: "icons/pwa/klmty.webp",
-        url: "https://kalimati-eg.pages.dev/",
-        manifestUrl: "https://kalimati-eg.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://kalimati-eg.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Hours and Days (ساعات وأيام)",
-        nameKey: "ywmy_name",
-        descriptionKey: "ywmy_desc",
-        icon: "icons/pwa/ywmy.webp",
-        url: "https://yawmi-eg.pages.dev/",
-        manifestUrl: "https://yawmi-eg.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://yawmi-eg.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Crypto (عملات رقمية)",
-        nameKey: "aamlty_name",
-        descriptionKey: "aamlty_desc",
-        icon: "icons/pwa/aamlty.webp",
-        url: "https://omlati.pages.dev/",
-        manifestUrl: "https://omlati.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://omlati.pages.dev/?utm=pwa"
-
-      },
-      {
-        name: "Elba Botanica – Orto e giardino all'Isola d'Elba",
-        nameKey: "elba_botanica_name",
-        descriptionKey: "elba_botanica_desc",
-        icon: "icons/pwa/elba_botanica.webp",
-        url: "https://elbanet.org/elbanetapp/elbabotanica/",
-        manifestUrl: "https://elbanet.org/elbanetapp/elbabotanica/manifest.json"
-
-      },
-      {
-        name: "InternationalCall.co",
-        nameKey: "internationalcall_co_name",
-        descriptionKey: "internationalcall_co_desc",
-        icon: "icons/pwa/internationalcall_co.webp",
-        url: "https://internationalcall.co/",
-        manifestUrl: "https://internationalcall.co/manifest.webmanifest"
-
-      },
-      {
-        name: "Kyurik (Кьюрик)",
-        nameKey: "kyurik_name",
-        descriptionKey: "kyurik_desc",
-        icon: "icons/pwa/kyurik.webp",
-        url: "https://xn--h1adbw3dm.xn--p1ai/",
-        manifestUrl: "https://xn--h1adbw3dm.xn--p1ai/manifest.webmanifest"
-
-      },
-      {
-        name: "Steel Weight Calculator",
-        nameKey: "steel_weight_calculator_name",
-        descriptionKey: "steel_weight_calculator_desc",
-        icon: "icons/pwa/steel_weight_calculator.webp",
-        url: "https://steelweight-calculator.com/",
-        manifestUrl: "https://steelweight-calculator.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Trailwright — Field tools",
-        nameKey: "trailwright_name",
-        descriptionKey: "trailwright_desc",
-        icon: "icons/pwa/trailwright.webp",
-        url: "https://trailwright.yunusemrevurgun.com/",
-        manifestUrl: "https://trailwright.yunusemrevurgun.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Flyingkiwi",
-        nameKey: "flyingkiwi_name",
-        descriptionKey: "flyingkiwi_desc",
-        icon: "icons/wrappers/flyingkiwi.webp",
-        url2: "../wrappers/flyingkiwi",
-        apptype2: "wrapper",
-        url: "https://flyingkiwi.yunusemrevurgun.com/",
-        manifestUrl2: "../wrappers/flyingkiwi/manifest.json"
-      },
-      {
-        name: "Crecaly — Emoji Copy & Paste",
-        nameKey: "crecaly_name",
-        descriptionKey: "crecaly_desc",
-        icon: "icons/pwa/crecaly.webp",
-        url: "https://crecaly.com/",
-        manifestUrl: "https://crecaly.com/manifest.json"
-
-      },
-      {
-        name: "Miss Devises",
-        nameKey: "miss_devises_name",
-        descriptionKey: "miss_devises_desc",
-        icon: "icons/pwa/miss_devises.webp",
-        url: "https://mister-guiiug.github.io/miss-devises/",
-        manifestUrl: "https://mister-guiiug.github.io/miss-devises/manifest.webmanifest"
-
-      },
-      {
-        name: "PDF Annotation Extractor",
-        nameKey: "pdf_annotation_extractor_name",
-        descriptionKey: "pdf_annotation_extractor_desc",
-        icon: "icons/pwa/pdf_annotation_extractor.webp",
-        url: "https://pdfannotations.com/",
-        manifestUrl: "https://pdfannotations.com/manifest.json"
-,
-        manifestId: "https://pdfannotations.com/"
-
-      },
-      {
-        name: "Physically Based",
-        nameKey: "physically_based_name",
-        descriptionKey: "physically_based_desc",
-        icon: "icons/pwa/physically_based.webp",
-        url: "https://physicallybased.info/",
-        manifestUrl: "https://physicallybased.info/manifest.webmanifest"
-
-      },
-      {
-        name: "Text Scratchpad: One-Tap Copy",
-        nameKey: "text_scratch_pad_name",
-        descriptionKey: "text_scratch_pad_desc",
-        icon: "icons/pwa/text_scratch_pad.webp",
-        url: "https://textscratchpad.netlify.app/",
-        manifestUrl: "https://textscratchpad.netlify.app/manifest.json"
-,
-        manifestId: "https://textscratchpad.netlify.app/index.html"
-
-      },
-      {
-        name: "Sermate AI — Multimodal Screen Intelligence Assistant",
-        nameKey: "sermate_ai_multimodal_screen_intelligence_assistant_name",
-        descriptionKey: "sermate_ai_multimodal_screen_intelligence_assistant_desc",
-        icon: "icons/pwa/sermate_ai_multimodal_screen_intelligence_assistant.webp",
-        url: "https://blinkinfinity999-sudo.github.io/Sermate-AI/",
-        manifestUrl: "https://blinkinfinity999-sudo.github.io/Sermate-AI/manifest.json"
-,
-        manifestId: "https://blinkinfinity999-sudo.github.io/Sermate-AI/"
-
-      },
-      {
-        name: "KwikPdf Studio",
-        nameKey: "kwikpdf_studio_name",
-        descriptionKey: "kwikpdf_studio_desc",
-        icon: "icons/pwa/kwikpdf_studio.webp",
-        url: "https://kwikpdf.netlify.app/",
-        manifestUrl: "https://kwikpdf.netlify.app/manifest.json"
-
-      },
-      {
-        name: "React Weather",
-        nameKey: "react_weather_name",
-        descriptionKey: "react_weather_desc",
-        icon: "icons/pwa/react_weather.webp",
-        url: "https://weather.iondrimbafilho.me/",
-        manifestUrl: "https://weather.iondrimbafilho.me/manifest.webmanifest"
-,
-        manifestId: "https://weather.iondrimbafilho.me/"
-
-      },
-      {
-        name: "PDF Tools by PWA Suite",
-        nameKey: "pdf_tools_by_pwa_suite_name",
-        descriptionKey: "pdf_tools_by_pwa_suite_desc",
-        icon: "icons/pwa/pdf_tools_by_pwa_suite.webp",
-        url: "https://pdf.pwasuite.com/",
-        manifestUrl: "https://pdf.pwasuite.com/manifest.webmanifest"
-,
-        manifestId: "https://pdf.pwasuite.com/"
-
-      },
-      {
-        name: "HPASS Password Generator",
-        nameKey: "hpass_password_generator_name",
-        descriptionKey: "hpass_password_generator_desc",
-        icon: "icons/pwa/hpass_password_generator.webp",
-        url: "https://hpass.app/",
-        manifestUrl: "https://hpass.app/manifest.json"
-
-      },
-      {
-        name: "Colorffy",
-        nameKey: "colorffy_name",
-        descriptionKey: "colorffy_desc",
-        icon: "icons/pwa/colorffy.webp",
-        url: "https://colorffy.com/",
-        manifestUrl: "https://colorffy.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Essential Media Player",
-        nameKey: "essential_media_player_name",
-        descriptionKey: "essential_media_player_desc",
-        icon: "icons/pwa/essential_media_player.webp",
-        url: "https://essentialmediaplayer.com/",
-        manifestUrl: "https://essentialmediaplayer.com/manifest.webmanifest"
-,
-        manifestId: "https://essentialmediaplayer.com/"
-
-      },
-      {
-        name: "Splitsnapp - Smart Bill Splitter",
-        nameKey: "splitsnapp_smart_bill_splitter_name",
-        descriptionKey: "splitsnapp_smart_bill_splitter_desc",
-        icon: "icons/pwa/splitsnapp_smart_bill_splitter.webp",
-        url: "https://splitsnapp.com/",
-        manifestUrl: "https://splitsnapp.com/manifest.webmanifest"
-
-      },
-      {
-        name: "Ufumbuzi EPUB Reader",
-        nameKey: "epub_reader_ufumbuzi_name",
-        descriptionKey: "epub_reader_ufumbuzi_desc",
-        icon: "icons/pwa/epub_reader_ufumbuzi.webp",
-        url: "https://epub.ufumbuzi.com/",
-        manifestUrl: "https://epub.ufumbuzi.com/manifest.json"
-
-      },
-      {
-        name: "Texthelp ePub Reader",
-        nameKey: "texthelp_epub_reader_name",
-        descriptionKey: "texthelp_epub_reader_desc",
-        icon: "icons/pwa/texthelp_epub_reader.webp",
-        url: "https://epub.texthelp.com/",
-        manifestUrl: "https://epub.texthelp.com/manifest.json"
-,
-        manifestId: "https://epub.texthelp.com/index.html"
-
-      },
-      {
-        name: "URL File",
-        nameKey: "url_file_name",
-        descriptionKey: "url_file_desc",
-        icon: "icons/pwa/url_file.webp",
-        url: "https://urlfile.waka.nz/",
-        manifestUrl: "https://urlfile.waka.nz/manifest.json"
-,
-        manifestId: "https://urlfile.waka.nz/"
-
-      },
-      {
-        name: "GCC Split",
-        nameKey: "gcc_split_haval_tank_name",
-        descriptionKey: "gcc_split_haval_tank_desc",
-        icon: "icons/pwa/gcc_split_haval_tank.webp",
-        url: "https://gccsplit.com/",
-        manifestUrl: "https://gccsplit.com/manifest.json"
-,
-        manifestId: "https://gccsplit.com/"
-
-      },
-      {
-        name: "SYA México",
-        nameKey: "sya_mxico_name",
-        descriptionKey: "sya_mxico_desc",
-        icon: "icons/pwa/sya_mxico.webp",
-        url: "https://app.condosenior.com/",
-        manifestUrl: "https://app.condosenior.com/manifest.json"
-
-      },
-      {
-        name: "UrsaClimb - Free Tools & Calculators",
-        nameKey: "ursaclimb_free_tools_calculators_name",
-        descriptionKey: "ursaclimb_free_tools_calculators_desc",
-        icon: "icons/pwa/ursaclimb_free_tools_calculators.webp",
-        url: "https://www.ursaclimb.com/",
-        manifestUrl: "https://www.ursaclimb.com/manifest.webmanifest"
-,
-        manifestId: "https://www.ursaclimb.com/"
-
-      },
-      {
-        name: "PDFCrypt - Simple, Secure, Offline",
-        nameKey: "pdfcrypt_simple_secure_offline_name",
-        descriptionKey: "pdfcrypt_simple_secure_offline_desc",
-        icon: "icons/pwa/pdfcrypt_simple_secure_offline.webp",
-        url: "https://randomblock1.com/pdfcrypt/",
-        manifestUrl: "https://randomblock1.com/pdfcrypt/manifest.webmanifest"
-
-      },
-      {
-        name: "Weather App PWA",
-        nameKey: "weather_app_pwa_name",
-        descriptionKey: "weather_app_pwa_desc",
-        icon: "icons/pwa/weather_app_pwa.webp",
-        url: "https://friendly-taffy-0b73c1.netlify.app/",
-        manifestUrl: "https://friendly-taffy-0b73c1.netlify.app/manifest.json"
-,
-        manifestId: "https://friendly-taffy-0b73c1.netlify.app/"
-
-      },
-      {
-        name: "MConverter",
-        nameKey: "mconverter_name",
-        descriptionKey: "mconverter_desc",
-        icon: "icons/pwa/mconverter.webp",
-        url: "https://mconverter.eu/",
-        manifestUrl: "https://mconverter.eu/manifest.json"
-,
-        manifestId: "https://mconverter.eu/?homescreen=1"
-
-      },
-      {
-        name: "EmojiFind",
-        nameKey: "emojifind_name",
-        descriptionKey: "emojifind_desc",
-        icon: "icons/pwa/emojifind.webp",
-        url: "https://emojifind.dumbprojects.com/",
-        manifestUrl: "https://emojifind.dumbprojects.com/manifest.json"
-,
-        manifestId: "https://emojifind.dumbprojects.com/"
-
-      },
-      {
-        name: "Fotograffetta",
-        nameKey: "fotograffetta_name",
-        descriptionKey: "fotograffetta_desc",
-        icon: "icons/pwa/fotograffetta.webp",
-        url: "https://fotograffetta.it/",
-        manifestUrl: "https://fotograffetta.it/manifest.json"
-,
-        manifestId: "https://fotograffetta.it/index.html"
-
-      },
-      {
-        name: "WordDB - The Word Database",
-        nameKey: "worddb_the_word_database_name",
-        descriptionKey: "worddb_the_word_database_desc",
-        icon: "icons/pwa/worddb_the_word_database.webp",
-        url: "https://www.worddb.com/",
-        manifestUrl: "https://www.worddb.com/assets/manifests/wdb/manifest.json"
-
-      },
-      {
-        name: "Pahadify",
-        nameKey: "pahadify_name",
-        descriptionKey: "pahadify_desc",
-        icon: "icons/pwa/pahadify.webp",
-        url: "https://thepahadify.com/",
-        manifestUrl: "https://thepahadify.com/manifest.json"
-
-      },
-      {
-        name: "Mend-AI: Universal Repair Expert",
-        nameKey: "mend_ai_universal_repair_expert_name",
-        descriptionKey: "mend_ai_universal_repair_expert_desc",
-        icon: "icons/pwa/mend_ai_universal_repair_expert.webp",
-        url: "https://mend-ai.vercel.app/",
-        manifestUrl: "https://mend-ai.vercel.app/manifest.json"
-,
-        manifestId: "https://mend-ai.vercel.app/"
-
-      },
-      {
-        name: "NameDaemon - Your .com night watch",
-        nameKey: "namedaemon_name",
-        descriptionKey: "namedaemon_desc",
-        icon: "icons/pwa/namedaemon.webp",
-        url: "https://namedaemon.com/app",
-        manifestUrl: "https://namedaemon.com/app/app.webmanifest"
-
-      },
-      {
-        name: "Pochipochi",
-        nameKey: "pochipochi_name",
-        descriptionKey: "pochipochi_desc",
-        icon: "icons/pwa/pochipochi.webp",
-        url: "https://pochipochiapp.com/",
-        manifestUrl: "https://pochipochiapp.com/manifest.json"
-
-      },
-      {
-        name: "Yumeboard",
-        nameKey: "yumeboard_name",
-        descriptionKey: "yumeboard_desc",
-        icon: "icons/pwa/yumeboard.webp",
-        url: "https://app.yumeboard.com/",
-        manifestUrl: "https://app.yumeboard.com/manifest.webmanifest"
-
-      },
-      {
-        name: "QR Archive",
-        nameKey: "qr_archive_name",
-        descriptionKey: "qr_archive_desc",
-        icon: "icons/pwa/qr_archive.webp",
-        url: "https://www.certosinolab.it/QRArchive/",
-        manifestUrl: "https://www.certosinolab.it/QRArchive/manifest.webmanifest"
-
-      },
-      {
-        name: "MotoMec PRO Mecanico",
-        nameKey: "motomec_pro_mecanico_name",
-        descriptionKey: "motomec_pro_mecanico_desc",
-        icon: "icons/pwa/motomec_pro_mecanico.webp",
-        url: "https://visionary-sorbet-5c4034.netlify.app/",
-        manifestUrl: "https://visionary-sorbet-5c4034.netlify.app/manifest.json"
-,
-        manifestId: "https://visionary-sorbet-5c4034.netlify.app/index.html"
-
-      },
-      {
-        name: "AntiFreeze",
-        nameKey: "antifreeze_name",
-        descriptionKey: "antifreeze_desc",
-        icon: "icons/pwa/antifreeze.webp",
-        url: "https://antifreeze.app/",
-        manifestUrl: "https://antifreeze.app/manifest.json"
-
-      },
-      {
-        name: "TrackBike Dashboard",
-        nameKey: "trackbike_dashboard_name",
-        descriptionKey: "trackbike_dashboard_desc",
-        icon: "icons/pwa/trackbike_dashboard.webp",
-        url: "https://trackbike.online/",
-        manifestUrl: "https://trackbike.online/manifest.json"
-,
-        manifestId: "https://trackbike.online/index.html"
-
-      },
-      {
-        name: "PWA Directory",
-        nameKey: "pwa_directory_name",
-        descriptionKey: "pwa_directory_desc",
-        icon: "icons/pwa/pwa_directory.webp",
-        url: "https://pwa.directory/",
-        manifestUrl: "https://pwa.directory/manifest.webmanifest"
-
-      },
-      {
-        name: "Digital Photo Frame - Ufumbuzi",
-        nameKey: "digital_photo_frame_ufumbuzi_name",
-        descriptionKey: "digital_photo_frame_ufumbuzi_desc",
-        icon: "icons/pwa/digital_photo_frame_ufumbuzi.webp",
-        url: "https://photoframe.ufumbuzi.com/",
-        manifestUrl: "https://photoframe.ufumbuzi.com/manifest.json"
-,
-        manifestId: "https://photoframe.ufumbuzi.com/index.html"
-
-      },
-      {
-        name: "Locate Me",
-        nameKey: "locate_me_name",
-        descriptionKey: "locate_me_desc",
-        icon: "icons/pwa/locate_me.webp",
-        url: "https://app.locate-me.net/",
-        manifestUrl: "https://app.locate-me.net/manifest.json"
-
-      },
-      {
-        name: "Playlist Exporter",
-        nameKey: "playlist_exporter_name",
-        descriptionKey: "playlist_exporter_desc",
-        icon: "icons/pwa/playlist_exporter.webp",
-        url: "https://playlistexporter.pwasuite.com/",
-        manifestUrl: "https://playlistexporter.pwasuite.com/manifest.webmanifest"
-,
-        manifestId: "https://playlistexporter.pwasuite.com/"
-
-      },
-      {
-        name: "IcyZip",
-        nameKey: "icyzip_name",
-        descriptionKey: "icyzip_desc",
-        icon: "icons/pwa/icyzip.webp",
-        url: "https://icyzip.com",
-        manifestUrl: "https://icyzip.com/manifest.webmanifest?asset=0645e516f5f8492410a6e18be5619e8954a77e6118a25234054c29a3635cbe70"
-
-      },
-      {
-        name: "FraudBlock GH",
-        nameKey: "fraudblock_gh_name",
-        descriptionKey: "fraudblock_gh_desc",
-        icon: "icons/pwa/fraudblock_gh.webp",
-        url: "https://fraudblock-gh-multi-prvf.bolt.host/",
-        manifestUrl: "https://fraudblock-gh-multi-prvf.bolt.host/manifest.webmanifest"
-,
-        manifestId: "https://fraudblock-gh-multi-prvf.bolt.host/"
-
-      },
-      {
-        name: "ClientPDF",
-        nameKey: "localpdf_studio_name",
-        descriptionKey: "localpdf_studio_desc",
-        icon: "icons/pwa/localpdf_studio.webp",
-        url: "https://local-pdf.pages.dev/",
-        manifestUrl: "https://local-pdf.pages.dev/manifest.json"
-,
-        manifestId: "https://local-pdf.pages.dev/"
-
-      },
-      {
-        name: "Impact Depth",
-        nameKey: "impact_depth_name",
-        descriptionKey: "impact_depth_desc",
-        icon: "icons/pwa/impact_depth.webp",
-        url: "https://impactdepth.com/",
-        manifestUrl: "https://impactdepth.com/icon/manifest.json"
-
-      },
-      {
-        name: "Redes Móveis Fixas",
-        nameKey: "redes_mveis_e_fixas_brasil_name",
-        descriptionKey: "redes_mveis_e_fixas_brasil_desc",
-        icon: "icons/pwa/redes_mveis_e_fixas_brasil.webp",
-        url: "https://redesmoveisfixas.com/",
-        manifestUrl: "https://redesmoveisfixas.com/manifest.json?v=1"
-
-      },
-      {
-        name: "VehicleCare Ghana",
-        nameKey: "vehiclecare_ghana_name",
-        descriptionKey: "vehiclecare_ghana_desc",
-        icon: "icons/pwa/vehiclecare_ghana.webp",
-        url: "https://vehiclecare-ghana-pw-y5un.bolt.host/",
-        manifestUrl: "https://vehiclecare-ghana-pw-y5un.bolt.host/manifest.webmanifest"
-,
-        manifestId: "https://vehiclecare-ghana-pw-y5un.bolt.host/"
-
-      },
-      {
-        name: "Password.app",
-        nameKey: "passwordapp_name",
-        descriptionKey: "passwordapp_desc",
-        icon: "icons/pwa/passwordapp.webp",
-        url: "https://password.app/",
-        manifestUrl: "https://password.app/manifest.json"
-
-      },
-      {
-        name: "Eieruhr, der perfekte Eier-Timer",
-        nameKey: "eieruhr_der_perfekte_eier_timer_name",
-        descriptionKey: "eieruhr_der_perfekte_eier_timer_desc",
-        icon: "icons/pwa/eieruhr_der_perfekte_eier_timer.webp",
-        url: "https://eieruhr.app/",
-        manifestUrl: "https://eieruhr.app/manifest.webmanifest"
-,
-        manifestId: "https://eieruhr.app/"
-
-      },
-      {
-        name: "MotoMec PRO Mecanico",
-        nameKey: "motomec_pro_mecanico_1_name",
-        descriptionKey: "motomec_pro_mecanico_1_desc",
-        icon: "icons/pwa/motomec_pro_mecanico_1.webp",
-        url: "https://timely-torrone-5274a9.netlify.app/",
-        manifestUrl: "https://timely-torrone-5274a9.netlify.app/manifest.json"
-,
-        manifestId: "https://timely-torrone-5274a9.netlify.app/index.html"
-
-      },
-      {
-        name: "GetAskAI",
-        nameKey: "getaskai_name",
-        descriptionKey: "getaskai_desc",
-        icon: "icons/pwa/getaskai.webp",
-        url: "https://getaskai.com/",
-        manifestUrl: "https://getaskai.com/manifest.webmanifest?l=en&amp;v=1794751544"
-
-      },
-      {
-        name: "Meownings",
-        nameKey: "meownings_name",
-        descriptionKey: "meownings_desc",
-        icon: "icons/pwa/meownings.webp",
-        url: "https://meownings.app/",
-        manifestUrl: "https://meownings.app/manifest.json"
-,
-        manifestId: "https://meownings.app/"
-
-      },
-      {
-        name: "ACC Toolbox - Professional Utilities",
-        nameKey: "acc_toolbox_professional_utilities_name",
-        descriptionKey: "acc_toolbox_professional_utilities_desc",
-        icon: "icons/pwa/acc_toolbox_professional_utilities.webp",
-        url: "https://tools.acctimetracker.com/",
-        manifestUrl: "https://tools.acctimetracker.com/manifest.json"
-,
-        manifestId: "https://tools.acctimetracker.com/"
-
-      },
-      {
-        name: "Parking Tracker",
-        nameKey: "parking_tracker_name",
-        descriptionKey: "parking_tracker_desc",
-        icon: "icons/pwa/parking_tracker.webp",
-        url: "https://which-floor-did-i-park.netlify.app/",
-        manifestUrl: "https://which-floor-did-i-park.netlify.app/manifest.json"
-,
-        manifestId: "https://which-floor-did-i-park.netlify.app/"
-
-      },
-      {
-        name: "Random",
-        nameKey: "random_name",
-        descriptionKey: "random_desc",
-        icon: "icons/pwa/random.webp",
-        url: "https://random-number-generator-emf.pages.dev/",
-        manifestUrl: "https://random-number-generator-emf.pages.dev/manifest.webmanifest"
-
-      },
-      {
-        name: "pocket-devices",
-        nameKey: "pocket_devices_name",
-        descriptionKey: "pocket_devices_desc",
-        icon: "icons/pwa/pocket_devices.webp",
-        url: "https://pocket-devices.com/",
-        manifestUrl: "https://pocket-devices.com/manifest.json"
-,
-        manifestId: "https://pocket-devices.com/"
-
-      },
-      {
-        name: "Creator Kit Hub",
-        nameKey: "privacy_first_tone_analyzer_name",
-        descriptionKey: "privacy_first_tone_analyzer_desc",
-        icon: "icons/pwa/privacy_first_tone_analyzer.webp",
-        url: "https://creatorkithub.org/tone-analyzer/",
-        manifestUrl: "https://creatorkithub.org/manifest.webmanifest"
-,
-        manifestId: "https://creatorkithub.org/"
-
-      },
-      {
-        name: "WasmOptim",
-        nameKey: "wasmoptim_name",
-        descriptionKey: "wasmoptim_desc",
-        icon: "icons/pwa/wasmoptim.webp",
-        url: "https://wasmoptim.com/",
-        manifestUrl: "https://wasmoptim.com/manifest.webmanifest"
-
-      },
-      {
-        name: "SVGcode",
-        nameKey: "svgcode_name",
-        descriptionKey: "svgcode_desc",
-        icon: "icons/pwa/svgcode.webp",
-        url: "https://svgco.de/",
-        manifestUrl: "https://svgco.de/manifest.webmanifest"
-
-      },
-      {
-        name: "App",
-        nameKey: "app_name",
-        descriptionKey: "app_desc",
-        icon: "icons/wrappers/app.webp",
-        url2: "../wrappers/app",
-        apptype2: "wrapper",
-        url: "https://name.am/",
-        manifestUrl2: "../wrappers/app/manifest.json"
-      },
-      {
-        name: "ETeext",
-        nameKey: "eteext_fancy_text_generator_name",
-        descriptionKey: "eteext_fancy_text_generator_desc",
-        icon: "icons/wrappers/eteext_fancy_text_generator.webp",
-        url2: "../wrappers/eteext_fancy_text_generator",
-        apptype2: "wrapper",
-        url: "https://app.eteext.com/",
-        manifestUrl2: "../wrappers/eteext_fancy_text_generator/manifest.json"
-      },
-      {
-        name: "Player order selector",
-        nameKey: "player_order_selector_name",
-        descriptionKey: "player_order_selector_desc",
-        icon: "icons/pwa/player_order_selector.webp",
-        url: "https://nenadalm.github.io/player-order-selector/",
-        manifestUrl: "https://nenadalm.github.io/player-order-selector/manifest.json?v=c5f362b4b924e0f9469d84654cf4ec61e755305b"
-,
-        manifestId: "https://nenadalm.github.io/player-order-selector/index.html"
-
-      },
-      {
-        name: "Temp Mail",
-        nameKey: "temp_mail_name",
-        descriptionKey: "temp_mail_desc",
-        icon: "icons/pwa/temp_mail.webp",
-        url: "https://tempmail.is/",
-        manifestUrl: "https://tempmail.is/manifest.json"
-,
-        manifestId: "https://tempmail.is/"
-
-      },
-      {
-        name: "Offline Tube",
-        nameKey: "offline_tube_name",
-        descriptionKey: "offline_tube_desc",
-        icon: "icons/pwa/offline_tube.webp",
-        url: "https://offlinetube.pages.dev/",
-        manifestUrl: "https://offlinetube.pages.dev/manifest.webmanifest"
-,
-        manifestId: "https://offlinetube.pages.dev/"
-
-      },
-      {
-        name: "DocuCraft - Online PDF Utilities & Converter",
-        nameKey: "docucraft_online_pdf_utilities_converter_name",
-        descriptionKey: "docucraft_online_pdf_utilities_converter_desc",
-        icon: "icons/pwa/docucraft_online_pdf_utilities_converter.webp",
-        url: "https://aryannayak-real.github.io/DocuCraft/",
-        manifestUrl: "https://aryannayak-real.github.io/DocuCraft/manifest.webmanifest"
-,
-        manifestId: "https://aryannayak-real.github.io/DocuCraft/"
-
-      },
-      {
-        name: "Quick Image Converter",
-        nameKey: "quick_image_converter_name",
-        descriptionKey: "quick_image_converter_desc",
-        icon: "icons/pwa/quick_image_converter.webp",
-        url: "https://quickimgconvert.com/",
-        manifestUrl: "https://quickimgconvert.com/favicon/site.webmanifest"
-,
-        manifestId: "https://quickimgconvert.com/favicon/"
-
-      },
-      {
-        name: "JPG to PDF Converter",
-        nameKey: "jpg_to_pdf_converter_name",
-        descriptionKey: "jpg_to_pdf_converter_desc",
-        icon: "icons/pwa/jpg_to_pdf_converter.webp",
-        url: "https://jpgtopdfmobile.com/",
-        manifestUrl: "https://jpgtopdfmobile.com/manifest.json"
-,
-        manifestId: "https://jpgtopdfmobile.com/"
-
-      },
-      {
-        name: "RulerMeasurements",
-        nameKey: "online_ruler_name",
-        descriptionKey: "online_ruler_desc",
-        icon: "icons/pwa/online_ruler.webp",
-        url: "https://rulermeasurements.com/",
-        manifestUrl: "https://rulermeasurements.com/manifest.webmanifest"
-,
-        manifestId: "https://rulermeasurements.com/"
-
-      },
-      {
-        name: "Glower - Ambient Screen Light",
-        nameKey: "glower_ambient_screen_light_name",
-        descriptionKey: "glower_ambient_screen_light_desc",
-        icon: "icons/pwa/glower_ambient_screen_light.webp",
-        url: "https://web.glower.waka.nz/",
-        manifestUrl: "https://web.glower.waka.nz/manifest.webmanifest"
-,
-        manifestId: "https://web.glower.waka.nz/"
-
-      },
-      {
-        name: "Maze Generator",
-        nameKey: "maze_generator_name",
-        descriptionKey: "maze_generator_desc",
-        icon: "icons/pwa/maze_generator.webp",
-        url: "https://mazegenerator.online/",
-        manifestUrl: "https://mazegenerator.online/manifest.webmanifest"
-,
-        manifestId: "https://mazegenerator.online/"
-
-      },
-      {
-        name: "BeadPattern - Bead Pattern Generator",
-        nameKey: "beadpattern_name",
-        descriptionKey: "beadpattern_desc",
-        icon: "icons/pwa/beadpattern.webp",
-        url: "https://beadpattern.net/",
-        manifestUrl: "https://beadpattern.net/manifest.json"
-,
-        manifestId: "https://beadpattern.net/"
-
-      },
-      {
-        name: "LivePoll",
-        nameKey: "livepoll_name",
-        descriptionKey: "livepoll_desc",
-        icon: "icons/pwa/livepoll.webp",
-        url: "https://freelivepoll.com/new",
-        manifestUrl: "https://freelivepoll.com/manifest.webmanifest"
-,
-        manifestId: "https://freelivepoll.com/new?source=pwa"
-
-      },
-      {
-        name: "PdfWord — Free PDF Tools",
-        nameKey: "pdfword_free_pdf_tools_name",
-        descriptionKey: "pdfword_free_pdf_tools_desc",
-        icon: "icons/pwa/pdfword_free_pdf_tools.webp",
-        url: "https://pdfwordtools.pages.dev/",
-        manifestUrl: "https://pdfwordtools.pages.dev/manifest.json"
-,
-        manifestId: "https://pdfwordtools.pages.dev/"
-
-      },
-      {
-        name: "KeyboardAnalyzer",
-        nameKey: "keyboardanalyzer_name",
-        descriptionKey: "keyboardanalyzer_desc",
-        icon: "icons/pwa/keyboardanalyzer.webp",
-        url: "https://www.keyboardanalyzer.com/",
-        manifestUrl: "https://www.keyboardanalyzer.com/site.webmanifest"
-,
-        manifestId: "https://www.keyboardanalyzer.com/"
-
-      },
-      {
-        name: "E-Rechnung Viewer der vdw GmbH",
-        nameKey: "e_rechnung_viewer_der_vdw_gmbh_name",
-        descriptionKey: "e_rechnung_viewer_der_vdw_gmbh_desc",
-        icon: "icons/pwa/e_rechnung_viewer_der_vdw_gmbh.webp",
-        url: "https://v-d-w.de/e-rechnung-viewer/app",
-        manifestUrl: "https://v-d-w.de/e-rechnung-viewer/manifest.webmanifest"
-
-      },
-      {
-        name: "Rideshare Ledger",
-        nameKey: "rideshare_ledger_name",
-        descriptionKey: "rideshare_ledger_desc",
-        icon: "icons/pwa/rideshare_ledger.webp",
-        url: "https://www.rideshareledger.space/",
-        manifestUrl: "https://www.rideshareledger.space/manifest.webmanifest"
-
-      },
-      {
-        name: "Clean Paste AI",
-        nameKey: "clean_paste_ai_name",
-        descriptionKey: "clean_paste_ai_desc",
-        icon: "icons/pwa/clean_paste_ai.webp",
-        url: "https://cleanpasteai.com/",
-        manifestUrl: "https://cleanpasteai.com/site.webmanifest"
-
-      },
-      {
-        name: "ToolSphare — Free Online Tools",
-        nameKey: "toolsphare_free_online_tools_name",
-        descriptionKey: "toolsphare_free_online_tools_desc",
-        icon: "icons/pwa/toolsphare_free_online_tools.webp",
-        url: "https://toolsphare.com/",
-        manifestUrl: "https://toolsphare.com/manifest.webmanifest?v=3"
-
-      },
-      {
-        name: "Veroku",
-        nameKey: "veroku_vehicle_degradation_tracker_name",
-        descriptionKey: "veroku_vehicle_degradation_tracker_desc",
-        icon: "icons/pwa/veroku_vehicle_degradation_tracker.webp",
-        url: "https://ryumada.github.io/veroku/",
-        manifestUrl: "https://ryumada.github.io/veroku/manifest.json"
-
-      },
-      {
-        name: "The Markarian Multiwavelength Data Center",
-        nameKey: "the_markarian_multiwavelength_data_center_name",
-        descriptionKey: "the_markarian_multiwavelength_data_center_desc",
-        icon: "icons/pwa/the_markarian_multiwavelength_data_center.webp",
-        url: "https://mmdc.am/",
-        manifestUrl: "https://mmdc.am/manifest.json"
-,
-        manifestId: "https://mmdc.am/"
-
-      },
-      {
-        name: "Eleveight AI",
-        nameKey: "eleveight_ai_name",
-        descriptionKey: "eleveight_ai_desc",
-        icon: "icons/pwa/eleveight_ai.webp",
-        url: "https://eleveight.ai/en/",
-        manifestUrl: "https://eleveight.ai/manifest.webmanifest"
-,
-        manifestId: "https://eleveight.ai/"
-
-      },
-      {
-        name: "Bookfolio Converter — eBook Format Converter",
-        nameKey: "bookfolio_converter_ebook_format_converter_name",
-        descriptionKey: "bookfolio_converter_ebook_format_converter_desc",
-        icon: "icons/pwa/bookfolio_converter_ebook_format_converter.webp",
-        url: "https://converter.bookfolio.io/",
-        manifestUrl: "https://converter.bookfolio.io/manifest.webmanifest"
-
-      },
-      {
-        name: "TextCompare",
-        nameKey: "textcompare_name",
-        descriptionKey: "textcompare_desc",
-        icon: "icons/pwa/textcompare.webp",
-        url: "https://compare-text.org/",
-        manifestUrl: "https://compare-text.org/manifest.webmanifest"
-,
-        manifestId: "https://compare-text.org/"
-
-      },
-      {
-        name: "COPY LIST",
-        nameKey: "copy_list_name",
-        descriptionKey: "copy_list_desc",
-        icon: "icons/pwa/copy_list.webp",
-        url: "https://list55.enzom.dev/",
-        manifestUrl: "https://list55.enzom.dev/manifest.webmanifest"
-,
-        manifestId: "https://list55.enzom.dev/"
-
-      },
-      {
-        name: "Calcolo Stipendio Netto",
-        nameKey: "calcolo_stipendio_netto_name",
-        descriptionKey: "calcolo_stipendio_netto_desc",
-        icon: "icons/pwa/calcolo_stipendio_netto.webp",
-        url: "https://calcolostipendionetto.org/app/",
-        manifestUrl: "https://calcolostipendionetto.org/app/manifest.webmanifest"
-
-      },
-      {
-        name: "Receipt Maker",
-        nameKey: "receipt_maker_name",
-        descriptionKey: "receipt_maker_desc",
-        icon: "icons/pwa/receipt_maker.webp",
-        url: "https://receiptmakerapp.com/",
-        manifestUrl: "https://receiptmakerapp.com/manifest.webmanifest"
-,
-        manifestId: "https://receiptmakerapp.com/"
-
-      },
-      {
-        name: "AI Manga Translator",
-        nameKey: "ai_manga_translator_name",
-        descriptionKey: "ai_manga_translator_desc",
-        icon: "icons/pwa/ai_manga_translator.webp",
-        url: "https://aimangatranslator.app/",
-        manifestUrl: "https://aimangatranslator.app/site.webmanifest"
-
-      },
-      {
-        name: "Depmoor: dependency vulnerabilities ranked by real exploits",
-        nameKey: "depmoor_dependency_vulnerabilities_ranked_by_real_exploits_name",
-        descriptionKey: "depmoor_dependency_vulnerabilities_ranked_by_real_exploits_desc",
-        icon: "icons/pwa/depmoor_dependency_vulnerabilities_ranked_by_real_exploits.webp",
-        url: "https://depmoor.cybermaxtools.com/",
-        manifestUrl: "https://depmoor.cybermaxtools.com/manifest.webmanifest"
-
-      },
-      {
-        name: "ImgMin - Smart Image Compressor",
-        nameKey: "imgmin_smart_image_compressor_name",
-        descriptionKey: "imgmin_smart_image_compressor_desc",
-        icon: "icons/pwa/imgmin_smart_image_compressor.webp",
-        url: "https://imgmin.pro/",
-        manifestUrl: "https://imgmin.pro/manifest.json"
-,
-        manifestId: "https://imgmin.pro/"
-
-      },
-      {
-        name: "Manga Translator",
-        nameKey: "manga_translator_name",
-        descriptionKey: "manga_translator_desc",
-        icon: "icons/pwa/manga_translator.webp",
-        url: "https://www.mangatranslate.com/ko/ai-manga-translator/",
-        manifestUrl: "https://www.mangatranslate.com/manifest.webmanifest"
-,
-        manifestId: "https://www.mangatranslate.com/"
-
-      },
-      {
-        name: "CountMyDays.to",
-        nameKey: "countmydaysto_name",
-        descriptionKey: "countmydaysto_desc",
-        icon: "icons/pwa/countmydaysto.webp",
-        url: "https://www.countmydays.to/",
-        manifestUrl: "https://www.countmydays.to/manifest.json"
-
-      },
-      {
-        name: "Toolblip",
-        nameKey: "toolblip_name",
-        descriptionKey: "toolblip_desc",
-        icon: "icons/pwa/toolblip.webp",
-        url: "https://toolblip.com/",
-        manifestUrl: "https://toolblip.com/manifest.webmanifest"
-
-      },
-      {
-        name: "AllSubConverter",
-        nameKey: "allsubconverter_name",
-        descriptionKey: "allsubconverter_desc",
-        icon: "icons/pwa/allsubconverter.webp",
-        url: "https://www.allsubconverter.com/",
-        manifestUrl: "https://www.allsubconverter.com/site.webmanifest"
-,
-        manifestId: "https://www.allsubconverter.com/"
-
-      },
-      {
-        name: "Bookfolio Fixer — EPUB Validator & Repair",
-        nameKey: "bookfolio_fixer_epub_validator_repair_name",
-        descriptionKey: "bookfolio_fixer_epub_validator_repair_desc",
-        icon: "icons/pwa/bookfolio_fixer_epub_validator_repair.webp",
-        url: "https://fixer.bookfolio.io/",
-        manifestUrl: "https://fixer.bookfolio.io/manifest.webmanifest"
-
-      },
-      {
-        name: "NFC Reader",
-        nameKey: "nfc_reader_name",
-        descriptionKey: "nfc_reader_desc",
-        icon: "icons/pwa/nfc_reader.webp",
-        url: "https://www.nfcreader.app/",
-        manifestUrl: "https://www.nfcreader.app/nfcreader.webmanifest"
-,
-        manifestId: "https://www.nfcreader.app/index.html"
-
-      },
-      {
-        name: "Temperature Converter",
-        nameKey: "tempconv_name",
-        descriptionKey: "tempconv_desc",
-        icon: "icons/pwa/tempconv.webp",
-        url: "https://microsoftedge.github.io/Demos/temperature-converter/",
-        manifestUrl: "https://microsoftedge.github.io/Demos/temperature-converter/manifest.json",
-        manifestId: "https://microsoftedge.github.io/Demos/temperature-converter/"
-      },
-      {
-        name: "Calcumber",
-        nameKey: "calcumber_name",
-        descriptionKey: "calcumber_desc",
-        icon: "icons/pwa/calcumber.webp",
-        url: "https://web.calcumber.app/",
-        manifestUrl: "https://web.calcumber.app/manifest.webmanifest"
-      },
-      {
-        name: "SilveOS",
-        nameKey: "silveos_name",
-        descriptionKey: "silveos_desc",
-        icon: "icons/pwa/silveos.webp",
-        hide: true,
-        url: "https://silveos.com",
-        manifestUrl: "https://silveos.com/manifest.webmanifest"
-      },
-    ]
-  },
-  {
     name: "Productivity",
     nameKey: "productivity_name",
     apps: [
@@ -27630,6 +23803,3834 @@ manifestId: "https://rossmanngroup.com/"
         url: "https://natlibplus.fr/",
         manifestUrl: "https://natlibplus.fr/manifest.webmanifest"
 
+      },
+    ]
+  },
+
+  {
+    name: "Utilities",
+    nameKey: "utilities_name",
+    apps: [
+      {
+        name: "PdfLuxe — Free PDF Tools, AI Presentation Maker & Design Tools",
+        nameKey: "pdfluxe_name",
+        descriptionKey: "pdfluxe_desc",
+        icon: "icons/pwa/pdfluxe.webp",
+        url: "https://pdfluxe.com/",
+        manifestUrl: "https://pdfluxe.com/assets/manifest.webmanifest"
+,
+        manifestId: "https://pdfluxe.com/"
+
+      },
+      {
+        name: "piclabs tools",
+        nameKey: "piclabs_tools_name",
+        descriptionKey: "piclabs_tools_desc",
+        icon: "icons/pwa/piclabs_tools.webp",
+        url: "https://piclabs.app/",
+        manifestUrl: "https://piclabs.app/manifest.webmanifest"
+
+      },
+      {
+        name: "PB Timer",
+        nameKey: "pb_timer_name",
+        descriptionKey: "pb_timer_desc",
+        icon: "icons/pwa/pb_timer.webp",
+        url: "https://pbtimer.com/",
+        manifestUrl: "https://pbtimer.com/manifest.json?v=19.56"
+
+      },
+      {
+        name: "Toastcounter - Toastmasters Timer",
+        nameKey: "toastcounter_10bwjly_name",
+        descriptionKey: "toastcounter_10bwjly_desc",
+        icon: "icons/pwa/toastcounter_10bwjly.webp",
+        url: "https://toastcounter-dev.michsan.web.id/",
+        manifestUrl: "https://toastcounter-dev.michsan.web.id/manifest.webmanifest"
+
+      },
+      {
+        name: "MeteoVia 2.3 International",
+        nameKey: "meteovia_2_3_international_name",
+        descriptionKey: "meteovia_2_3_international_desc",
+        icon: "icons/pwa/meteovia_2_3_international.webp",
+        url: "https://meteovia.app/",
+        manifestUrl: "https://meteovia.app/manifest.webmanifest"
+
+      },
+      {
+        name: "PienoVia · Prezzi carburanti",
+        nameKey: "pienovia_prezzi_carburanti_name",
+        descriptionKey: "pienovia_prezzi_carburanti_desc",
+        icon: "icons/pwa/pienovia_prezzi_carburanti.webp",
+        url: "https://pienovia-mobile.vercel.app/",
+        manifestUrl: "https://pienovia-mobile.vercel.app/manifest.webmanifest"
+
+      },
+      {
+        name: "SMDownloader — Social Media Downloader",
+        nameKey: "smdownloader_name",
+        descriptionKey: "smdownloader_desc",
+        icon: "icons/pwa/smdownloader.webp",
+        url: "https://www.smdownloader.com/",
+        manifestUrl: "https://www.smdownloader.com/manifest.webmanifest"
+,
+        manifestId: "https://www.smdownloader.com/"
+
+      },
+      {
+        name: "SavePop",
+        nameKey: "savepop_name",
+        descriptionKey: "savepop_desc",
+        icon: "icons/pwa/savepop.webp",
+        url: "https://savepop.app/",
+        manifestUrl: "https://savepop.app/manifest.webmanifest?v=v9"
+
+      },
+      {
+        name: "PienoVia · Prezzi carburanti",
+        nameKey: "pienovia_prezzi_carburanti_1dnu2w5_name",
+        descriptionKey: "pienovia_prezzi_carburanti_1dnu2w5_desc",
+        icon: "icons/pwa/pienovia_prezzi_carburanti_1dnu2w5.webp",
+        url: "https://pienovia-mobile-standard.vercel.app/",
+        manifestUrl: "https://pienovia-mobile-standard.vercel.app/manifest.webmanifest"
+
+      },
+      {
+        name: "Vihan Pump Tabriz (ویهان پمپ تبریز)",
+        nameKey: "wyhn_pmp_tbryz_name",
+        descriptionKey: "wyhn_pmp_tbryz_desc",
+        icon: "icons/pwa/wyhn_pmp_tbryz.webp",
+        url: "https://vihanpump.ir/",
+        manifestUrl: "https://vihanpump.ir/manifest.webmanifest"
+
+      },
+      {
+        name: "Phoenix Webcam",
+        nameKey: "phoenix_webcam_name",
+        descriptionKey: "phoenix_webcam_desc",
+        icon: "icons/pwa/phoenix_webcam.webp",
+        url: "https://ahnuphoenixwebcam.com/",
+        manifestUrl: "https://ahnuphoenixwebcam.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Dönüştür.net",
+        nameKey: "donustur_net_name",
+        descriptionKey: "donustur_net_desc",
+        icon: "icons/pwa/donustur_net.webp",
+        url: "https://donustur.net/",
+        manifestUrl: "https://donustur.net/manifest.webmanifest"
+
+      },
+      {
+        name: "FileRoost PDF",
+        nameKey: "fileroost_pdf_name",
+        descriptionKey: "fileroost_pdf_desc",
+        icon: "icons/pwa/fileroost_pdf.webp",
+        url: "https://fileroost-pdf.pages.dev/",
+        manifestUrl: "https://fileroost-pdf.pages.dev/manifest.webmanifest"
+
+      },
+      {
+        name: "ArcDex",
+        nameKey: "arcdex_name",
+        descriptionKey: "arcdex_desc",
+        icon: "icons/pwa/arcdex.webp",
+        url: "https://arcdex.app/",
+        manifestUrl: "https://arcdex.app/api/apps/6a21d9b12959b1066ce1f19d/functions/getPwaManifest?v=arcdex-build-1797146941301"
+,
+        manifestId: "https://arcdex.app/?source=pwa"
+
+      },
+      {
+        name: "BrakeTime",
+        nameKey: "braketime_name",
+        descriptionKey: "braketime_desc",
+        icon: "icons/pwa/braketime.webp",
+        url: "https://www.flybraketime.com/",
+        manifestUrl: "https://www.flybraketime.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Scan & Collect",
+        nameKey: "scan_collect_name",
+        descriptionKey: "scan_collect_desc",
+        icon: "icons/pwa/scan_collect.webp",
+        url: "https://www.mtgdecktools.com/scan-and-collect",
+        manifestUrl: "https://www.mtgdecktools.com/scan-and-collect/manifest.webmanifest"
+
+      },
+      {
+        name: "Siteward",
+        nameKey: "siteward_name",
+        descriptionKey: "siteward_desc",
+        icon: "icons/pwa/siteward.webp",
+        url: "https://siteward.pages.dev/",
+        manifestUrl: "https://siteward.pages.dev/manifest.webmanifest"
+
+      },
+      {
+        name: "Savoclip – Video Downloader",
+        nameKey: "savoclip_name",
+        descriptionKey: "savoclip_desc",
+        icon: "icons/pwa/savoclip.webp",
+        url: "https://savoclip.com/",
+        manifestUrl: "https://savoclip.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Y2Mate Official",
+        nameKey: "y2mate_official_name",
+        descriptionKey: "y2mate_official_desc",
+        icon: "icons/pwa/y2mate_official.webp",
+        url: "https://y2mate-official.com/",
+        manifestUrl: "https://y2mate-official.com/site.webmanifest"
+
+      },
+      {
+        name: "P7mapri",
+        nameKey: "p7mapri_name",
+        descriptionKey: "p7mapri_desc",
+        icon: "icons/pwa/p7mapri.webp",
+        url: "https://p7mapri.zinobits.com/",
+        manifestUrl: "https://p7mapri.zinobits.com/manifest.webmanifest"
+,
+        manifestId: "https://p7mapri.zinobits.com/"
+
+      },
+      {
+        name: "Eggspected",
+        nameKey: "eggspected_name",
+        descriptionKey: "eggspected_desc",
+        icon: "icons/pwa/eggspected.webp",
+        url: "https://app.eggspected.com/",
+        manifestUrl: "https://app.eggspected.com/manifest.webmanifest"
+
+      },
+      {
+        name: "LSFP Converter",
+        nameKey: "lsfp_converter_name",
+        descriptionKey: "lsfp_converter_desc",
+        icon: "icons/pwa/lsfp_converter.webp",
+        url: "https://lsfp.leleleling.site/",
+        manifestUrl: "https://lsfp.leleleling.site/manifest.json"
+,
+        manifestId: "https://lsfp.leleleling.site/index.html"
+
+      },
+      {
+        name: "Speedometer",
+        nameKey: "speedometer_name",
+        descriptionKey: "speedometer_desc",
+        icon: "icons/pwa/speedometer.webp",
+        url: "https://speed.hertzmc.com/",
+        manifestUrl: "https://speed.hertzmc.com/manifest.webmanifest"
+
+      },
+      {
+        name: "fixmint — instant fixes",
+        nameKey: "fixmint_name",
+        descriptionKey: "fixmint_desc",
+        icon: "icons/pwa/fixmint.webp",
+        url: "https://fixmint.cc/",
+        manifestUrl: "https://fixmint.cc/manifest.webmanifest"
+
+      },
+      {
+        name: "Fizzdoc — private document tools",
+        nameKey: "fizzdoc_name",
+        descriptionKey: "fizzdoc_desc",
+        icon: "icons/pwa/fizzdoc.webp",
+        url: "https://fizzdoc.com",
+        manifestUrl: "https://fizzdoc.com/manifest.webmanifest"
+,
+        manifestId: "https://fizzdoc.com/"
+
+      },
+      {
+        name: "IA Gratis",
+        nameKey: "ia_gratis_name",
+        descriptionKey: "ia_gratis_desc",
+        icon: "icons/pwa/ia_gratis.webp",
+        url: "https://iagratis.app/",
+        manifestUrl: "https://iagratis.app/manifest.webmanifest?l=es"
+
+      },
+      {
+        name: "Poultry Farm (مزرعة دواجن)",
+        nameKey: "dwjny_name",
+        descriptionKey: "dwjny_desc",
+        icon: "icons/pwa/dwjny.webp",
+        url: "https://mohadarti.pages.dev/dawajeni/",
+        manifestUrl: "https://mohadarti.pages.dev/dawajeni/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/dawajeni?utm=pwa"
+
+      },
+      {
+        name: "Meter Folio",
+        nameKey: "meter_folio_name",
+        descriptionKey: "meter_folio_desc",
+        icon: "icons/pwa/meter_folio.webp",
+        url: "https://kapapps-utilities.web.app/meterfolio/try/",
+        manifestUrl: "https://kapapps-utilities.web.app/meterfolio/try/manifest.webmanifest"
+
+      },
+      {
+        name: "Jellymeter",
+        nameKey: "jellymeter_name",
+        descriptionKey: "jellymeter_desc",
+        icon: "icons/pwa/jellymeter.webp",
+        url: "https://jellymeter.com/en",
+        manifestUrl: "https://jellymeter.com/manifest/en.webmanifest"
+
+      },
+      {
+        name: "LighterPics",
+        nameKey: "lighterpics_name",
+        descriptionKey: "lighterpics_desc",
+        icon: "icons/pwa/lighterpics.webp",
+        url: "https://lighterpics.com/",
+        manifestUrl: "https://lighterpics.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Easy Calling",
+        nameKey: "easy_calling_name",
+        descriptionKey: "easy_calling_desc",
+        icon: "icons/pwa/easy_calling.webp",
+        url: "https://www.easyinternationalcalls.com/en/",
+        manifestUrl: "https://www.easyinternationalcalls.com/site.webmanifest?v=5"
+
+      },
+      {
+        name: "SchengenDummyTicket.com",
+        nameKey: "schengendummyticket_com_name",
+        descriptionKey: "schengendummyticket_com_desc",
+        icon: "icons/pwa/schengendummyticket_com.webp",
+        url: "https://schengendummyticket.com/",
+        manifestUrl: "https://schengendummyticket.com/site.webmanifest"
+,
+        manifestId: "https://schengendummyticket.com/"
+
+      },
+      {
+        name: "FlyTool",
+        nameKey: "flytool_name",
+        descriptionKey: "flytool_desc",
+        icon: "icons/pwa/flytool.webp",
+        url: "http://impatrick.blog/FlyTool/",
+        manifestUrl: "http://impatrick.blog/FlyTool/manifest.webmanifest"
+
+      },
+      {
+        name: "3D Stage Lighting Simulator — WUYESTAGE",
+        nameKey: "app_3d_stage_lighting_simulator_name",
+        descriptionKey: "app_3d_stage_lighting_simulator_desc",
+        icon: "icons/pwa/app_3d_stage_lighting_simulator.webp",
+        url: "https://wuyestage.com/stage-lighting-simulator/",
+        manifestUrl: "https://wuyestage.com/wp-content/themes/ai-site-theme/assets/pwa/stage-lighting-simulator.webmanifest"
+
+      },
+      {
+        name: "Life counter",
+        nameKey: "life_counter_name",
+        descriptionKey: "life_counter_desc",
+        icon: "icons/pwa/life_counter.webp",
+        url: "https://nenadalm.github.io/life-counter/",
+        manifestUrl: "https://nenadalm.github.io/life-counter/manifest.json?v=fb7127f5f3319d5b5e86dc5e7fc328c83395273c"
+,
+        manifestId: "https://nenadalm.github.io/life-counter/index.html"
+
+      },
+      {
+        name: "Greengrocer (محل خضار)",
+        nameKey: "khdry_name",
+        descriptionKey: "khdry_desc",
+        icon: "icons/pwa/khdry.webp",
+        url: "https://mohadarti.pages.dev/khodari/",
+        manifestUrl: "https://mohadarti.pages.dev/khodari/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/khodari?utm=pwa"
+
+      },
+      {
+        name: "Goldsmiths (صاغة)",
+        nameKey: "sy_gy_name",
+        descriptionKey: "sy_gy_desc",
+        icon: "icons/pwa/sy_gy.webp",
+        url: "https://mohadarti.pages.dev/sayeghi/",
+        manifestUrl: "https://mohadarti.pages.dev/sayeghi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/sayeghi?utm=pwa"
+
+      },
+      {
+        name: "Confere Rescisão — Confira sua rescisão",
+        nameKey: "confere_rescisao_name",
+        descriptionKey: "confere_rescisao_desc",
+        icon: "icons/pwa/confere_rescisao.webp",
+        url: "https://confererescisao.com.br/",
+        manifestUrl: "https://confererescisao.com.br/manifest.webmanifest"
+,
+        manifestId: "https://confererescisao.com.br/?source=pwa"
+
+      },
+      {
+        name: "Crop Calculator (حساب الزرع)",
+        nameKey: "mzraaty_name",
+        descriptionKey: "mzraaty_desc",
+        icon: "icons/pwa/mzraaty.webp",
+        url: "https://mazra3ty.pages.dev/",
+        manifestUrl: "https://mazra3ty.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://mazra3ty.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Nexus Web Utilities",
+        nameKey: "nexus_web_utilities_name",
+        descriptionKey: "nexus_web_utilities_desc",
+        icon: "icons/pwa/nexus_web_utilities.webp",
+        url: "https://nexuswebutilities.com/",
+        manifestUrl: "https://nexuswebutilities.com/manifest.webmanifest?rev=20261204-1"
+,
+        manifestId: "https://nexuswebutilities.com/"
+
+      },
+      {
+        name: "PullClip Video Downloader",
+        nameKey: "pullclip_video_downloader_name",
+        descriptionKey: "pullclip_video_downloader_desc",
+        icon: "icons/pwa/pullclip_video_downloader.webp",
+        url: "https://pullclipvid.com/",
+        manifestUrl: "https://pullclipvid.com/manifest.webmanifest"
+
+      },
+      {
+        name: "MouseTestLab",
+        nameKey: "mousetestlab_name",
+        descriptionKey: "mousetestlab_desc",
+        icon: "icons/pwa/mousetestlab.webp",
+        url: "https://mousetestlab.com/",
+        manifestUrl: "https://mousetestlab.com/site.webmanifest"
+,
+        manifestId: "https://mousetestlab.com/"
+
+      },
+      {
+        name: "Stylish Name Checker",
+        nameKey: "stylish_name_checker_name",
+        descriptionKey: "stylish_name_checker_desc",
+        icon: "icons/pwa/stylish_name_checker.webp",
+        url: "https://stylishnamechecker.com/",
+        manifestUrl: "https://stylishnamechecker.com/manifest.webmanifest"
+
+      },
+      {
+        name: "The Art of Time with brijesh",
+        nameKey: "the_art_of_time_with_brijesh_name",
+        descriptionKey: "the_art_of_time_with_brijesh_desc",
+        icon: "icons/pwa/the_art_of_time_with_brijesh.webp",
+        url: "https://strong-marzipan-12e18a.netlify.app/",
+        manifestUrl: "https://strong-marzipan-12e18a.netlify.app/manifest.json"
+
+      },
+      {
+        name: "Thingvita",
+        nameKey: "thingvita_name",
+        descriptionKey: "thingvita_desc",
+        icon: "icons/pwa/thingvita.webp",
+        url: "https://thingvita.com/",
+        manifestUrl: "https://thingvita.com/manifest.webmanifest"
+
+      },
+      {
+        name: "JellyKit: free online tools",
+        nameKey: "jellykit_name",
+        descriptionKey: "jellykit_desc",
+        icon: "icons/pwa/jellykit.webp",
+        url: "https://jellykit.tech/",
+        manifestUrl: "https://jellykit.tech/manifest.webmanifest"
+
+      },
+      {
+        name: "İlmek — örgü ve tığ işi araç kutusu",
+        nameKey: "ilmek_name",
+        descriptionKey: "ilmek_desc",
+        icon: "icons/pwa/ilmek.webp",
+        url: "https://rehunt55.github.io/ilmek/",
+        manifestUrl: "https://rehunt55.github.io/ilmek/manifest.webmanifest"
+
+      },
+      {
+        name: "WindBob",
+        nameKey: "windbob_name",
+        descriptionKey: "windbob_desc",
+        icon: "icons/pwa/windbob.webp",
+        url: "https://wind.loudvector.com/?demo",
+        manifestUrl: "https://wind.loudvector.com/manifest-wind.webmanifest"
+
+      },
+      {
+        name: "Butchery (جزارة)",
+        nameKey: "jzrty_name",
+        descriptionKey: "jzrty_desc",
+        icon: "icons/pwa/jzrty.webp",
+        url: "https://mohadarti.pages.dev/jazarti/",
+        manifestUrl: "https://mohadarti.pages.dev/jazarti/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/jazarti?utm=pwa"
+
+      },
+      {
+        name: "Perfumes (عطور)",
+        nameKey: "aatwry_name",
+        descriptionKey: "aatwry_desc",
+        icon: "icons/pwa/aatwry.webp",
+        url: "https://mohadarti.pages.dev/otori/",
+        manifestUrl: "https://mohadarti.pages.dev/otori/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/otori?utm=pwa"
+
+      },
+      {
+        name: "Print Shop (مطبعة)",
+        nameKey: "mtbaaty_name",
+        descriptionKey: "mtbaaty_desc",
+        icon: "icons/pwa/mtbaaty.webp",
+        url: "https://matbaati.pages.dev/",
+        manifestUrl: "https://matbaati.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://matbaati.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "GPX Editor",
+        nameKey: "gpx_editor_name",
+        descriptionKey: "gpx_editor_desc",
+        icon: "icons/pwa/gpx_editor.webp",
+        url: "https://gpxeditor.app/",
+        manifestUrl: "https://gpxeditor.app/site.webmanifest"
+,
+        manifestId: "https://gpxeditor.app/"
+
+      },
+      {
+        name: "Altimeter",
+        nameKey: "altimeter_name",
+        descriptionKey: "altimeter_desc",
+        icon: "icons/pwa/altimeter.webp",
+        url: "https://altitude.hertzmc.com/",
+        manifestUrl: "https://altitude.hertzmc.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Nautica RdP",
+        nameKey: "nautica_rdp_name",
+        descriptionKey: "nautica_rdp_desc",
+        icon: "icons/pwa/nautica_rdp.webp",
+        url: "https://nauticardp.com.ar/",
+        manifestUrl: "https://nauticardp.com.ar/manifest.webmanifest"
+,
+        manifestId: "https://nauticardp.com.ar/"
+
+      },
+      {
+        name: "Label Lens — iPhone Privacy Labels",
+        nameKey: "label_lens_name",
+        descriptionKey: "label_lens_desc",
+        icon: "icons/pwa/label_lens.webp",
+        url: "https://headless-pxrahghuuog-simpletonfacts-140e.wix-site-host.com/label-lens/index.html",
+        manifestUrl: "https://headless-pxrahghuuog-simpletonfacts-140e.wix-site-host.com/label-lens/manifest.json"
+
+      },
+      {
+        name: "Weigh — decide between options in 3 minutes",
+        nameKey: "weigh_name",
+        descriptionKey: "weigh_desc",
+        icon: "icons/pwa/weigh.webp",
+        url: "https://weigh-pwa.web.app/",
+        manifestUrl: "https://weigh-pwa.web.app/manifest.json"
+,
+        manifestId: "https://weigh-pwa.web.app/"
+
+      },
+      {
+        name: "Scan.now",
+        nameKey: "scan_now_name",
+        descriptionKey: "scan_now_desc",
+        icon: "icons/pwa/scan_now.webp",
+        url: "https://scan.now/",
+        manifestUrl: "https://scan.now/site.webmanifest"
+,
+        manifestId: "https://scan.now/"
+
+      },
+      {
+        name: "WP Begleiter – Wärmepumpe.tech",
+        nameKey: "wp_begleiter_name",
+        descriptionKey: "wp_begleiter_desc",
+        icon: "icons/pwa/wp_begleiter.webp",
+        url: "https://xn--wrmepumpe-v2a.tech/app",
+        manifestUrl: "https://xn--wrmepumpe-v2a.tech/wp-app.webmanifest"
+
+      },
+      {
+        name: "Confileo: PDF tools and documents",
+        nameKey: "confileo_name",
+        descriptionKey: "confileo_desc",
+        icon: "icons/pwa/confileo.webp",
+        url: "https://confileo.com/",
+        manifestUrl: "https://confileo.com/assets/app/manifest.en.252d9329.webmanifest"
+
+      },
+      {
+        name: "CrateShift",
+        nameKey: "crateshift_name",
+        descriptionKey: "crateshift_desc",
+        icon: "icons/pwa/crateshift.webp",
+        url: "https://y4hmvmb3ayoh4.ok.kimi.link/",
+        manifestUrl: "https://y4hmvmb3ayoh4.ok.kimi.link/manifest.webmanifest"
+
+      },
+      {
+        name: "China Travel Prep",
+        nameKey: "china_travel_prep_name",
+        descriptionKey: "china_travel_prep_desc",
+        icon: "icons/pwa/china_travel_prep.webp",
+        url: "https://chinatravelprep.com/?utm_source=pwastore&utm_medium=directory&utm_campaign=first100&utm_content=listing_v1",
+        manifestUrl: "https://chinatravelprep.com/manifest.webmanifest"
+,
+        manifestId: "https://chinatravelprep.com/"
+
+      },
+      {
+        name: "Glowy · soft ring light for video calls",
+        nameKey: "glowy_name",
+        descriptionKey: "glowy_desc",
+        icon: "icons/pwa/glowy.webp",
+        url: "https://glowy.t21.dev/",
+        manifestUrl: "https://glowy.t21.dev/manifest.webmanifest"
+
+      },
+      {
+        name: "Look Scanned",
+        nameKey: "look_scanned_name",
+        descriptionKey: "look_scanned_desc",
+        icon: "icons/pwa/look_scanned.webp",
+        url: "https://lookscanned.io/",
+        manifestUrl: "https://lookscanned.io/manifest.webmanifest"
+,
+        manifestId: "https://lookscanned.io/"
+
+      },
+      {
+        name: "Andrii Zhukovskyi",
+        nameKey: "andrii_zhukovskyi_name",
+        descriptionKey: "andrii_zhukovskyi_desc",
+        icon: "icons/wrappers/andrii_zhukovskyi.webp",
+        url2: "../wrappers/andrii_zhukovskyi",
+        apptype2: "wrapper",
+        url: "https://zhukovskyi.space/tools/fileforge/",
+        manifestUrl2: "../wrappers/andrii_zhukovskyi/manifest.json"
+      },
+      {
+        name: "My card wallet",
+        nameKey: "my_card_wallet_name",
+        descriptionKey: "my_card_wallet_desc",
+        icon: "icons/pwa/my_card_wallet.webp",
+        url: "https://cards.1525.pro/wallet/",
+        manifestUrl: "https://cards.1525.pro/wallet/manifest.php?v=256"
+
+      },
+      {
+        name: "Toastcounter - Toastmasters Timer",
+        nameKey: "toastcounter_name",
+        descriptionKey: "toastcounter_desc",
+        icon: "icons/pwa/toastcounter.webp",
+        url: "https://toastcounter.michsan.web.id/",
+        manifestUrl: "https://toastcounter.michsan.web.id/manifest.webmanifest"
+,
+        manifestId: "https://toastcounter.michsan.web.id/"
+
+      },
+      {
+        name: "Golden Hour Activity Tools",
+        nameKey: "golden_hour_activity_tools_name",
+        descriptionKey: "golden_hour_activity_tools_desc",
+        icon: "icons/pwa/golden_hour_activity_tools.webp",
+        url: "https://apps.usefulgoodsco.com/golden-hour-activity-tools/",
+        manifestUrl: "https://apps.usefulgoodsco.com/golden-hour-activity-tools/manifest.webmanifest"
+
+      },
+      {
+        name: "Fieldnote Math Calculators",
+        nameKey: "fieldnote_math_calculators_name",
+        descriptionKey: "fieldnote_math_calculators_desc",
+        icon: "icons/pwa/fieldnote_math_calculators.webp",
+        url: "https://apps.usefulgoodsco.com/fieldnote-math-calculators/",
+        manifestUrl: "https://apps.usefulgoodsco.com/fieldnote-math-calculators/manifest.webmanifest"
+
+      },
+      {
+        name: "SnapTikTK – TikTok Downloader",
+        nameKey: "snaptiktk_name",
+        descriptionKey: "snaptiktk_desc",
+        icon: "icons/pwa/snaptiktk.webp",
+        url: "https://snaptiktk.com/",
+        manifestUrl: "https://snaptiktk.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Generador de Letras",
+        nameKey: "generador_de_letras_name",
+        descriptionKey: "generador_de_letras_desc",
+        icon: "icons/pwa/generador_de_letras.webp",
+        url: "https://generadordeletras.online/",
+        manifestUrl: "https://generadordeletras.online/manifest.webmanifest"
+
+      },
+      {
+        name: "Land Area Measure",
+        nameKey: "land_area_measure_name",
+        descriptionKey: "land_area_measure_desc",
+        icon: "icons/pwa/land_area_measure.webp",
+        url: "https://land.hertzmc.com/",
+        manifestUrl: "https://land.hertzmc.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Dukan: Today in Kurdistan",
+        nameKey: "dukan_name",
+        descriptionKey: "dukan_desc",
+        icon: "icons/pwa/dukan.webp",
+        url: "https://dukanerbil.com/en/today/",
+        manifestUrl: "https://dukanerbil.com/manifest-en.webmanifest"
+
+      },
+      {
+        name: "QRApplet",
+        nameKey: "qrapplet_name",
+        descriptionKey: "qrapplet_desc",
+        icon: "icons/pwa/qrapplet.webp",
+        url: "https://qrapplet.com/",
+        manifestUrl: "https://qrapplet.com/manifest.webmanifest"
+,
+        manifestId: "https://qrapplet.com/index.html"
+
+      },
+      {
+        name: "OnePassApps — Free online tools, calculators and browser studios",
+        nameKey: "onepassapps_name",
+        descriptionKey: "onepassapps_desc",
+        icon: "icons/pwa/onepassapps.webp",
+        url: "https://app.onepassapps.com/",
+        manifestUrl: "https://app.onepassapps.com/site.webmanifest"
+
+      },
+      {
+        name: "Penvy",
+        nameKey: "penvy_name",
+        descriptionKey: "penvy_desc",
+        icon: "icons/pwa/penvy.webp",
+        url: "https://penvy.app/",
+        manifestUrl: "https://penvy.app/manifest.webmanifest"
+
+      },
+      {
+        name: "Rehab and Therapy (تأهيل وعلاج)",
+        nameKey: "aaljy_name",
+        descriptionKey: "aaljy_desc",
+        icon: "icons/pwa/aaljy.webp",
+        url: "https://mohadarti.pages.dev/elagi/",
+        manifestUrl: "https://mohadarti.pages.dev/elagi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/elagi?utm=pwa"
+
+      },
+      {
+        name: "Tyre Shop (كاوتش)",
+        nameKey: "kwtshy_name",
+        descriptionKey: "kwtshy_desc",
+        icon: "icons/pwa/kwtshy.webp",
+        url: "https://mohadarti.pages.dev/kawatchi/",
+        manifestUrl: "https://mohadarti.pages.dev/kawatchi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/kawatchi?utm=pwa"
+
+      },
+      {
+        name: "Himamna (هممنا)",
+        nameKey: "hmmn_name",
+        descriptionKey: "hmmn_desc",
+        icon: "icons/pwa/hmmn.webp",
+        url: "https://mohadarti.pages.dev/hamamna/",
+        manifestUrl: "https://mohadarti.pages.dev/hamamna/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/hamamna?utm=pwa"
+
+      },
+      {
+        name: "Maintenance (صيانة)",
+        nameKey: "synty_name",
+        descriptionKey: "synty_desc",
+        icon: "icons/pwa/synty.webp",
+        url: "https://mohadarti.pages.dev/seyanti/",
+        manifestUrl: "https://mohadarti.pages.dev/seyanti/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/seyanti?utm=pwa"
+
+      },
+      {
+        name: "Car Wash (غسيل عربيات)",
+        nameKey: "gsyly_name",
+        descriptionKey: "gsyly_desc",
+        icon: "icons/pwa/gsyly.webp",
+        url: "https://mohadarti.pages.dev/ghaseeli/",
+        manifestUrl: "https://mohadarti.pages.dev/ghaseeli/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/ghaseeli?utm=pwa"
+
+      },
+      {
+        name: "Medical Lab (معمل تحاليل)",
+        nameKey: "maamly_name",
+        descriptionKey: "maamly_desc",
+        icon: "icons/pwa/maamly.webp",
+        url: "https://mohadarti.pages.dev/maamali/",
+        manifestUrl: "https://mohadarti.pages.dev/maamali/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/maamali?utm=pwa"
+
+      },
+      {
+        name: "Our Building (عمارتنا)",
+        nameKey: "aamrtn_name",
+        descriptionKey: "aamrtn_desc",
+        icon: "icons/pwa/aamrtn.webp",
+        url: "https://emartna.pages.dev/",
+        manifestUrl: "https://emartna.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://emartna.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Car Showroom (معرض سيارات)",
+        nameKey: "maardy_name",
+        descriptionKey: "maardy_desc",
+        icon: "icons/pwa/maardy.webp",
+        url: "https://mohadarti.pages.dev/maaradi/",
+        manifestUrl: "https://mohadarti.pages.dev/maaradi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/maaradi?utm=pwa"
+
+      },
+      {
+        name: "Charity Work (عمل خير)",
+        nameKey: "khyrty_name",
+        descriptionKey: "khyrty_desc",
+        icon: "icons/pwa/khyrty.webp",
+        url: "https://mohadarti.pages.dev/khayrati/",
+        manifestUrl: "https://mohadarti.pages.dev/khayrati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/khayrati?utm=pwa"
+
+      },
+      {
+        name: "My Routine (روتيني)",
+        nameKey: "rwtyny_name",
+        descriptionKey: "rwtyny_desc",
+        icon: "icons/pwa/rwtyny.webp",
+        url: "https://routini-epc.pages.dev/",
+        manifestUrl: "https://routini-epc.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://routini-epc.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Animal Care (رعاية الحيوان)",
+        nameKey: "hywny_name",
+        descriptionKey: "hywny_desc",
+        icon: "icons/pwa/hywny.webp",
+        url: "https://hayawani.pages.dev/",
+        manifestUrl: "https://hayawani.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://hayawani.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "My Services (خدماتي)",
+        nameKey: "khdmty_name",
+        descriptionKey: "khdmty_desc",
+        icon: "icons/pwa/khdmty.webp",
+        url: "https://khadamati-5te.pages.dev/",
+        manifestUrl: "https://khadamati-5te.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://khadamati-5te.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Ornamental Plants (نباتات الزينة)",
+        nameKey: "nbtty_name",
+        descriptionKey: "nbtty_desc",
+        icon: "icons/pwa/nbtty.webp",
+        url: "https://nabatati.pages.dev/",
+        manifestUrl: "https://nabatati.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://nabatati.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Mobile Shop (محل موبايلات)",
+        nameKey: "mwbyly_name",
+        descriptionKey: "mwbyly_desc",
+        icon: "icons/pwa/mwbyly.webp",
+        url: "https://mobayli.pages.dev/",
+        manifestUrl: "https://mobayli.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://mobayli.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Laundry (مغسلة)",
+        nameKey: "mgslty_name",
+        descriptionKey: "mgslty_desc",
+        icon: "icons/pwa/mgslty.webp",
+        url: "https://maghsalti.pages.dev/",
+        manifestUrl: "https://maghsalti.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://maghsalti.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Bakery (مخبز)",
+        nameKey: "mkhbzy_name",
+        descriptionKey: "mkhbzy_desc",
+        icon: "icons/pwa/mkhbzy.webp",
+        url: "https://makhbazi.pages.dev/",
+        manifestUrl: "https://makhbazi.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://makhbazi.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Sweet Shop (محل حلويات)",
+        nameKey: "hlwny_name",
+        descriptionKey: "hlwny_desc",
+        icon: "icons/pwa/hlwny.webp",
+        url: "https://halawani.pages.dev/",
+        manifestUrl: "https://halawani.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://halawani.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Salon (صالون)",
+        nameKey: "slwny_name",
+        descriptionKey: "slwny_desc",
+        icon: "icons/pwa/slwny.webp",
+        url: "https://saloni-eg.pages.dev/",
+        manifestUrl: "https://saloni-eg.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://saloni-eg.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Veterinary Clinic (عيادة بيطرية)",
+        nameKey: "bytry_name",
+        descriptionKey: "bytry_desc",
+        icon: "icons/pwa/bytry.webp",
+        url: "https://baytari.pages.dev/",
+        manifestUrl: "https://baytari.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://baytari.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "TypeMatchup Pokémon Type Calculator",
+        nameKey: "typematchup_name",
+        descriptionKey: "typematchup_desc",
+        icon: "icons/pwa/typematchup.webp",
+        url: "https://www.typematchup.org/",
+        manifestUrl: "https://www.typematchup.org/manifest.webmanifest"
+,
+        manifestId: "https://www.typematchup.org/"
+
+      },
+      {
+        name: "TwirlPick: spin the wheel and random pickers",
+        nameKey: "twirlpick_name",
+        descriptionKey: "twirlpick_desc",
+        icon: "icons/pwa/twirlpick.webp",
+        url: "https://twirlpick.com/",
+        manifestUrl: "https://twirlpick.com/manifest.webmanifest"
+,
+        manifestId: "https://twirlpick.com/"
+
+      },
+      {
+        name: "Offcut Ledger",
+        nameKey: "offcut_ledger_name",
+        descriptionKey: "offcut_ledger_desc",
+        icon: "icons/pwa/offcut_ledger.webp",
+        url: "https://kapapps-utilities.web.app/offcutledger/try/",
+        manifestUrl: "https://kapapps-utilities.web.app/offcutledger/try/manifest.webmanifest"
+
+      },
+      {
+        name: "CarFix.am — AI car damage assessment",
+        nameKey: "carfix_am_name",
+        descriptionKey: "carfix_am_desc",
+        icon: "icons/pwa/carfix_am.webp",
+        url: "https://carfix.am/",
+        manifestUrl: "https://carfix.am/manifest.webmanifest"
+,
+        manifestId: "https://carfix.am/"
+
+      },
+      {
+        name: "Sound Meter",
+        nameKey: "sound_meter_name",
+        descriptionKey: "sound_meter_desc",
+        icon: "icons/pwa/sound_meter.webp",
+        url: "https://sound.hertzmc.com/",
+        manifestUrl: "https://sound.hertzmc.com/manifest.webmanifest"
+
+      },
+      {
+        name: "PiSpace Tools",
+        nameKey: "pispace_tools_name",
+        descriptionKey: "pispace_tools_desc",
+        icon: "icons/pwa/pispace_tools.webp",
+        url: "https://tools.pispace.eu/",
+        manifestUrl: "https://tools.pispace.eu/manifest.webmanifest"
+,
+        manifestId: "https://tools.pispace.eu/"
+
+      },
+      {
+        name: "PDFHANA Free PDF Tools (PDFHANA 무료 PDF 도구)",
+        nameKey: "pdfhana_muryo_pdf_dogu_name",
+        descriptionKey: "pdfhana_muryo_pdf_dogu_desc",
+        icon: "icons/pwa/pdfhana_muryo_pdf_dogu.webp",
+        url: "https://pdfhana.com/",
+        manifestUrl: "https://pdfhana.com/site.webmanifest"
+
+      },
+      {
+        name: "Thumbs PDF",
+        nameKey: "thumbs_pdf_name",
+        descriptionKey: "thumbs_pdf_desc",
+        icon: "icons/pwa/thumbs_pdf.webp",
+        url: "https://thumbspdf.com/",
+        manifestUrl: "https://thumbspdf.com/manifest.webmanifest"
+
+      },
+      {
+        name: "BountyScope",
+        nameKey: "bountyscope_name",
+        descriptionKey: "bountyscope_desc",
+        icon: "icons/pwa/bountyscope.webp",
+        url: "https://app.bountyscope.app/",
+        manifestUrl: "https://app.bountyscope.app/manifest.webmanifest"
+
+      },
+      {
+        name: "Pix Fácil",
+        nameKey: "pix_facil_name",
+        descriptionKey: "pix_facil_desc",
+        icon: "icons/pwa/pix_facil.webp",
+        url: "https://pix-facil.wasmer.app/",
+        manifestUrl: "https://pix-facil.wasmer.app/manifest.json"
+
+      },
+      {
+        name: "NUIKA ScanGuard",
+        nameKey: "nuika_scanguard_name",
+        descriptionKey: "nuika_scanguard_desc",
+        icon: "icons/pwa/nuika_scanguard.webp",
+        url: "https://headless-gbohbtcmzfw-nuika85ai-1409.wix-site-host.com/",
+        manifestUrl: "https://headless-gbohbtcmzfw-nuika85ai-1409.wix-site-host.com/manifest.json"
+,
+        manifestId: "https://headless-gbohbtcmzfw-nuika85ai-1409.wix-site-host.com/"
+
+      },
+      {
+        name: "E7 Imenik",
+        nameKey: "e7_imenik_name",
+        descriptionKey: "e7_imenik_desc",
+        icon: "icons/pwa/e7_imenik.webp",
+        url: "https://e7imenik.tumenko.net/",
+        manifestUrl: "https://e7imenik.tumenko.net/manifest.webmanifest"
+
+      },
+      {
+        name: "ZIPZAX: Free Online Tools",
+        nameKey: "zipzax_name",
+        descriptionKey: "zipzax_desc",
+        icon: "icons/pwa/zipzax.webp",
+        url: "https://zipzax.com/",
+        manifestUrl: "https://zipzax.com/manifest.webmanifest"
+,
+        manifestId: "https://zipzax.com/"
+
+      },
+      {
+        name: "Pony Natur Guide",
+        nameKey: "pony_natur_guide_name",
+        descriptionKey: "pony_natur_guide_desc",
+        icon: "icons/pwa/pony_natur_guide.webp",
+        url: "https://ponynatur.de/ponyguide/",
+        manifestUrl: "https://ponynatur.de/ponyguide/manifest.webmanifest"
+,
+        manifestId: "https://ponynatur.de/ponyguide/"
+
+      },
+      {
+        name: "CheckWeedNY",
+        nameKey: "checkweedny_name",
+        descriptionKey: "checkweedny_desc",
+        icon: "icons/pwa/checkweedny.webp",
+        url: "https://checkweedny.com/",
+        manifestUrl: "https://checkweedny.com/manifest.webmanifest"
+
+      },
+      {
+        name: "g.Studio",
+        nameKey: "g_studio_name",
+        descriptionKey: "g_studio_desc",
+        icon: "icons/pwa/g_studio.webp",
+        url: "https://googlebook.studio/",
+        manifestUrl: "https://googlebook.studio/manifest.webmanifest"
+
+      },
+      {
+        name: "ProofOfHuman",
+        nameKey: "proofofhuman_name",
+        descriptionKey: "proofofhuman_desc",
+        icon: "icons/pwa/proofofhuman.webp",
+        url: "https://proof-of-human.org/",
+        manifestUrl: "https://proof-of-human.org/manifest.json"
+,
+        manifestId: "https://proof-of-human.org/?source=pwa"
+
+      },
+      {
+        name: "ZIPN",
+        nameKey: "zipn_name",
+        descriptionKey: "zipn_desc",
+        icon: "icons/wrappers/zipn.webp",
+        url2: "../wrappers/zipn",
+        apptype2: "wrapper",
+        url: "https://zipn.app/lang.en",
+        manifestUrl2: "../wrappers/zipn/manifest.json"
+      },
+      {
+        name: "500ToolBox",
+        nameKey: "app_500toolbox_name",
+        descriptionKey: "app_500toolbox_desc",
+        icon: "icons/pwa/app_500toolbox.webp",
+        url: "https://www.500toolbox.com/",
+        manifestUrl: "https://www.500toolbox.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Steady Trades Material Estimators",
+        nameKey: "steady_trades_name",
+        descriptionKey: "steady_trades_desc",
+        icon: "icons/pwa/steady_trades.webp",
+        url: "https://apps.usefulgoodsco.com/steady-trades-material-estimators/",
+        manifestUrl: "https://apps.usefulgoodsco.com/steady-trades-material-estimators/manifest.webmanifest"
+
+      },
+      {
+        name: "Steady Home Kitchen Calculators",
+        nameKey: "steady_home_name",
+        descriptionKey: "steady_home_desc",
+        icon: "icons/pwa/steady_home.webp",
+        url: "https://apps.usefulgoodsco.com/steady-home-kitchen-calculators/",
+        manifestUrl: "https://apps.usefulgoodsco.com/steady-home-kitchen-calculators/manifest.webmanifest"
+
+      },
+      {
+        name: "Steady Days Date and Pay Calculators",
+        nameKey: "steady_days_name",
+        descriptionKey: "steady_days_desc",
+        icon: "icons/pwa/steady_days.webp",
+        url: "https://apps.usefulgoodsco.com/steady-days-date-and-pay-calculators/",
+        manifestUrl: "https://apps.usefulgoodsco.com/steady-days-date-and-pay-calculators/manifest.webmanifest"
+
+      },
+      {
+        name: "Paper & Pattern Quilt Calculators",
+        nameKey: "paper_pattern_name",
+        descriptionKey: "paper_pattern_desc",
+        icon: "icons/pwa/paper_pattern.webp",
+        url: "https://apps.usefulgoodsco.com/paper-and-pattern-quilt-calculators/",
+        manifestUrl: "https://apps.usefulgoodsco.com/paper-and-pattern-quilt-calculators/manifest.webmanifest"
+
+      },
+      {
+        name: "Small Signal Audio Calculators",
+        nameKey: "audio_calc_name",
+        descriptionKey: "audio_calc_desc",
+        icon: "icons/pwa/audio_calc.webp",
+        url: "https://apps.usefulgoodsco.com/small-signal-audio-calculators/",
+        manifestUrl: "https://apps.usefulgoodsco.com/small-signal-audio-calculators/manifest.webmanifest"
+
+      },
+      {
+        name: "TodayTally",
+        nameKey: "todaytally_name",
+        descriptionKey: "todaytally_desc",
+        icon: "icons/pwa/todaytally.webp",
+        url: "https://todaytally.com/",
+        manifestUrl: "https://todaytally.com/site.webmanifest"
+
+      },
+      {
+        name: "ToolBuddy Smart, Private & Instant Tools",
+        nameKey: "toolbuddy_name",
+        descriptionKey: "toolbuddy_desc",
+        icon: "icons/pwa/toolbuddy.webp",
+        url: "https://www.toolbuddy.io/",
+        manifestUrl: "https://www.toolbuddy.io/manifest.webmanifest"
+,
+        manifestId: "https://www.toolbuddy.io/"
+
+      },
+      {
+        name: "Labelarium",
+        nameKey: "labelarium_name",
+        descriptionKey: "labelarium_desc",
+        icon: "icons/pwa/labelarium.webp",
+        url: "https://labelarium.com/",
+        manifestUrl: "https://labelarium.com/manifest.webmanifest"
+
+      },
+      {
+        name: "CALC",
+        nameKey: "calc_name",
+        descriptionKey: "calc_desc",
+        icon: "icons/pwa/calc.webp",
+        url: "https://calc.lat/",
+        manifestUrl: "https://calc.lat/manifest.json"
+,
+        manifestId: "https://calc.lat/"
+
+      },
+      {
+        name: "PDF Compressor",
+        nameKey: "pdf_compressor_name",
+        descriptionKey: "pdf_compressor_desc",
+        icon: "icons/pwa/pdf_compressor.webp",
+        url: "https://pdfcompressor.cc/",
+        manifestUrl: "https://pdfcompressor.cc/manifest.webmanifest"
+,
+        manifestId: "https://pdfcompressor.cc/"
+
+      },
+      {
+        name: "NorthernBeaches.Surf",
+        nameKey: "northernbeaches_surf_name",
+        descriptionKey: "northernbeaches_surf_desc",
+        icon: "icons/pwa/northernbeaches_surf.webp",
+        url: "https://conditions.northernbeaches.surf/",
+        manifestUrl: "https://conditions.northernbeaches.surf/manifest.webmanifest"
+,
+        manifestId: "https://conditions.northernbeaches.surf/"
+
+      },
+      {
+        name: "TimerKit",
+        nameKey: "timerkit_name",
+        descriptionKey: "timerkit_desc",
+        icon: "icons/pwa/timerkit.webp",
+        url: "https://timerkit.app/",
+        manifestUrl: "https://timerkit.app/manifest.webmanifest"
+
+      },
+      {
+        name: "ToolKnit - 129 Free Browser-Based Online Tools",
+        nameKey: "toolknit_name",
+        descriptionKey: "toolknit_desc",
+        icon: "icons/pwa/toolknit.webp",
+        url: "https://toolknit.com/",
+        manifestUrl: "https://toolknit.com/manifest.json"
+,
+        manifestId: "https://toolknit.com/"
+
+      },
+      {
+        name: "SkyBob",
+        nameKey: "skybob_name",
+        descriptionKey: "skybob_desc",
+        icon: "icons/pwa/skybob.webp",
+        url: "https://sky.loudvector.com/?demo",
+        manifestUrl: "https://sky.loudvector.com/manifest-sky.webmanifest"
+
+      },
+      {
+        name: "Alarm DJ",
+        nameKey: "alarm_dj_name",
+        descriptionKey: "alarm_dj_desc",
+        icon: "icons/pwa/alarm_dj.webp",
+        url: "https://alarmdj.com",
+        manifestUrl: "https://alarmdj.com/manifest.json"
+,
+        manifestId: "https://alarmdj.com/?utm_source=web_app_manifest"
+
+      },
+      {
+        name: "Anyfeat",
+        nameKey: "anyfeat_name",
+        descriptionKey: "anyfeat_desc",
+        icon: "icons/pwa/anyfeat.webp",
+        url: "https://anyfeat.com/",
+        manifestUrl: "https://anyfeat.com/manifest-en.webmanifest"
+
+      },
+      {
+        name: "DevOmniTools",
+        nameKey: "devomnitools_name",
+        descriptionKey: "devomnitools_desc",
+        icon: "icons/pwa/devomnitools.webp",
+        url: "https://www.devomnitools.com/en/",
+        manifestUrl: "https://www.devomnitools.com/site.webmanifest"
+,
+        manifestId: "https://www.devomnitools.com/en/"
+
+      },
+      {
+        name: "ArtboardLab",
+        nameKey: "artboardlab_name",
+        descriptionKey: "artboardlab_desc",
+        icon: "icons/pwa/artboardlab.webp",
+        url: "https://artboardlab.com",
+        manifestUrl: "https://artboardlab.com/manifest.webmanifest"
+,
+        manifestId: "https://artboardlab.com/"
+
+      },
+      {
+        name: "Currency Converter",
+        nameKey: "currency_converter_name",
+        descriptionKey: "currency_converter_desc",
+        icon: "icons/pwa/currency_converter.webp",
+        url: "https://currency-converter.vercel.app/",
+        manifestUrl: "https://currency-converter.vercel.app/manifest.json"
+,
+        manifestId: "https://currency-converter.vercel.app/"
+
+      },
+      {
+        name: "LED Wall Calculator — WUYESTAGE",
+        nameKey: "led_wall_calculator_name",
+        descriptionKey: "led_wall_calculator_desc",
+        icon: "icons/pwa/led_wall_calculator.webp",
+        url: "https://wuyestage.com/led-wall-calculator/",
+        manifestUrl: "https://wuyestage.com/wp-content/themes/ai-site-theme/assets/pwa/led-wall-calculator.webmanifest"
+
+      },
+      {
+        name: "Flowers (ورد وزهور)",
+        nameKey: "zhwry_name",
+        descriptionKey: "zhwry_desc",
+        icon: "icons/pwa/zhwry.webp",
+        url: "https://mohadarti.pages.dev/zohori/",
+        manifestUrl: "https://mohadarti.pages.dev/zohori/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/zohori?utm=pwa"
+
+      },
+      {
+        name: "Beekeeping (نحل)",
+        nameKey: "nhly_name",
+        descriptionKey: "nhly_desc",
+        icon: "icons/pwa/nhly.webp",
+        url: "https://mohadarti.pages.dev/nahali/",
+        manifestUrl: "https://mohadarti.pages.dev/nahali/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/nahali?utm=pwa"
+
+      },
+      {
+        name: "Driving School (مدرسة سواقة)",
+        nameKey: "swqty_name",
+        descriptionKey: "swqty_desc",
+        icon: "icons/pwa/swqty.webp",
+        url: "https://mohadarti.pages.dev/sawaqati/",
+        manifestUrl: "https://mohadarti.pages.dev/sawaqati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/sawaqati?utm=pwa"
+
+      },
+      {
+        name: "Engineering Office (مكتب هندسة)",
+        nameKey: "mhndsy_name",
+        descriptionKey: "mhndsy_desc",
+        icon: "icons/pwa/mhndsy.webp",
+        url: "https://mohadarti.pages.dev/mohandesi/",
+        manifestUrl: "https://mohadarti.pages.dev/mohandesi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/mohandesi?utm=pwa"
+
+      },
+      {
+        name: "Optician (نظارات)",
+        nameKey: "nzrty_name",
+        descriptionKey: "nzrty_desc",
+        icon: "icons/pwa/nzrty.webp",
+        url: "https://mohadarti.pages.dev/nazarti/",
+        manifestUrl: "https://mohadarti.pages.dev/nazarti/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/nazarti?utm=pwa"
+
+      },
+      {
+        name: "Rides (مشاوير)",
+        nameKey: "mshwyry_name",
+        descriptionKey: "mshwyry_desc",
+        icon: "icons/pwa/mshwyry.webp",
+        url: "https://mohadarti.pages.dev/moshaweri/",
+        manifestUrl: "https://mohadarti.pages.dev/moshaweri/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/moshaweri?utm=pwa"
+
+      },
+      {
+        name: "Import (استيراد)",
+        nameKey: "styrdy_name",
+        descriptionKey: "styrdy_desc",
+        icon: "icons/pwa/styrdy.webp",
+        url: "https://istiradi.pages.dev/",
+        manifestUrl: "https://istiradi.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://istiradi.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Rental Management (إدارة الإيجارات)",
+        nameKey: "yjry_name",
+        descriptionKey: "yjry_desc",
+        icon: "icons/pwa/yjry.webp",
+        url: "https://eigari.pages.dev/",
+        manifestUrl: "https://eigari.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://eigari.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Transport Company (شركة نقل)",
+        nameKey: "nqly_name",
+        descriptionKey: "nqly_desc",
+        icon: "icons/pwa/nqly.webp",
+        url: "https://naqli-eg.pages.dev/",
+        manifestUrl: "https://naqli-eg.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://naqli-eg.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Government Transactions (معاملات حكومية)",
+        nameKey: "maamlty_name",
+        descriptionKey: "maamlty_desc",
+        icon: "icons/pwa/maamlty.webp",
+        url: "https://maamalati.pages.dev/",
+        manifestUrl: "https://maamalati.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://maamalati.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Online Seller (تاجر أونلاين)",
+        nameKey: "byaay_name",
+        descriptionKey: "byaay_desc",
+        icon: "icons/pwa/byaay.webp",
+        url: "https://bayya3i.pages.dev/",
+        manifestUrl: "https://bayya3i.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://bayya3i.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Elba Sub & Snorkeling – Isola d'Elba",
+        nameKey: "elba_sub_snorkeling_name",
+        descriptionKey: "elba_sub_snorkeling_desc",
+        icon: "icons/pwa/elba_sub_snorkeling.webp",
+        url: "https://elbanet.org/elbanetapp/elbasub/",
+        manifestUrl: "https://elbanet.org/elbanetapp/elbasub/manifest.json"
+
+      },
+      {
+        name: "Fit Margin",
+        nameKey: "fit_margin_name",
+        descriptionKey: "fit_margin_desc",
+        icon: "icons/pwa/fit_margin.webp",
+        url: "https://kapapps-utilities.web.app/fitmargin/try/",
+        manifestUrl: "https://kapapps-utilities.web.app/fitmargin/try/manifest.webmanifest"
+
+      },
+      {
+        name: "PrivQR - Professional QR Code Generator",
+        nameKey: "privqr_name",
+        descriptionKey: "privqr_desc",
+        icon: "icons/pwa/privqr.webp",
+        url: "https://privqr.com/",
+        manifestUrl: "https://privqr.com/manifest.json"
+,
+        manifestId: "https://privqr.com/"
+
+      },
+      {
+        name: "Long Division Calculator",
+        nameKey: "long_division_calculator_name",
+        descriptionKey: "long_division_calculator_desc",
+        icon: "icons/pwa/long_division_calculator.webp",
+        url: "https://longdivision.app/app/",
+        manifestUrl: "https://longdivision.app/app/manifest.json"
+,
+        manifestId: "https://longdivision.app/app/?source=pwa"
+
+      },
+      {
+        name: "TempinMail - Instant Temporary Email",
+        nameKey: "tempinmail_name",
+        descriptionKey: "tempinmail_desc",
+        icon: "icons/pwa/tempinmail.webp",
+        url: "https://tempinmail.org/",
+        manifestUrl: "https://tempinmail.org/manifest.json"
+,
+        manifestId: "https://tempinmail.org/"
+
+      },
+      {
+        name: "Accumulator Calculator",
+        nameKey: "accumulator_calculator_name",
+        descriptionKey: "accumulator_calculator_desc",
+        icon: "icons/pwa/accumulator_calculator.webp",
+        url: "https://dynamixgo.com/global/accumulator-calculator/",
+        manifestUrl: "https://dynamixgo.com/calc-manifest.json"
+
+      },
+      {
+        name: "ViperIDE",
+        nameKey: "viperide_name",
+        descriptionKey: "viperide_desc",
+        icon: "icons/pwa/viperide.webp",
+        url: "https://viper-ide.org/",
+        manifestUrl: "https://viper-ide.org/manifest.json"
+,
+        manifestId: "https://viper-ide.org/index.html"
+
+      },
+      {
+        name: "PDkef - Free Online PDF Tools",
+        nameKey: "pdkef_name",
+        descriptionKey: "pdkef_desc",
+        icon: "icons/pwa/pdkef.webp",
+        url: "https://pdkef.com/",
+        manifestUrl: "https://pdkef.com/manifest.webmanifest"
+,
+        manifestId: "https://pdkef.com/"
+
+      },
+      {
+        name: "PDF Together (ПДФ вместе)",
+        nameKey: "pdfka_name",
+        descriptionKey: "pdfka_desc",
+        icon: "icons/pwa/pdfka.webp",
+        url: "https://xn--b1adea7apsin.xn--p1ai/",
+        manifestUrl: "https://xn--b1adea7apsin.xn--p1ai/manifest.webmanifest"
+
+      },
+      {
+        name: "Thumbs Video",
+        nameKey: "thumbs_video_name",
+        descriptionKey: "thumbs_video_desc",
+        icon: "icons/pwa/thumbs_video.webp",
+        url: "https://thumbsvideo.com/",
+        manifestUrl: "https://thumbsvideo.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Thumbs QR",
+        nameKey: "thumbs_qr_name",
+        descriptionKey: "thumbs_qr_desc",
+        icon: "icons/pwa/thumbs_qr.webp",
+        url: "https://thumbsqr.com/",
+        manifestUrl: "https://thumbsqr.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Thumbs Text",
+        nameKey: "thumbs_text_name",
+        descriptionKey: "thumbs_text_desc",
+        icon: "icons/pwa/thumbs_text.webp",
+        url: "https://thumbstext.com/",
+        manifestUrl: "https://thumbstext.com/manifest.webmanifest"
+
+      },
+      {
+        name: "listme.name: ranked apps, software and books",
+        nameKey: "listme_name_name",
+        descriptionKey: "listme_name_desc",
+        icon: "icons/pwa/listme_name.webp",
+        url: "https://listme.name/",
+        manifestUrl: "https://listme.name/site.webmanifest"
+
+      },
+      {
+        name: "Adtraxo",
+        nameKey: "adtraxo_name",
+        descriptionKey: "adtraxo_desc",
+        icon: "icons/pwa/adtraxo.webp",
+        url: "https://adtraxo.com/",
+        manifestUrl: "https://adtraxo.com/manifest.webmanifest"
+
+      },
+      {
+        name: "What the QR?",
+        nameKey: "what_the_qr_name",
+        descriptionKey: "what_the_qr_desc",
+        icon: "icons/pwa/what_the_qr.webp",
+        url: "https://wtqr.org/",
+        manifestUrl: "https://wtqr.org/manifest.webmanifest"
+
+      },
+      {
+        name: "QRvote",
+        nameKey: "qrvote_name",
+        descriptionKey: "qrvote_desc",
+        icon: "icons/pwa/qrvote.webp",
+        url: "https://qrvote.org/",
+        manifestUrl: "https://qrvote.org/manifest.webmanifest"
+
+      },
+      {
+        name: "Sydney East and South Local knowledge",
+        nameKey: "sydneysouth_localknowledge_surf_name",
+        descriptionKey: "sydneysouth_localknowledge_surf_desc",
+        icon: "icons/pwa/sydneysouth_localknowledge_surf.webp",
+        url: "https://sydneysouth.localknowledge.surf/",
+        manifestUrl: "https://sydneysouth.localknowledge.surf/manifest.webmanifest"
+,
+        manifestId: "https://sydneysouth.localknowledge.surf/"
+
+      },
+      {
+        name: "Termdeck",
+        nameKey: "termdeck_name",
+        descriptionKey: "termdeck_desc",
+        icon: "icons/pwa/termdeck.webp",
+        url: "https://termdeck.io",
+        manifestUrl: "https://termdeck.io/manifest.webmanifest"
+
+      },
+      {
+        name: "LanzAudio Reader",
+        nameKey: "lanzaudio_reader_name",
+        descriptionKey: "lanzaudio_reader_desc",
+        icon: "icons/pwa/lanzaudio_reader.webp",
+        url: "https://lanzaudio.app/",
+        manifestUrl: "https://lanzaudio.app/manifest.json"
+
+      },
+      {
+        name: "FormatBay – Private File Tools",
+        nameKey: "formatbay_name",
+        descriptionKey: "formatbay_desc",
+        icon: "icons/pwa/formatbay.webp",
+        url: "https://formatbay.com",
+        manifestUrl: "https://formatbay.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Avain",
+        nameKey: "avain_name",
+        descriptionKey: "avain_desc",
+        icon: "icons/pwa/avain.webp",
+        url: "https://avain.app",
+        manifestUrl: "https://avain.app/manifest.json"
+,
+        manifestId: "https://avain.app/"
+
+      },
+      {
+        name: "FilesProcess – Private PDF, Image & Audio Tools",
+        nameKey: "filesprocess_name",
+        descriptionKey: "filesprocess_desc",
+        icon: "icons/pwa/filesprocess.webp",
+        url: "https://filesprocess.com",
+        manifestUrl: "https://filesprocess.com/manifest.webmanifest"
+
+      },
+      {
+        name: "pdfmoo",
+        nameKey: "pdfmoo_name",
+        descriptionKey: "pdfmoo_desc",
+        icon: "icons/pwa/pdfmoo.webp",
+        url: "https://pdfmoo.com/",
+        manifestUrl: "https://pdfmoo.com/site.webmanifest"
+,
+        manifestId: "https://pdfmoo.com/"
+
+      },
+      {
+        name: "UniDocApp",
+        nameKey: "unidocapp_name",
+        descriptionKey: "unidocapp_desc",
+        icon: "icons/pwa/unidocapp.webp",
+        url: "https://unidocapp.com/web_encrypt/",
+        manifestUrl: "https://unidocapp.com/web_encrypt/manifest.json"
+
+      },
+      {
+        name: "Clipboard Share",
+        nameKey: "clipboard_share_name",
+        descriptionKey: "clipboard_share_desc",
+        icon: "icons/pwa/clipboard_share.webp",
+        url: "https://www.clipboardapp.org",
+        manifestUrl: "https://www.clipboardapp.org/manifest.json"
+
+      },
+      {
+        name: "PDFSherpa – Free PDF Tools",
+        nameKey: "pdfsherpa_name",
+        descriptionKey: "pdfsherpa_desc",
+        icon: "icons/pwa/pdfsherpa.webp",
+        url: "https://pdfsherpa.com/",
+        manifestUrl: "https://pdfsherpa.com/manifest.webmanifest"
+,
+        manifestId: "https://pdfsherpa.com/"
+
+      },
+      {
+        name: "Drop & Clean - Local Video & Audio Cleaner",
+        nameKey: "drop_clean_name",
+        descriptionKey: "drop_clean_desc",
+        icon: "icons/pwa/drop_clean.webp",
+        url: "https://dropcleandone.com/",
+        manifestUrl: "https://dropcleandone.com/manifest.webmanifest"
+,
+        manifestId: "https://dropcleandone.com/"
+
+      },
+      {
+        name: "4Dev.Net — Converters & Developer Tools",
+        nameKey: "app_4dev_net_name",
+        descriptionKey: "app_4dev_net_desc",
+        icon: "icons/pwa/app_4dev_net.webp",
+        url: "https://4dev.net/",
+        manifestUrl: "https://4dev.net/site.webmanifest"
+
+      },
+      {
+        name: "FreeBookConvert",
+        nameKey: "freebookconvert_name",
+        descriptionKey: "freebookconvert_desc",
+        icon: "icons/pwa/freebookconvert.webp",
+        url: "https://freebookconvert.com",
+        manifestUrl: "https://freebookconvert.com/manifest.webmanifest"
+
+      },
+      {
+        name: "AccuPDF — Private Client-Side PDF Tools",
+        nameKey: "accupdf_name",
+        descriptionKey: "accupdf_desc",
+        icon: "icons/pwa/accupdf.webp",
+        url: "https://accupdf.com/",
+        manifestUrl: "https://accupdf.com/manifest.json"
+
+      },
+      {
+        name: "Smells like Rain",
+        nameKey: "smells_like_rain_name",
+        descriptionKey: "smells_like_rain_desc",
+        icon: "icons/pwa/smells_like_rain.webp",
+        url: "https://rain.loudvector.com/?demo",
+        manifestUrl: "https://rain.loudvector.com/manifest.webmanifest"
+
+      },
+      {
+        name: "ZTable.io",
+        nameKey: "ztable_io_name",
+        descriptionKey: "ztable_io_desc",
+        icon: "icons/pwa/ztable_io.webp",
+        url: "https://ztable.io/",
+        manifestUrl: "https://ztable.io/manifest.webmanifest"
+,
+        manifestId: "https://ztable.io/"
+
+      },
+      {
+        name: "PDF Mavericks — Free Online PDF Tools",
+        nameKey: "pdf_mavericks_name",
+        descriptionKey: "pdf_mavericks_desc",
+        icon: "icons/pwa/pdf_mavericks.webp",
+        url: "https://www.pdfmavericks.com/",
+        manifestUrl: "https://www.pdfmavericks.com/manifest.webmanifest"
+,
+        manifestId: "https://www.pdfmavericks.com/"
+
+      },
+      {
+        name: "UniStyle",
+        nameKey: "unistyle_name",
+        descriptionKey: "unistyle_desc",
+        icon: "icons/pwa/unistyle.webp",
+        url: "https://unistyle.io",
+        manifestUrl: "https://unistyle.io/manifest.json"
+,
+        manifestId: "https://unistyle.io/index.html"
+
+      },
+      {
+        name: "Tool Kumar · JSON Formatter & Viewer",
+        nameKey: "tool_kumar_name",
+        descriptionKey: "tool_kumar_desc",
+        icon: "icons/pwa/tool_kumar.webp",
+        url: "https://tools.vikasmaur.com/",
+        manifestUrl: "https://tools.vikasmaur.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Stayput file tools",
+        nameKey: "stayput_file_tools_name",
+        descriptionKey: "stayput_file_tools_desc",
+        icon: "icons/pwa/stayput_file_tools.webp",
+        url: "https://stayput.dev/",
+        manifestUrl: "https://stayput.dev/manifest.webmanifest"
+,
+        manifestId: "https://stayput.dev/"
+
+      },
+      {
+        name: "Slay PDF",
+        nameKey: "slay_pdf_name",
+        descriptionKey: "slay_pdf_desc",
+        icon: "icons/pwa/slay_pdf.webp",
+        url: "https://slaypdf.com/",
+        manifestUrl: "https://slaypdf.com/manifest.webmanifest"
+
+      },
+      {
+        name: "SafeUnfollow.app",
+        nameKey: "safeunfollow_app_name",
+        descriptionKey: "safeunfollow_app_desc",
+        icon: "icons/pwa/safeunfollow_app.webp",
+        url: "https://safeunfollow.app",
+        manifestUrl: "https://safeunfollow.app/manifest.webmanifest"
+
+      },
+      {
+        name: "RedactPal — redact before you share",
+        nameKey: "redactpal_name",
+        descriptionKey: "redactpal_desc",
+        icon: "icons/pwa/redactpal.webp",
+        url: "https://redactpal.com",
+        manifestUrl: "https://redactpal.com/manifest.webmanifest"
+
+      },
+      {
+        name: "RealtimeClipboard",
+        nameKey: "realtimeclipboard_name",
+        descriptionKey: "realtimeclipboard_desc",
+        icon: "icons/pwa/realtimeclipboard.webp",
+        url: "https://realtimeclipboard.com/",
+        manifestUrl: "https://realtimeclipboard.com/manifest.webmanifest"
+,
+        manifestId: "https://realtimeclipboard.com/app"
+
+      },
+      {
+        name: "QR Code Crafter",
+        nameKey: "qr_code_crafter_name",
+        descriptionKey: "qr_code_crafter_desc",
+        icon: "icons/pwa/qr_code_crafter.webp",
+        url: "https://qrcodecrafter.com/",
+        manifestUrl: "https://qrcodecrafter.com/manifest.json"
+
+      },
+      {
+        name: "QR Code Generator",
+        nameKey: "qr_code_generator_name",
+        descriptionKey: "qr_code_generator_desc",
+        icon: "icons/pwa/qr_code_generator.webp",
+        url: "https://qr-code-generator.vercel.app/",
+        manifestUrl: "https://qr-code-generator.vercel.app/manifest.json"
+,
+        manifestId: "https://qr-code-generator.vercel.app/"
+
+      },
+      {
+        name: "Markdown to PDF",
+        nameKey: "markdown_to_pdf_name",
+        descriptionKey: "markdown_to_pdf_desc",
+        icon: "icons/pwa/markdown_to_pdf.webp",
+        url: "https://md2pdf.marcopontili.com",
+        manifestUrl: "https://md2pdf.marcopontili.com/manifest.json"
+
+      },
+      {
+        name: "gottrix — file tools",
+        nameKey: "gottrix_name",
+        descriptionKey: "gottrix_desc",
+        icon: "icons/pwa/gottrix.webp",
+        url: "https://gottrix.app",
+        manifestUrl: "https://gottrix.app/manifest.webmanifest"
+,
+        manifestId: "https://gottrix.app/"
+
+      },
+      {
+        name: "GIF Resizer",
+        nameKey: "gif_resizer_name",
+        descriptionKey: "gif_resizer_desc",
+        icon: "icons/pwa/gif_resizer.webp",
+        url: "https://gifresize.com",
+        manifestUrl: "https://gifresize.com/manifest.webmanifest"
+,
+        manifestId: "https://gifresize.com/"
+
+      },
+      {
+        name: "StepUpLaw tools",
+        nameKey: "stepuplaw_tools_name",
+        descriptionKey: "stepuplaw_tools_desc",
+        icon: "icons/pwa/stepuplaw_tools.webp",
+        url: "https://stepuplaw.com/credit-freeze-letter-generator/",
+        manifestUrl: "https://stepuplaw.com/manifest.webmanifest"
+
+      },
+      {
+        name: "abox.tools",
+        nameKey: "abox_tools_name",
+        descriptionKey: "abox_tools_desc",
+        icon: "icons/pwa/abox_tools.webp",
+        url: "https://abox.tools/",
+        manifestUrl: "https://abox.tools/manifest.json"
+
+      },
+      {
+        name: "OmniTool Hub | All-in-One Utility Suite",
+        nameKey: "omnitool_hub_name",
+        descriptionKey: "omnitool_hub_desc",
+        icon: "icons/pwa/omnitool_hub.webp",
+        url: "https://omnitool.worldsneed.com/",
+        manifestUrl: "https://omnitool.worldsneed.com/manifest.json"
+,
+        manifestId: "https://omnitool.worldsneed.com/"
+
+      },
+      {
+        name: "ShouldIO — Should I? Or not.",
+        nameKey: "shouldio_name",
+        descriptionKey: "shouldio_desc",
+        icon: "icons/pwa/shouldio.webp",
+        url: "https://shouldio.com/",
+        manifestUrl: "https://shouldio.com/manifest.webmanifest"
+
+      },
+      {
+        name: "ZİRVƏ",
+        nameKey: "zirv_name",
+        descriptionKey: "zirv_desc",
+        icon: "icons/pwa/zirv.webp",
+        url: "https://zirve-pro.netlify.app",
+        manifestUrl: "https://zirve-pro.netlify.app/manifest.json"
+
+      },
+      {
+        name: "eSIM Compatibility Check by NXTL eSIM",
+        nameKey: "esim_check_name",
+        descriptionKey: "esim_check_desc",
+        icon: "icons/pwa/esim_check.webp",
+        url: "https://nxtlsim.github.io/esim-compatibility-check/",
+        manifestUrl: "https://nxtlsim.github.io/esim-compatibility-check/manifest.json"
+
+      },
+      {
+        name: "Atlassio",
+        nameKey: "atlassio_name",
+        descriptionKey: "atlassio_desc",
+        icon: "icons/pwa/atlassio.webp",
+        url: "https://atlassio.co.uk",
+        manifestUrl: "https://atlassio.co.uk/manifest.webmanifest"
+,
+        manifestId: "https://atlassio.co.uk/"
+
+      },
+      {
+        name: "EPUB Player",
+        nameKey: "epub_player_name",
+        descriptionKey: "epub_player_desc",
+        icon: "icons/pwa/epub_player.webp",
+        url: "https://www.epubplayer.com/",
+        manifestUrl: "https://www.epubplayer.com/manifest.webmanifest"
+
+      },
+      {
+        name: "MagicBell",
+        nameKey: "magicbell_name",
+        descriptionKey: "magicbell_desc",
+        icon: "icons/pwa/magicbell.webp",
+        url: "https://www.magicbell.com/test/web-push",
+        manifestUrl: "https://www.magicbell.com/static/manifest.json"
+,
+        manifestId: "https://www.magicbell.com/test/web-push"
+
+      },
+      {
+        name: "Vibe Slip",
+        nameKey: "vibe_slip_name",
+        descriptionKey: "vibe_slip_desc",
+        icon: "icons/pwa/vibe_slip.webp",
+        url: "https://vibeslip.app",
+        manifestUrl: "https://vibeslip.app/manifest.json"
+
+      },
+      {
+        name: "themer",
+        nameKey: "themer_name",
+        descriptionKey: "themer_desc",
+        icon: "icons/pwa/themer.webp",
+        url: "https://themer.dev",
+        manifestUrl: "https://themer.dev/manifest.json"
+,
+        manifestId: "https://themer.dev/"
+
+      },
+      {
+        name: "regex101",
+        nameKey: "regex101_name",
+        descriptionKey: "regex101_desc",
+        icon: "icons/pwa/regex101.webp",
+        url: "https://regex101.com/",
+        manifestUrl: "https://regex101.com/static/assets/manifest.webmanifest"
+,
+        manifestId: "https://regex101.com/"
+
+      },
+      {
+        name: "Shademix - Color Palette Lab",
+        nameKey: "shademix_name",
+        descriptionKey: "shademix_desc",
+        icon: "icons/pwa/shademix.webp",
+        url: "https://shademix.com",
+        manifestUrl: "https://shademix.com/manifest.json"
+,
+        manifestId: "https://shademix.com/index.html"
+
+      },
+      {
+        name: "Launchlet",
+        nameKey: "launchlet_name",
+        descriptionKey: "launchlet_desc",
+        icon: "icons/wrappers/launchlet.webp",
+        url2: "../wrappers/launchlet",
+        apptype2: "wrapper",
+        url: "https://launchlet.dev",
+        manifestUrl2: "../wrappers/launchlet/manifest.json"
+      },
+      {
+        name: "MYHELLOIOT",
+        nameKey: "myhelloiot_name",
+        descriptionKey: "myhelloiot_desc",
+        icon: "icons/pwa/myhelloiot.webp",
+        url: "https://adrianromero.github.io/myhelloiot/",
+        manifestUrl: "https://adrianromero.github.io/myhelloiot/manifest.webmanifest"
+,
+        manifestId: "https://adrianromero.github.io/myhelloiot/"
+
+      },
+      {
+        name: "JSON Formatter Live",
+        nameKey: "json_formatter_live_name",
+        descriptionKey: "json_formatter_live_desc",
+        icon: "icons/pwa/json_formatter_live.webp",
+        url: "https://jsonformatter.com/",
+        manifestUrl: "https://jsonformatter.com/manifest.json"
+,
+        manifestId: "https://jsonformatter.com/"
+
+      },
+      {
+        name: "bundlejs",
+        nameKey: "bundlejs_name",
+        descriptionKey: "bundlejs_desc",
+        icon: "icons/pwa/bundlejs.webp",
+        url: "https://bundle.js.org/",
+        manifestUrl: "https://bundle.js.org/manifest.json"
+
+      },
+      {
+        name: "iRIS Voice",
+        nameKey: "iris_voice_name",
+        descriptionKey: "iris_voice_desc",
+        icon: "icons/pwa/iris_voice.webp",
+        url: "https://iris.neonnull.xyz/app/2026-12-12-b1342",
+        manifestUrl: "https://iris.neonnull.xyz/manifest.json"
+,
+        manifestId: "https://iris.neonnull.xyz/voice"
+
+      },
+      {
+        name: "Gerador PIX QR Code",
+        nameKey: "gerador_pix_qr_code_name",
+        descriptionKey: "gerador_pix_qr_code_desc",
+        icon: "icons/pwa/gerador_pix_qr_code.webp",
+        url: "https://pix2qr.xyz/",
+        manifestUrl: "https://pix2qr.xyz/manifest.webmanifest"
+,
+        manifestId: "https://pix2qr.xyz/"
+
+      },
+      {
+        name: "FinCalc — Free Financial Calculators",
+        nameKey: "fincalc_name",
+        descriptionKey: "fincalc_desc",
+        icon: "icons/pwa/fincalc.webp",
+        url: "https://fincalc.cc",
+        manifestUrl: "https://fincalc.cc/manifest.json"
+,
+        manifestId: "https://fincalc.cc/"
+
+      },
+      {
+        name: "Air Zmanim",
+        nameKey: "air_zmanim_name",
+        descriptionKey: "air_zmanim_desc",
+        icon: "icons/pwa/air_zmanim.webp",
+        url: "https://airzmanim.com/en/",
+        manifestUrl: "https://airzmanim.com/en/manifest.webmanifest"
+
+      },
+      {
+        name: "Hyperspeed",
+        nameKey: "hyperspeed_name",
+        descriptionKey: "hyperspeed_desc",
+        icon: "icons/pwa/hyperspeed.webp",
+        url: "https://hyperspeedtest.com/",
+        manifestUrl: "https://hyperspeedtest.com/manifest.webmanifest"
+
+      },
+      {
+        name: "TraceGlobe · Visual Traceroute",
+        nameKey: "traceglobe_name",
+        descriptionKey: "traceglobe_desc",
+        icon: "icons/pwa/traceglobe.webp",
+        url: "https://traceglobe.net/",
+        manifestUrl: "https://traceglobe.net/manifest.webmanifest"
+
+      },
+      {
+        name: "Compress (ضغط)",
+        nameKey: "dgt_name",
+        descriptionKey: "dgt_desc",
+        icon: "icons/pwa/dgt.webp",
+        url: "https://daght.pages.dev/",
+        manifestUrl: "https://daght.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://daght.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Bike Shop (محل دراجات)",
+        nameKey: "aajlty_name",
+        descriptionKey: "aajlty_desc",
+        icon: "icons/pwa/aajlty.webp",
+        url: "https://mohadarti.pages.dev/aggalati/",
+        manifestUrl: "https://mohadarti.pages.dev/aggalati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/aggalati?utm=pwa"
+
+      },
+      {
+        name: "Sports Shop (محل رياضة)",
+        nameKey: "sbwrty_name",
+        descriptionKey: "sbwrty_desc",
+        icon: "icons/pwa/sbwrty.webp",
+        url: "https://mohadarti.pages.dev/sporti/",
+        manifestUrl: "https://mohadarti.pages.dev/sporti/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/sporti?utm=pwa"
+
+      },
+      {
+        name: "Fabric Shop (أقمشة)",
+        nameKey: "qmshy_name",
+        descriptionKey: "qmshy_desc",
+        icon: "icons/pwa/qmshy.webp",
+        url: "https://mohadarti.pages.dev/omashi/",
+        manifestUrl: "https://mohadarti.pages.dev/omashi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/omashi?utm=pwa"
+
+      },
+      {
+        name: "Student Housing (سكن طلبة)",
+        nameKey: "skny_name",
+        descriptionKey: "skny_desc",
+        icon: "icons/pwa/skny.webp",
+        url: "https://mohadarti.pages.dev/sakani/",
+        manifestUrl: "https://mohadarti.pages.dev/sakani/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/sakani?utm=pwa"
+
+      },
+      {
+        name: "Our Club (نادينا)",
+        nameKey: "ndyn_name",
+        descriptionKey: "ndyn_desc",
+        icon: "icons/pwa/ndyn.webp",
+        url: "https://mohadarti.pages.dev/nadina/",
+        manifestUrl: "https://mohadarti.pages.dev/nadina/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/nadina?utm=pwa"
+
+      },
+      {
+        name: "Fishing Trips (رحلات صيد)",
+        nameKey: "sydy_name",
+        descriptionKey: "sydy_desc",
+        icon: "icons/pwa/sydy.webp",
+        url: "https://mohadarti.pages.dev/sayadi/",
+        manifestUrl: "https://mohadarti.pages.dev/sayadi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/sayadi?utm=pwa"
+
+      },
+      {
+        name: "Conferences (مؤتمرات)",
+        nameKey: "mw_tmrty_name",
+        descriptionKey: "mw_tmrty_desc",
+        icon: "icons/pwa/mw_tmrty.webp",
+        url: "https://mohadarti.pages.dev/moatmarati/",
+        manifestUrl: "https://mohadarti.pages.dev/moatmarati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/moatmarati?utm=pwa"
+
+      },
+      {
+        name: "Paint Shop (محل دهانات)",
+        nameKey: "bwyty_name",
+        descriptionKey: "bwyty_desc",
+        icon: "icons/pwa/bwyty.webp",
+        url: "https://mohadarti.pages.dev/boyati/",
+        manifestUrl: "https://mohadarti.pages.dev/boyati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/boyati?utm=pwa"
+
+      },
+      {
+        name: "Marble (رخام)",
+        nameKey: "rkhmy_name",
+        descriptionKey: "rkhmy_desc",
+        icon: "icons/pwa/rkhmy.webp",
+        url: "https://mohadarti.pages.dev/rakhhami/",
+        manifestUrl: "https://mohadarti.pages.dev/rakhhami/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/rakhhami?utm=pwa"
+
+      },
+      {
+        name: "Watches (ساعات)",
+        nameKey: "saaty_name",
+        descriptionKey: "saaty_desc",
+        icon: "icons/pwa/saaty.webp",
+        url: "https://mohadarti.pages.dev/saati/",
+        manifestUrl: "https://mohadarti.pages.dev/saati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/saati?utm=pwa"
+
+      },
+      {
+        name: "Alumetal (ألوميتال)",
+        nameKey: "lwmytly_name",
+        descriptionKey: "lwmytly_desc",
+        icon: "icons/pwa/lwmytly.webp",
+        url: "https://mohadarti.pages.dev/alumitali/",
+        manifestUrl: "https://mohadarti.pages.dev/alumitali/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/alumitali?utm=pwa"
+
+      },
+      {
+        name: "Furnishings (مفروشات)",
+        nameKey: "mfrwshty_name",
+        descriptionKey: "mfrwshty_desc",
+        icon: "icons/pwa/mfrwshty.webp",
+        url: "https://mohadarti.pages.dev/mafroshati/",
+        manifestUrl: "https://mohadarti.pages.dev/mafroshati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/mafroshati?utm=pwa"
+
+      },
+      {
+        name: "Oil Center (مركز زيوت)",
+        nameKey: "zyty_name",
+        descriptionKey: "zyty_desc",
+        icon: "icons/pwa/zyty.webp",
+        url: "https://mohadarti.pages.dev/zayati/",
+        manifestUrl: "https://mohadarti.pages.dev/zayati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/zayati?utm=pwa"
+
+      },
+      {
+        name: "Car Rental (تأجير سيارات)",
+        nameKey: "t_jyry_name",
+        descriptionKey: "t_jyry_desc",
+        icon: "icons/pwa/t_jyry.webp",
+        url: "https://mohadarti.pages.dev/taajiri/",
+        manifestUrl: "https://mohadarti.pages.dev/taajiri/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/taajiri?utm=pwa"
+
+      },
+      {
+        name: "Garage (جراج)",
+        nameKey: "jrjy_name",
+        descriptionKey: "jrjy_desc",
+        icon: "icons/pwa/jrjy.webp",
+        url: "https://mohadarti.pages.dev/garagi/",
+        manifestUrl: "https://mohadarti.pages.dev/garagi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/garagi?utm=pwa"
+
+      },
+      {
+        name: "Bus Company (شركة أتوبيسات)",
+        nameKey: "twbysy_name",
+        descriptionKey: "twbysy_desc",
+        icon: "icons/pwa/twbysy.webp",
+        url: "https://mohadarti.pages.dev/atobisi/",
+        manifestUrl: "https://mohadarti.pages.dev/atobisi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/atobisi?utm=pwa"
+
+      },
+      {
+        name: "Limousine (ليموزين)",
+        nameKey: "lymwzyny_name",
+        descriptionKey: "lymwzyny_desc",
+        icon: "icons/pwa/lymwzyny.webp",
+        url: "https://mohadarti.pages.dev/limuzini/",
+        manifestUrl: "https://mohadarti.pages.dev/limuzini/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/limuzini?utm=pwa"
+
+      },
+      {
+        name: "Pet House (بيت الحيوان)",
+        nameKey: "lyfy_name",
+        descriptionKey: "lyfy_desc",
+        icon: "icons/pwa/lyfy.webp",
+        url: "https://mohadarti.pages.dev/alifi/",
+        manifestUrl: "https://mohadarti.pages.dev/alifi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/alifi?utm=pwa"
+
+      },
+      {
+        name: "Plant Nursery (مشتل)",
+        nameKey: "mshtly_name",
+        descriptionKey: "mshtly_desc",
+        icon: "icons/pwa/mshtly.webp",
+        url: "https://mohadarti.pages.dev/mashtali/",
+        manifestUrl: "https://mohadarti.pages.dev/mashtali/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/mashtali?utm=pwa"
+
+      },
+      {
+        name: "Fish Shop (سمك)",
+        nameKey: "smkty_name",
+        descriptionKey: "smkty_desc",
+        icon: "icons/pwa/smkty.webp",
+        url: "https://mohadarti.pages.dev/samakati/",
+        manifestUrl: "https://mohadarti.pages.dev/samakati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/samakati?utm=pwa"
+
+      },
+      {
+        name: "Roastery (محمصة)",
+        nameKey: "mhmsty_name",
+        descriptionKey: "mhmsty_desc",
+        icon: "icons/pwa/mhmsty.webp",
+        url: "https://mohadarti.pages.dev/mahmasati/",
+        manifestUrl: "https://mohadarti.pages.dev/mahmasati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/mahmasati?utm=pwa"
+
+      },
+      {
+        name: "Wholesale (تجارة الجملة)",
+        nameKey: "jmlty_name",
+        descriptionKey: "jmlty_desc",
+        icon: "icons/pwa/jmlty.webp",
+        url: "https://mohadarti.pages.dev/gomalti/",
+        manifestUrl: "https://mohadarti.pages.dev/gomalti/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/gomalti?utm=pwa"
+
+      },
+      {
+        name: "Herbalist (عطارة)",
+        nameKey: "aatrty_name",
+        descriptionKey: "aatrty_desc",
+        icon: "icons/pwa/aatrty.webp",
+        url: "https://mohadarti.pages.dev/attarati/",
+        manifestUrl: "https://mohadarti.pages.dev/attarati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/attarati?utm=pwa"
+
+      },
+      {
+        name: "Gift Shop (محل هدايا)",
+        nameKey: "hdyty_name",
+        descriptionKey: "hdyty_desc",
+        icon: "icons/pwa/hdyty.webp",
+        url: "https://mohadarti.pages.dev/hadayati/",
+        manifestUrl: "https://mohadarti.pages.dev/hadayati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/hadayati?utm=pwa"
+
+      },
+      {
+        name: "Pigeon Loft (برج الحمام)",
+        nameKey: "hmmy_name",
+        descriptionKey: "hmmy_desc",
+        icon: "icons/pwa/hmmy.webp",
+        url: "https://mohadarti.pages.dev/hamami/",
+        manifestUrl: "https://mohadarti.pages.dev/hamami/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/hamami?utm=pwa"
+
+      },
+      {
+        name: "Body & Paint Shop (سمكرة ودوكو)",
+        nameKey: "smkrty_name",
+        descriptionKey: "smkrty_desc",
+        icon: "icons/pwa/smkrty.webp",
+        url: "https://mohadarti.pages.dev/samkarti/",
+        manifestUrl: "https://mohadarti.pages.dev/samkarti/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/samkarti?utm=pwa"
+
+      },
+      {
+        name: "Publishing House (دار نشر)",
+        nameKey: "nshry_name",
+        descriptionKey: "nshry_desc",
+        icon: "icons/pwa/nshry.webp",
+        url: "https://mohadarti.pages.dev/nasheri/",
+        manifestUrl: "https://mohadarti.pages.dev/nasheri/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/nasheri?utm=pwa"
+
+      },
+      {
+        name: "Appliance Store (محل أجهزة)",
+        nameKey: "jhzty_name",
+        descriptionKey: "jhzty_desc",
+        icon: "icons/pwa/jhzty.webp",
+        url: "https://mohadarti.pages.dev/aghezati/",
+        manifestUrl: "https://mohadarti.pages.dev/aghezati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/aghezati?utm=pwa"
+
+      },
+      {
+        name: "Laptop Shop (محل لابتوب)",
+        nameKey: "lbtwby_name",
+        descriptionKey: "lbtwby_desc",
+        icon: "icons/pwa/lbtwby.webp",
+        url: "https://mohadarti.pages.dev/laptopi/",
+        manifestUrl: "https://mohadarti.pages.dev/laptopi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/laptopi?utm=pwa"
+
+      },
+      {
+        name: "My Tools (عدتي)",
+        nameKey: "aadty_name",
+        descriptionKey: "aadty_desc",
+        icon: "icons/pwa/aadty.webp",
+        url: "https://mohadarti.pages.dev/adati/",
+        manifestUrl: "https://mohadarti.pages.dev/adati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/adati?utm=pwa"
+
+      },
+      {
+        name: "Evening Gowns (فساتين سهرة)",
+        nameKey: "shrty_name",
+        descriptionKey: "shrty_desc",
+        icon: "icons/pwa/shrty.webp",
+        url: "https://mohadarti.pages.dev/sahrati/",
+        manifestUrl: "https://mohadarti.pages.dev/sahrati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/sahrati?utm=pwa"
+
+      },
+      {
+        name: "Feed Shop (أعلاف)",
+        nameKey: "aalfy_name",
+        descriptionKey: "aalfy_desc",
+        icon: "icons/pwa/aalfy.webp",
+        url: "https://mohadarti.pages.dev/aalafi/",
+        manifestUrl: "https://mohadarti.pages.dev/aalafi/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/aalafi?utm=pwa"
+
+      },
+      {
+        name: "Care Home (دار رعاية)",
+        nameKey: "raayty_name",
+        descriptionKey: "raayty_desc",
+        icon: "icons/pwa/raayty.webp",
+        url: "https://mohadarti.pages.dev/reayati/",
+        manifestUrl: "https://mohadarti.pages.dev/reayati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/reayati?utm=pwa"
+
+      },
+      {
+        name: "Our Amusement Park (ملاهينا)",
+        nameKey: "mlhyn_name",
+        descriptionKey: "mlhyn_desc",
+        icon: "icons/pwa/mlhyn.webp",
+        url: "https://mohadarti.pages.dev/malahina/",
+        manifestUrl: "https://mohadarti.pages.dev/malahina/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/malahina?utm=pwa"
+
+      },
+      {
+        name: "Radiology Center (مركز أشعة)",
+        nameKey: "shaaty_name",
+        descriptionKey: "shaaty_desc",
+        icon: "icons/pwa/shaaty.webp",
+        url: "https://mohadarti.pages.dev/ashaati/",
+        manifestUrl: "https://mohadarti.pages.dev/ashaati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/ashaati?utm=pwa"
+
+      },
+      {
+        name: "Shipping & Delivery (شحن وتوصيل)",
+        nameKey: "shhny_name",
+        descriptionKey: "shhny_desc",
+        icon: "icons/pwa/shhny.webp",
+        url: "https://mohadarti.pages.dev/shahni/",
+        manifestUrl: "https://mohadarti.pages.dev/shahni/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/shahni?utm=pwa"
+
+      },
+      {
+        name: "Travel Agency (مكتب سفريات)",
+        nameKey: "sfryty_name",
+        descriptionKey: "sfryty_desc",
+        icon: "icons/pwa/sfryty.webp",
+        url: "https://mohadarti.pages.dev/safareyati/",
+        manifestUrl: "https://mohadarti.pages.dev/safareyati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/safareyati?utm=pwa"
+
+      },
+      {
+        name: "Wedding Hall (قاعة أفراح)",
+        nameKey: "qaaty_name",
+        descriptionKey: "qaaty_desc",
+        icon: "icons/pwa/qaaty.webp",
+        url: "https://mohadarti.pages.dev/qaati/",
+        manifestUrl: "https://mohadarti.pages.dev/qaati/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/qaati?utm=pwa"
+
+      },
+      {
+        name: "Lectures (محاضرات)",
+        nameKey: "mhdrty_name",
+        descriptionKey: "mhdrty_desc",
+        icon: "icons/pwa/mhdrty.webp",
+        url: "https://mohadarti.pages.dev/",
+        manifestUrl: "https://mohadarti.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://mohadarti.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Home Kitchen (مطبخ البيت)",
+        nameKey: "mnzly_name",
+        descriptionKey: "mnzly_desc",
+        icon: "icons/pwa/mnzly.webp",
+        url: "https://manzeli.pages.dev/",
+        manifestUrl: "https://manzeli.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://manzeli.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Money Math (حساب الفلوس)",
+        nameKey: "flwsy_name",
+        descriptionKey: "flwsy_desc",
+        icon: "icons/pwa/flwsy.webp",
+        url: "https://falousy.pages.dev/",
+        manifestUrl: "https://falousy.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://falousy.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Moving & Finishing (نقل وتشطيب)",
+        nameKey: "dlyly_name",
+        descriptionKey: "dlyly_desc",
+        icon: "icons/pwa/dlyly.webp",
+        url: "https://dalili-masr.pages.dev/",
+        manifestUrl: "https://dalili-masr.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://dalili-masr.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Official Papers (أوراق رسمية)",
+        nameKey: "wrqy_name",
+        descriptionKey: "wrqy_desc",
+        icon: "icons/pwa/wrqy.webp",
+        url: "https://awraqi.pages.dev/",
+        manifestUrl: "https://awraqi.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://awraqi.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Video Production (إنتاج فيديو)",
+        nameKey: "fydywhty_name",
+        descriptionKey: "fydywhty_desc",
+        icon: "icons/pwa/fydywhty.webp",
+        url: "https://videohati.pages.dev/",
+        manifestUrl: "https://videohati.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://videohati.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Podcast (بودكاست)",
+        nameKey: "swty_name",
+        descriptionKey: "swty_desc",
+        icon: "icons/pwa/swty.webp",
+        url: "https://sawty.pages.dev/",
+        manifestUrl: "https://sawty.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://sawty.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Developer Tools (أدوات المطور)",
+        nameKey: "mtwry_name",
+        descriptionKey: "mtwry_desc",
+        icon: "icons/pwa/mtwry.webp",
+        url: "https://motawweri.pages.dev/",
+        manifestUrl: "https://motawweri.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://motawweri.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Marketing (تسويق)",
+        nameKey: "mswqy_name",
+        descriptionKey: "mswqy_desc",
+        icon: "icons/pwa/mswqy.webp",
+        url: "https://mosawweqi.pages.dev/",
+        manifestUrl: "https://mosawweqi.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://mosawweqi.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Camera & Pricing (كاميرا وأسعار)",
+        nameKey: "mswry_name",
+        descriptionKey: "mswry_desc",
+        icon: "icons/pwa/mswry.webp",
+        url: "https://mosaweri.pages.dev/",
+        manifestUrl: "https://mosaweri.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://mosaweri.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Color & Design (ألوان وتصميم)",
+        nameKey: "msmmy_name",
+        descriptionKey: "msmmy_desc",
+        icon: "icons/pwa/msmmy.webp",
+        url: "https://mosammemi.pages.dev/",
+        manifestUrl: "https://mosammemi.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://mosammemi.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Content Creator (صانع المحتوى)",
+        nameKey: "mhtwy_name",
+        descriptionKey: "mhtwy_desc",
+        icon: "icons/pwa/mhtwy.webp",
+        url: "https://mohtaway.pages.dev/",
+        manifestUrl: "https://mohtaway.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://mohtaway.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Pen (قلم)",
+        nameKey: "ktby_name",
+        descriptionKey: "ktby_desc",
+        icon: "icons/pwa/ktby.webp",
+        url: "https://katebi.pages.dev/",
+        manifestUrl: "https://katebi.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://katebi.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Osta (أسطى)",
+        nameKey: "hrfty_name",
+        descriptionKey: "hrfty_desc",
+        icon: "icons/pwa/hrfty.webp",
+        url: "https://herafati.pages.dev/",
+        manifestUrl: "https://herafati.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://herafati.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Apartment Key (مفتاح الشقة)",
+        nameKey: "aaqry_name",
+        descriptionKey: "aaqry_desc",
+        icon: "icons/pwa/aaqry.webp",
+        url: "https://a3qary.pages.dev/",
+        manifestUrl: "https://a3qary.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://a3qary.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Property Market (سوق العقار)",
+        nameKey: "aaqry_1tsji5e_name",
+        descriptionKey: "aaqry_1tsji5e_desc",
+        icon: "icons/pwa/aaqry_1tsji5e.webp",
+        url: "https://3a2ari.pages.dev/",
+        manifestUrl: "https://3a2ari.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://3a2ari.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Insurance (تأمين)",
+        nameKey: "t_mynty_name",
+        descriptionKey: "t_mynty_desc",
+        icon: "icons/pwa/t_mynty.webp",
+        url: "https://tameenati.pages.dev/",
+        manifestUrl: "https://tameenati.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://tameenati.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Traffic and Cars (مرور وعربيات)",
+        nameKey: "mrwry_name",
+        descriptionKey: "mrwry_desc",
+        icon: "icons/pwa/mrwry.webp",
+        url: "https://morori.pages.dev/",
+        manifestUrl: "https://morori.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://morori.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Finance Calculator (حاسبة التمويل)",
+        nameKey: "hsbty_name",
+        descriptionKey: "hsbty_desc",
+        icon: "icons/pwa/hsbty.webp",
+        url: "https://hasbaty.pages.dev/",
+        manifestUrl: "https://hasbaty.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://hasbaty.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Occasions (مناسبات)",
+        nameKey: "mwaaydy_name",
+        descriptionKey: "mwaaydy_desc",
+        icon: "icons/pwa/mwaaydy.webp",
+        url: "https://mawaeedi-eg.pages.dev/",
+        manifestUrl: "https://mawaeedi-eg.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://mawaeedi-eg.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Bills and Power (فواتير وكهربا)",
+        nameKey: "fwtyry_name",
+        descriptionKey: "fwtyry_desc",
+        icon: "icons/pwa/fwtyry.webp",
+        url: "https://fawatiri-eg.pages.dev/",
+        manifestUrl: "https://fawatiri-eg.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://fawatiri-eg.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Word Workshop (ورشة الكلمات)",
+        nameKey: "klmty_name",
+        descriptionKey: "klmty_desc",
+        icon: "icons/pwa/klmty.webp",
+        url: "https://kalimati-eg.pages.dev/",
+        manifestUrl: "https://kalimati-eg.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://kalimati-eg.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Hours and Days (ساعات وأيام)",
+        nameKey: "ywmy_name",
+        descriptionKey: "ywmy_desc",
+        icon: "icons/pwa/ywmy.webp",
+        url: "https://yawmi-eg.pages.dev/",
+        manifestUrl: "https://yawmi-eg.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://yawmi-eg.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Crypto (عملات رقمية)",
+        nameKey: "aamlty_name",
+        descriptionKey: "aamlty_desc",
+        icon: "icons/pwa/aamlty.webp",
+        url: "https://omlati.pages.dev/",
+        manifestUrl: "https://omlati.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://omlati.pages.dev/?utm=pwa"
+
+      },
+      {
+        name: "Elba Botanica – Orto e giardino all'Isola d'Elba",
+        nameKey: "elba_botanica_name",
+        descriptionKey: "elba_botanica_desc",
+        icon: "icons/pwa/elba_botanica.webp",
+        url: "https://elbanet.org/elbanetapp/elbabotanica/",
+        manifestUrl: "https://elbanet.org/elbanetapp/elbabotanica/manifest.json"
+
+      },
+      {
+        name: "InternationalCall.co",
+        nameKey: "internationalcall_co_name",
+        descriptionKey: "internationalcall_co_desc",
+        icon: "icons/pwa/internationalcall_co.webp",
+        url: "https://internationalcall.co/",
+        manifestUrl: "https://internationalcall.co/manifest.webmanifest"
+
+      },
+      {
+        name: "Kyurik (Кьюрик)",
+        nameKey: "kyurik_name",
+        descriptionKey: "kyurik_desc",
+        icon: "icons/pwa/kyurik.webp",
+        url: "https://xn--h1adbw3dm.xn--p1ai/",
+        manifestUrl: "https://xn--h1adbw3dm.xn--p1ai/manifest.webmanifest"
+
+      },
+      {
+        name: "Steel Weight Calculator",
+        nameKey: "steel_weight_calculator_name",
+        descriptionKey: "steel_weight_calculator_desc",
+        icon: "icons/pwa/steel_weight_calculator.webp",
+        url: "https://steelweight-calculator.com/",
+        manifestUrl: "https://steelweight-calculator.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Trailwright — Field tools",
+        nameKey: "trailwright_name",
+        descriptionKey: "trailwright_desc",
+        icon: "icons/pwa/trailwright.webp",
+        url: "https://trailwright.yunusemrevurgun.com/",
+        manifestUrl: "https://trailwright.yunusemrevurgun.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Flyingkiwi",
+        nameKey: "flyingkiwi_name",
+        descriptionKey: "flyingkiwi_desc",
+        icon: "icons/wrappers/flyingkiwi.webp",
+        url2: "../wrappers/flyingkiwi",
+        apptype2: "wrapper",
+        url: "https://flyingkiwi.yunusemrevurgun.com/",
+        manifestUrl2: "../wrappers/flyingkiwi/manifest.json"
+      },
+      {
+        name: "Crecaly — Emoji Copy & Paste",
+        nameKey: "crecaly_name",
+        descriptionKey: "crecaly_desc",
+        icon: "icons/pwa/crecaly.webp",
+        url: "https://crecaly.com/",
+        manifestUrl: "https://crecaly.com/manifest.json"
+
+      },
+      {
+        name: "Miss Devises",
+        nameKey: "miss_devises_name",
+        descriptionKey: "miss_devises_desc",
+        icon: "icons/pwa/miss_devises.webp",
+        url: "https://mister-guiiug.github.io/miss-devises/",
+        manifestUrl: "https://mister-guiiug.github.io/miss-devises/manifest.webmanifest"
+
+      },
+      {
+        name: "PDF Annotation Extractor",
+        nameKey: "pdf_annotation_extractor_name",
+        descriptionKey: "pdf_annotation_extractor_desc",
+        icon: "icons/pwa/pdf_annotation_extractor.webp",
+        url: "https://pdfannotations.com/",
+        manifestUrl: "https://pdfannotations.com/manifest.json"
+,
+        manifestId: "https://pdfannotations.com/"
+
+      },
+      {
+        name: "Physically Based",
+        nameKey: "physically_based_name",
+        descriptionKey: "physically_based_desc",
+        icon: "icons/pwa/physically_based.webp",
+        url: "https://physicallybased.info/",
+        manifestUrl: "https://physicallybased.info/manifest.webmanifest"
+
+      },
+      {
+        name: "Text Scratchpad: One-Tap Copy",
+        nameKey: "text_scratch_pad_name",
+        descriptionKey: "text_scratch_pad_desc",
+        icon: "icons/pwa/text_scratch_pad.webp",
+        url: "https://textscratchpad.netlify.app/",
+        manifestUrl: "https://textscratchpad.netlify.app/manifest.json"
+,
+        manifestId: "https://textscratchpad.netlify.app/index.html"
+
+      },
+      {
+        name: "Sermate AI — Multimodal Screen Intelligence Assistant",
+        nameKey: "sermate_ai_multimodal_screen_intelligence_assistant_name",
+        descriptionKey: "sermate_ai_multimodal_screen_intelligence_assistant_desc",
+        icon: "icons/pwa/sermate_ai_multimodal_screen_intelligence_assistant.webp",
+        url: "https://blinkinfinity999-sudo.github.io/Sermate-AI/",
+        manifestUrl: "https://blinkinfinity999-sudo.github.io/Sermate-AI/manifest.json"
+,
+        manifestId: "https://blinkinfinity999-sudo.github.io/Sermate-AI/"
+
+      },
+      {
+        name: "KwikPdf Studio",
+        nameKey: "kwikpdf_studio_name",
+        descriptionKey: "kwikpdf_studio_desc",
+        icon: "icons/pwa/kwikpdf_studio.webp",
+        url: "https://kwikpdf.netlify.app/",
+        manifestUrl: "https://kwikpdf.netlify.app/manifest.json"
+
+      },
+      {
+        name: "React Weather",
+        nameKey: "react_weather_name",
+        descriptionKey: "react_weather_desc",
+        icon: "icons/pwa/react_weather.webp",
+        url: "https://weather.iondrimbafilho.me/",
+        manifestUrl: "https://weather.iondrimbafilho.me/manifest.webmanifest"
+,
+        manifestId: "https://weather.iondrimbafilho.me/"
+
+      },
+      {
+        name: "PDF Tools by PWA Suite",
+        nameKey: "pdf_tools_by_pwa_suite_name",
+        descriptionKey: "pdf_tools_by_pwa_suite_desc",
+        icon: "icons/pwa/pdf_tools_by_pwa_suite.webp",
+        url: "https://pdf.pwasuite.com/",
+        manifestUrl: "https://pdf.pwasuite.com/manifest.webmanifest"
+,
+        manifestId: "https://pdf.pwasuite.com/"
+
+      },
+      {
+        name: "HPASS Password Generator",
+        nameKey: "hpass_password_generator_name",
+        descriptionKey: "hpass_password_generator_desc",
+        icon: "icons/pwa/hpass_password_generator.webp",
+        url: "https://hpass.app/",
+        manifestUrl: "https://hpass.app/manifest.json"
+
+      },
+      {
+        name: "Colorffy",
+        nameKey: "colorffy_name",
+        descriptionKey: "colorffy_desc",
+        icon: "icons/pwa/colorffy.webp",
+        url: "https://colorffy.com/",
+        manifestUrl: "https://colorffy.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Essential Media Player",
+        nameKey: "essential_media_player_name",
+        descriptionKey: "essential_media_player_desc",
+        icon: "icons/pwa/essential_media_player.webp",
+        url: "https://essentialmediaplayer.com/",
+        manifestUrl: "https://essentialmediaplayer.com/manifest.webmanifest"
+,
+        manifestId: "https://essentialmediaplayer.com/"
+
+      },
+      {
+        name: "Splitsnapp - Smart Bill Splitter",
+        nameKey: "splitsnapp_smart_bill_splitter_name",
+        descriptionKey: "splitsnapp_smart_bill_splitter_desc",
+        icon: "icons/pwa/splitsnapp_smart_bill_splitter.webp",
+        url: "https://splitsnapp.com/",
+        manifestUrl: "https://splitsnapp.com/manifest.webmanifest"
+
+      },
+      {
+        name: "Ufumbuzi EPUB Reader",
+        nameKey: "epub_reader_ufumbuzi_name",
+        descriptionKey: "epub_reader_ufumbuzi_desc",
+        icon: "icons/pwa/epub_reader_ufumbuzi.webp",
+        url: "https://epub.ufumbuzi.com/",
+        manifestUrl: "https://epub.ufumbuzi.com/manifest.json"
+
+      },
+      {
+        name: "Texthelp ePub Reader",
+        nameKey: "texthelp_epub_reader_name",
+        descriptionKey: "texthelp_epub_reader_desc",
+        icon: "icons/pwa/texthelp_epub_reader.webp",
+        url: "https://epub.texthelp.com/",
+        manifestUrl: "https://epub.texthelp.com/manifest.json"
+,
+        manifestId: "https://epub.texthelp.com/index.html"
+
+      },
+      {
+        name: "URL File",
+        nameKey: "url_file_name",
+        descriptionKey: "url_file_desc",
+        icon: "icons/pwa/url_file.webp",
+        url: "https://urlfile.waka.nz/",
+        manifestUrl: "https://urlfile.waka.nz/manifest.json"
+,
+        manifestId: "https://urlfile.waka.nz/"
+
+      },
+      {
+        name: "GCC Split",
+        nameKey: "gcc_split_haval_tank_name",
+        descriptionKey: "gcc_split_haval_tank_desc",
+        icon: "icons/pwa/gcc_split_haval_tank.webp",
+        url: "https://gccsplit.com/",
+        manifestUrl: "https://gccsplit.com/manifest.json"
+,
+        manifestId: "https://gccsplit.com/"
+
+      },
+      {
+        name: "SYA México",
+        nameKey: "sya_mxico_name",
+        descriptionKey: "sya_mxico_desc",
+        icon: "icons/pwa/sya_mxico.webp",
+        url: "https://app.condosenior.com/",
+        manifestUrl: "https://app.condosenior.com/manifest.json"
+
+      },
+      {
+        name: "UrsaClimb - Free Tools & Calculators",
+        nameKey: "ursaclimb_free_tools_calculators_name",
+        descriptionKey: "ursaclimb_free_tools_calculators_desc",
+        icon: "icons/pwa/ursaclimb_free_tools_calculators.webp",
+        url: "https://www.ursaclimb.com/",
+        manifestUrl: "https://www.ursaclimb.com/manifest.webmanifest"
+,
+        manifestId: "https://www.ursaclimb.com/"
+
+      },
+      {
+        name: "PDFCrypt - Simple, Secure, Offline",
+        nameKey: "pdfcrypt_simple_secure_offline_name",
+        descriptionKey: "pdfcrypt_simple_secure_offline_desc",
+        icon: "icons/pwa/pdfcrypt_simple_secure_offline.webp",
+        url: "https://randomblock1.com/pdfcrypt/",
+        manifestUrl: "https://randomblock1.com/pdfcrypt/manifest.webmanifest"
+
+      },
+      {
+        name: "Weather App PWA",
+        nameKey: "weather_app_pwa_name",
+        descriptionKey: "weather_app_pwa_desc",
+        icon: "icons/pwa/weather_app_pwa.webp",
+        url: "https://friendly-taffy-0b73c1.netlify.app/",
+        manifestUrl: "https://friendly-taffy-0b73c1.netlify.app/manifest.json"
+,
+        manifestId: "https://friendly-taffy-0b73c1.netlify.app/"
+
+      },
+      {
+        name: "MConverter",
+        nameKey: "mconverter_name",
+        descriptionKey: "mconverter_desc",
+        icon: "icons/pwa/mconverter.webp",
+        url: "https://mconverter.eu/",
+        manifestUrl: "https://mconverter.eu/manifest.json"
+,
+        manifestId: "https://mconverter.eu/?homescreen=1"
+
+      },
+      {
+        name: "EmojiFind",
+        nameKey: "emojifind_name",
+        descriptionKey: "emojifind_desc",
+        icon: "icons/pwa/emojifind.webp",
+        url: "https://emojifind.dumbprojects.com/",
+        manifestUrl: "https://emojifind.dumbprojects.com/manifest.json"
+,
+        manifestId: "https://emojifind.dumbprojects.com/"
+
+      },
+      {
+        name: "Fotograffetta",
+        nameKey: "fotograffetta_name",
+        descriptionKey: "fotograffetta_desc",
+        icon: "icons/pwa/fotograffetta.webp",
+        url: "https://fotograffetta.it/",
+        manifestUrl: "https://fotograffetta.it/manifest.json"
+,
+        manifestId: "https://fotograffetta.it/index.html"
+
+      },
+      {
+        name: "WordDB - The Word Database",
+        nameKey: "worddb_the_word_database_name",
+        descriptionKey: "worddb_the_word_database_desc",
+        icon: "icons/pwa/worddb_the_word_database.webp",
+        url: "https://www.worddb.com/",
+        manifestUrl: "https://www.worddb.com/assets/manifests/wdb/manifest.json"
+
+      },
+      {
+        name: "Pahadify",
+        nameKey: "pahadify_name",
+        descriptionKey: "pahadify_desc",
+        icon: "icons/pwa/pahadify.webp",
+        url: "https://thepahadify.com/",
+        manifestUrl: "https://thepahadify.com/manifest.json"
+
+      },
+      {
+        name: "Mend-AI: Universal Repair Expert",
+        nameKey: "mend_ai_universal_repair_expert_name",
+        descriptionKey: "mend_ai_universal_repair_expert_desc",
+        icon: "icons/pwa/mend_ai_universal_repair_expert.webp",
+        url: "https://mend-ai.vercel.app/",
+        manifestUrl: "https://mend-ai.vercel.app/manifest.json"
+,
+        manifestId: "https://mend-ai.vercel.app/"
+
+      },
+      {
+        name: "NameDaemon - Your .com night watch",
+        nameKey: "namedaemon_name",
+        descriptionKey: "namedaemon_desc",
+        icon: "icons/pwa/namedaemon.webp",
+        url: "https://namedaemon.com/app",
+        manifestUrl: "https://namedaemon.com/app/app.webmanifest"
+
+      },
+      {
+        name: "Pochipochi",
+        nameKey: "pochipochi_name",
+        descriptionKey: "pochipochi_desc",
+        icon: "icons/pwa/pochipochi.webp",
+        url: "https://pochipochiapp.com/",
+        manifestUrl: "https://pochipochiapp.com/manifest.json"
+
+      },
+      {
+        name: "Yumeboard",
+        nameKey: "yumeboard_name",
+        descriptionKey: "yumeboard_desc",
+        icon: "icons/pwa/yumeboard.webp",
+        url: "https://app.yumeboard.com/",
+        manifestUrl: "https://app.yumeboard.com/manifest.webmanifest"
+
+      },
+      {
+        name: "QR Archive",
+        nameKey: "qr_archive_name",
+        descriptionKey: "qr_archive_desc",
+        icon: "icons/pwa/qr_archive.webp",
+        url: "https://www.certosinolab.it/QRArchive/",
+        manifestUrl: "https://www.certosinolab.it/QRArchive/manifest.webmanifest"
+
+      },
+      {
+        name: "MotoMec PRO Mecanico",
+        nameKey: "motomec_pro_mecanico_name",
+        descriptionKey: "motomec_pro_mecanico_desc",
+        icon: "icons/pwa/motomec_pro_mecanico.webp",
+        url: "https://visionary-sorbet-5c4034.netlify.app/",
+        manifestUrl: "https://visionary-sorbet-5c4034.netlify.app/manifest.json"
+,
+        manifestId: "https://visionary-sorbet-5c4034.netlify.app/index.html"
+
+      },
+      {
+        name: "AntiFreeze",
+        nameKey: "antifreeze_name",
+        descriptionKey: "antifreeze_desc",
+        icon: "icons/pwa/antifreeze.webp",
+        url: "https://antifreeze.app/",
+        manifestUrl: "https://antifreeze.app/manifest.json"
+
+      },
+      {
+        name: "TrackBike Dashboard",
+        nameKey: "trackbike_dashboard_name",
+        descriptionKey: "trackbike_dashboard_desc",
+        icon: "icons/pwa/trackbike_dashboard.webp",
+        url: "https://trackbike.online/",
+        manifestUrl: "https://trackbike.online/manifest.json"
+,
+        manifestId: "https://trackbike.online/index.html"
+
+      },
+      {
+        name: "PWA Directory",
+        nameKey: "pwa_directory_name",
+        descriptionKey: "pwa_directory_desc",
+        icon: "icons/pwa/pwa_directory.webp",
+        url: "https://pwa.directory/",
+        manifestUrl: "https://pwa.directory/manifest.webmanifest"
+
+      },
+      {
+        name: "Digital Photo Frame - Ufumbuzi",
+        nameKey: "digital_photo_frame_ufumbuzi_name",
+        descriptionKey: "digital_photo_frame_ufumbuzi_desc",
+        icon: "icons/pwa/digital_photo_frame_ufumbuzi.webp",
+        url: "https://photoframe.ufumbuzi.com/",
+        manifestUrl: "https://photoframe.ufumbuzi.com/manifest.json"
+,
+        manifestId: "https://photoframe.ufumbuzi.com/index.html"
+
+      },
+      {
+        name: "Locate Me",
+        nameKey: "locate_me_name",
+        descriptionKey: "locate_me_desc",
+        icon: "icons/pwa/locate_me.webp",
+        url: "https://app.locate-me.net/",
+        manifestUrl: "https://app.locate-me.net/manifest.json"
+
+      },
+      {
+        name: "Playlist Exporter",
+        nameKey: "playlist_exporter_name",
+        descriptionKey: "playlist_exporter_desc",
+        icon: "icons/pwa/playlist_exporter.webp",
+        url: "https://playlistexporter.pwasuite.com/",
+        manifestUrl: "https://playlistexporter.pwasuite.com/manifest.webmanifest"
+,
+        manifestId: "https://playlistexporter.pwasuite.com/"
+
+      },
+      {
+        name: "IcyZip",
+        nameKey: "icyzip_name",
+        descriptionKey: "icyzip_desc",
+        icon: "icons/pwa/icyzip.webp",
+        url: "https://icyzip.com",
+        manifestUrl: "https://icyzip.com/manifest.webmanifest?asset=0645e516f5f8492410a6e18be5619e8954a77e6118a25234054c29a3635cbe70"
+
+      },
+      {
+        name: "FraudBlock GH",
+        nameKey: "fraudblock_gh_name",
+        descriptionKey: "fraudblock_gh_desc",
+        icon: "icons/pwa/fraudblock_gh.webp",
+        url: "https://fraudblock-gh-multi-prvf.bolt.host/",
+        manifestUrl: "https://fraudblock-gh-multi-prvf.bolt.host/manifest.webmanifest"
+,
+        manifestId: "https://fraudblock-gh-multi-prvf.bolt.host/"
+
+      },
+      {
+        name: "ClientPDF",
+        nameKey: "localpdf_studio_name",
+        descriptionKey: "localpdf_studio_desc",
+        icon: "icons/pwa/localpdf_studio.webp",
+        url: "https://local-pdf.pages.dev/",
+        manifestUrl: "https://local-pdf.pages.dev/manifest.json"
+,
+        manifestId: "https://local-pdf.pages.dev/"
+
+      },
+      {
+        name: "Impact Depth",
+        nameKey: "impact_depth_name",
+        descriptionKey: "impact_depth_desc",
+        icon: "icons/pwa/impact_depth.webp",
+        url: "https://impactdepth.com/",
+        manifestUrl: "https://impactdepth.com/icon/manifest.json"
+
+      },
+      {
+        name: "Redes Móveis Fixas",
+        nameKey: "redes_mveis_e_fixas_brasil_name",
+        descriptionKey: "redes_mveis_e_fixas_brasil_desc",
+        icon: "icons/pwa/redes_mveis_e_fixas_brasil.webp",
+        url: "https://redesmoveisfixas.com/",
+        manifestUrl: "https://redesmoveisfixas.com/manifest.json?v=1"
+
+      },
+      {
+        name: "VehicleCare Ghana",
+        nameKey: "vehiclecare_ghana_name",
+        descriptionKey: "vehiclecare_ghana_desc",
+        icon: "icons/pwa/vehiclecare_ghana.webp",
+        url: "https://vehiclecare-ghana-pw-y5un.bolt.host/",
+        manifestUrl: "https://vehiclecare-ghana-pw-y5un.bolt.host/manifest.webmanifest"
+,
+        manifestId: "https://vehiclecare-ghana-pw-y5un.bolt.host/"
+
+      },
+      {
+        name: "Password.app",
+        nameKey: "passwordapp_name",
+        descriptionKey: "passwordapp_desc",
+        icon: "icons/pwa/passwordapp.webp",
+        url: "https://password.app/",
+        manifestUrl: "https://password.app/manifest.json"
+
+      },
+      {
+        name: "Eieruhr, der perfekte Eier-Timer",
+        nameKey: "eieruhr_der_perfekte_eier_timer_name",
+        descriptionKey: "eieruhr_der_perfekte_eier_timer_desc",
+        icon: "icons/pwa/eieruhr_der_perfekte_eier_timer.webp",
+        url: "https://eieruhr.app/",
+        manifestUrl: "https://eieruhr.app/manifest.webmanifest"
+,
+        manifestId: "https://eieruhr.app/"
+
+      },
+      {
+        name: "MotoMec PRO Mecanico",
+        nameKey: "motomec_pro_mecanico_1_name",
+        descriptionKey: "motomec_pro_mecanico_1_desc",
+        icon: "icons/pwa/motomec_pro_mecanico_1.webp",
+        url: "https://timely-torrone-5274a9.netlify.app/",
+        manifestUrl: "https://timely-torrone-5274a9.netlify.app/manifest.json"
+,
+        manifestId: "https://timely-torrone-5274a9.netlify.app/index.html"
+
+      },
+      {
+        name: "GetAskAI",
+        nameKey: "getaskai_name",
+        descriptionKey: "getaskai_desc",
+        icon: "icons/pwa/getaskai.webp",
+        url: "https://getaskai.com/",
+        manifestUrl: "https://getaskai.com/manifest.webmanifest?l=en&amp;v=1794751544"
+
+      },
+      {
+        name: "Meownings",
+        nameKey: "meownings_name",
+        descriptionKey: "meownings_desc",
+        icon: "icons/pwa/meownings.webp",
+        url: "https://meownings.app/",
+        manifestUrl: "https://meownings.app/manifest.json"
+,
+        manifestId: "https://meownings.app/"
+
+      },
+      {
+        name: "ACC Toolbox - Professional Utilities",
+        nameKey: "acc_toolbox_professional_utilities_name",
+        descriptionKey: "acc_toolbox_professional_utilities_desc",
+        icon: "icons/pwa/acc_toolbox_professional_utilities.webp",
+        url: "https://tools.acctimetracker.com/",
+        manifestUrl: "https://tools.acctimetracker.com/manifest.json"
+,
+        manifestId: "https://tools.acctimetracker.com/"
+
+      },
+      {
+        name: "Parking Tracker",
+        nameKey: "parking_tracker_name",
+        descriptionKey: "parking_tracker_desc",
+        icon: "icons/pwa/parking_tracker.webp",
+        url: "https://which-floor-did-i-park.netlify.app/",
+        manifestUrl: "https://which-floor-did-i-park.netlify.app/manifest.json"
+,
+        manifestId: "https://which-floor-did-i-park.netlify.app/"
+
+      },
+      {
+        name: "Random",
+        nameKey: "random_name",
+        descriptionKey: "random_desc",
+        icon: "icons/pwa/random.webp",
+        url: "https://random-number-generator-emf.pages.dev/",
+        manifestUrl: "https://random-number-generator-emf.pages.dev/manifest.webmanifest"
+
+      },
+      {
+        name: "pocket-devices",
+        nameKey: "pocket_devices_name",
+        descriptionKey: "pocket_devices_desc",
+        icon: "icons/pwa/pocket_devices.webp",
+        url: "https://pocket-devices.com/",
+        manifestUrl: "https://pocket-devices.com/manifest.json"
+,
+        manifestId: "https://pocket-devices.com/"
+
+      },
+      {
+        name: "Creator Kit Hub",
+        nameKey: "privacy_first_tone_analyzer_name",
+        descriptionKey: "privacy_first_tone_analyzer_desc",
+        icon: "icons/pwa/privacy_first_tone_analyzer.webp",
+        url: "https://creatorkithub.org/tone-analyzer/",
+        manifestUrl: "https://creatorkithub.org/manifest.webmanifest"
+,
+        manifestId: "https://creatorkithub.org/"
+
+      },
+      {
+        name: "WasmOptim",
+        nameKey: "wasmoptim_name",
+        descriptionKey: "wasmoptim_desc",
+        icon: "icons/pwa/wasmoptim.webp",
+        url: "https://wasmoptim.com/",
+        manifestUrl: "https://wasmoptim.com/manifest.webmanifest"
+
+      },
+      {
+        name: "SVGcode",
+        nameKey: "svgcode_name",
+        descriptionKey: "svgcode_desc",
+        icon: "icons/pwa/svgcode.webp",
+        url: "https://svgco.de/",
+        manifestUrl: "https://svgco.de/manifest.webmanifest"
+
+      },
+      {
+        name: "App",
+        nameKey: "app_name",
+        descriptionKey: "app_desc",
+        icon: "icons/wrappers/app.webp",
+        url2: "../wrappers/app",
+        apptype2: "wrapper",
+        url: "https://name.am/",
+        manifestUrl2: "../wrappers/app/manifest.json"
+      },
+      {
+        name: "ETeext",
+        nameKey: "eteext_fancy_text_generator_name",
+        descriptionKey: "eteext_fancy_text_generator_desc",
+        icon: "icons/wrappers/eteext_fancy_text_generator.webp",
+        url2: "../wrappers/eteext_fancy_text_generator",
+        apptype2: "wrapper",
+        url: "https://app.eteext.com/",
+        manifestUrl2: "../wrappers/eteext_fancy_text_generator/manifest.json"
+      },
+      {
+        name: "Player order selector",
+        nameKey: "player_order_selector_name",
+        descriptionKey: "player_order_selector_desc",
+        icon: "icons/pwa/player_order_selector.webp",
+        url: "https://nenadalm.github.io/player-order-selector/",
+        manifestUrl: "https://nenadalm.github.io/player-order-selector/manifest.json?v=c5f362b4b924e0f9469d84654cf4ec61e755305b"
+,
+        manifestId: "https://nenadalm.github.io/player-order-selector/index.html"
+
+      },
+      {
+        name: "Temp Mail",
+        nameKey: "temp_mail_name",
+        descriptionKey: "temp_mail_desc",
+        icon: "icons/pwa/temp_mail.webp",
+        url: "https://tempmail.is/",
+        manifestUrl: "https://tempmail.is/manifest.json"
+,
+        manifestId: "https://tempmail.is/"
+
+      },
+      {
+        name: "Offline Tube",
+        nameKey: "offline_tube_name",
+        descriptionKey: "offline_tube_desc",
+        icon: "icons/pwa/offline_tube.webp",
+        url: "https://offlinetube.pages.dev/",
+        manifestUrl: "https://offlinetube.pages.dev/manifest.webmanifest"
+,
+        manifestId: "https://offlinetube.pages.dev/"
+
+      },
+      {
+        name: "DocuCraft - Online PDF Utilities & Converter",
+        nameKey: "docucraft_online_pdf_utilities_converter_name",
+        descriptionKey: "docucraft_online_pdf_utilities_converter_desc",
+        icon: "icons/pwa/docucraft_online_pdf_utilities_converter.webp",
+        url: "https://aryannayak-real.github.io/DocuCraft/",
+        manifestUrl: "https://aryannayak-real.github.io/DocuCraft/manifest.webmanifest"
+,
+        manifestId: "https://aryannayak-real.github.io/DocuCraft/"
+
+      },
+      {
+        name: "Quick Image Converter",
+        nameKey: "quick_image_converter_name",
+        descriptionKey: "quick_image_converter_desc",
+        icon: "icons/pwa/quick_image_converter.webp",
+        url: "https://quickimgconvert.com/",
+        manifestUrl: "https://quickimgconvert.com/favicon/site.webmanifest"
+,
+        manifestId: "https://quickimgconvert.com/favicon/"
+
+      },
+      {
+        name: "JPG to PDF Converter",
+        nameKey: "jpg_to_pdf_converter_name",
+        descriptionKey: "jpg_to_pdf_converter_desc",
+        icon: "icons/pwa/jpg_to_pdf_converter.webp",
+        url: "https://jpgtopdfmobile.com/",
+        manifestUrl: "https://jpgtopdfmobile.com/manifest.json"
+,
+        manifestId: "https://jpgtopdfmobile.com/"
+
+      },
+      {
+        name: "RulerMeasurements",
+        nameKey: "online_ruler_name",
+        descriptionKey: "online_ruler_desc",
+        icon: "icons/pwa/online_ruler.webp",
+        url: "https://rulermeasurements.com/",
+        manifestUrl: "https://rulermeasurements.com/manifest.webmanifest"
+,
+        manifestId: "https://rulermeasurements.com/"
+
+      },
+      {
+        name: "Glower - Ambient Screen Light",
+        nameKey: "glower_ambient_screen_light_name",
+        descriptionKey: "glower_ambient_screen_light_desc",
+        icon: "icons/pwa/glower_ambient_screen_light.webp",
+        url: "https://web.glower.waka.nz/",
+        manifestUrl: "https://web.glower.waka.nz/manifest.webmanifest"
+,
+        manifestId: "https://web.glower.waka.nz/"
+
+      },
+      {
+        name: "Maze Generator",
+        nameKey: "maze_generator_name",
+        descriptionKey: "maze_generator_desc",
+        icon: "icons/pwa/maze_generator.webp",
+        url: "https://mazegenerator.online/",
+        manifestUrl: "https://mazegenerator.online/manifest.webmanifest"
+,
+        manifestId: "https://mazegenerator.online/"
+
+      },
+      {
+        name: "BeadPattern - Bead Pattern Generator",
+        nameKey: "beadpattern_name",
+        descriptionKey: "beadpattern_desc",
+        icon: "icons/pwa/beadpattern.webp",
+        url: "https://beadpattern.net/",
+        manifestUrl: "https://beadpattern.net/manifest.json"
+,
+        manifestId: "https://beadpattern.net/"
+
+      },
+      {
+        name: "LivePoll",
+        nameKey: "livepoll_name",
+        descriptionKey: "livepoll_desc",
+        icon: "icons/pwa/livepoll.webp",
+        url: "https://freelivepoll.com/new",
+        manifestUrl: "https://freelivepoll.com/manifest.webmanifest"
+,
+        manifestId: "https://freelivepoll.com/new?source=pwa"
+
+      },
+      {
+        name: "PdfWord — Free PDF Tools",
+        nameKey: "pdfword_free_pdf_tools_name",
+        descriptionKey: "pdfword_free_pdf_tools_desc",
+        icon: "icons/pwa/pdfword_free_pdf_tools.webp",
+        url: "https://pdfwordtools.pages.dev/",
+        manifestUrl: "https://pdfwordtools.pages.dev/manifest.json"
+,
+        manifestId: "https://pdfwordtools.pages.dev/"
+
+      },
+      {
+        name: "KeyboardAnalyzer",
+        nameKey: "keyboardanalyzer_name",
+        descriptionKey: "keyboardanalyzer_desc",
+        icon: "icons/pwa/keyboardanalyzer.webp",
+        url: "https://www.keyboardanalyzer.com/",
+        manifestUrl: "https://www.keyboardanalyzer.com/site.webmanifest"
+,
+        manifestId: "https://www.keyboardanalyzer.com/"
+
+      },
+      {
+        name: "E-Rechnung Viewer der vdw GmbH",
+        nameKey: "e_rechnung_viewer_der_vdw_gmbh_name",
+        descriptionKey: "e_rechnung_viewer_der_vdw_gmbh_desc",
+        icon: "icons/pwa/e_rechnung_viewer_der_vdw_gmbh.webp",
+        url: "https://v-d-w.de/e-rechnung-viewer/app",
+        manifestUrl: "https://v-d-w.de/e-rechnung-viewer/manifest.webmanifest"
+
+      },
+      {
+        name: "Rideshare Ledger",
+        nameKey: "rideshare_ledger_name",
+        descriptionKey: "rideshare_ledger_desc",
+        icon: "icons/pwa/rideshare_ledger.webp",
+        url: "https://www.rideshareledger.space/",
+        manifestUrl: "https://www.rideshareledger.space/manifest.webmanifest"
+
+      },
+      {
+        name: "Clean Paste AI",
+        nameKey: "clean_paste_ai_name",
+        descriptionKey: "clean_paste_ai_desc",
+        icon: "icons/pwa/clean_paste_ai.webp",
+        url: "https://cleanpasteai.com/",
+        manifestUrl: "https://cleanpasteai.com/site.webmanifest"
+
+      },
+      {
+        name: "ToolSphare — Free Online Tools",
+        nameKey: "toolsphare_free_online_tools_name",
+        descriptionKey: "toolsphare_free_online_tools_desc",
+        icon: "icons/pwa/toolsphare_free_online_tools.webp",
+        url: "https://toolsphare.com/",
+        manifestUrl: "https://toolsphare.com/manifest.webmanifest?v=3"
+
+      },
+      {
+        name: "Veroku",
+        nameKey: "veroku_vehicle_degradation_tracker_name",
+        descriptionKey: "veroku_vehicle_degradation_tracker_desc",
+        icon: "icons/pwa/veroku_vehicle_degradation_tracker.webp",
+        url: "https://ryumada.github.io/veroku/",
+        manifestUrl: "https://ryumada.github.io/veroku/manifest.json"
+
+      },
+      {
+        name: "The Markarian Multiwavelength Data Center",
+        nameKey: "the_markarian_multiwavelength_data_center_name",
+        descriptionKey: "the_markarian_multiwavelength_data_center_desc",
+        icon: "icons/pwa/the_markarian_multiwavelength_data_center.webp",
+        url: "https://mmdc.am/",
+        manifestUrl: "https://mmdc.am/manifest.json"
+,
+        manifestId: "https://mmdc.am/"
+
+      },
+      {
+        name: "Eleveight AI",
+        nameKey: "eleveight_ai_name",
+        descriptionKey: "eleveight_ai_desc",
+        icon: "icons/pwa/eleveight_ai.webp",
+        url: "https://eleveight.ai/en/",
+        manifestUrl: "https://eleveight.ai/manifest.webmanifest"
+,
+        manifestId: "https://eleveight.ai/"
+
+      },
+      {
+        name: "Bookfolio Converter — eBook Format Converter",
+        nameKey: "bookfolio_converter_ebook_format_converter_name",
+        descriptionKey: "bookfolio_converter_ebook_format_converter_desc",
+        icon: "icons/pwa/bookfolio_converter_ebook_format_converter.webp",
+        url: "https://converter.bookfolio.io/",
+        manifestUrl: "https://converter.bookfolio.io/manifest.webmanifest"
+
+      },
+      {
+        name: "TextCompare",
+        nameKey: "textcompare_name",
+        descriptionKey: "textcompare_desc",
+        icon: "icons/pwa/textcompare.webp",
+        url: "https://compare-text.org/",
+        manifestUrl: "https://compare-text.org/manifest.webmanifest"
+,
+        manifestId: "https://compare-text.org/"
+
+      },
+      {
+        name: "COPY LIST",
+        nameKey: "copy_list_name",
+        descriptionKey: "copy_list_desc",
+        icon: "icons/pwa/copy_list.webp",
+        url: "https://list55.enzom.dev/",
+        manifestUrl: "https://list55.enzom.dev/manifest.webmanifest"
+,
+        manifestId: "https://list55.enzom.dev/"
+
+      },
+      {
+        name: "Calcolo Stipendio Netto",
+        nameKey: "calcolo_stipendio_netto_name",
+        descriptionKey: "calcolo_stipendio_netto_desc",
+        icon: "icons/pwa/calcolo_stipendio_netto.webp",
+        url: "https://calcolostipendionetto.org/app/",
+        manifestUrl: "https://calcolostipendionetto.org/app/manifest.webmanifest"
+
+      },
+      {
+        name: "Receipt Maker",
+        nameKey: "receipt_maker_name",
+        descriptionKey: "receipt_maker_desc",
+        icon: "icons/pwa/receipt_maker.webp",
+        url: "https://receiptmakerapp.com/",
+        manifestUrl: "https://receiptmakerapp.com/manifest.webmanifest"
+,
+        manifestId: "https://receiptmakerapp.com/"
+
+      },
+      {
+        name: "AI Manga Translator",
+        nameKey: "ai_manga_translator_name",
+        descriptionKey: "ai_manga_translator_desc",
+        icon: "icons/pwa/ai_manga_translator.webp",
+        url: "https://aimangatranslator.app/",
+        manifestUrl: "https://aimangatranslator.app/site.webmanifest"
+
+      },
+      {
+        name: "Depmoor: dependency vulnerabilities ranked by real exploits",
+        nameKey: "depmoor_dependency_vulnerabilities_ranked_by_real_exploits_name",
+        descriptionKey: "depmoor_dependency_vulnerabilities_ranked_by_real_exploits_desc",
+        icon: "icons/pwa/depmoor_dependency_vulnerabilities_ranked_by_real_exploits.webp",
+        url: "https://depmoor.cybermaxtools.com/",
+        manifestUrl: "https://depmoor.cybermaxtools.com/manifest.webmanifest"
+
+      },
+      {
+        name: "ImgMin - Smart Image Compressor",
+        nameKey: "imgmin_smart_image_compressor_name",
+        descriptionKey: "imgmin_smart_image_compressor_desc",
+        icon: "icons/pwa/imgmin_smart_image_compressor.webp",
+        url: "https://imgmin.pro/",
+        manifestUrl: "https://imgmin.pro/manifest.json"
+,
+        manifestId: "https://imgmin.pro/"
+
+      },
+      {
+        name: "Manga Translator",
+        nameKey: "manga_translator_name",
+        descriptionKey: "manga_translator_desc",
+        icon: "icons/pwa/manga_translator.webp",
+        url: "https://www.mangatranslate.com/ko/ai-manga-translator/",
+        manifestUrl: "https://www.mangatranslate.com/manifest.webmanifest"
+,
+        manifestId: "https://www.mangatranslate.com/"
+
+      },
+      {
+        name: "CountMyDays.to",
+        nameKey: "countmydaysto_name",
+        descriptionKey: "countmydaysto_desc",
+        icon: "icons/pwa/countmydaysto.webp",
+        url: "https://www.countmydays.to/",
+        manifestUrl: "https://www.countmydays.to/manifest.json"
+
+      },
+      {
+        name: "Toolblip",
+        nameKey: "toolblip_name",
+        descriptionKey: "toolblip_desc",
+        icon: "icons/pwa/toolblip.webp",
+        url: "https://toolblip.com/",
+        manifestUrl: "https://toolblip.com/manifest.webmanifest"
+
+      },
+      {
+        name: "AllSubConverter",
+        nameKey: "allsubconverter_name",
+        descriptionKey: "allsubconverter_desc",
+        icon: "icons/pwa/allsubconverter.webp",
+        url: "https://www.allsubconverter.com/",
+        manifestUrl: "https://www.allsubconverter.com/site.webmanifest"
+,
+        manifestId: "https://www.allsubconverter.com/"
+
+      },
+      {
+        name: "Bookfolio Fixer — EPUB Validator & Repair",
+        nameKey: "bookfolio_fixer_epub_validator_repair_name",
+        descriptionKey: "bookfolio_fixer_epub_validator_repair_desc",
+        icon: "icons/pwa/bookfolio_fixer_epub_validator_repair.webp",
+        url: "https://fixer.bookfolio.io/",
+        manifestUrl: "https://fixer.bookfolio.io/manifest.webmanifest"
+
+      },
+      {
+        name: "NFC Reader",
+        nameKey: "nfc_reader_name",
+        descriptionKey: "nfc_reader_desc",
+        icon: "icons/pwa/nfc_reader.webp",
+        url: "https://www.nfcreader.app/",
+        manifestUrl: "https://www.nfcreader.app/nfcreader.webmanifest"
+,
+        manifestId: "https://www.nfcreader.app/index.html"
+
+      },
+      {
+        name: "Temperature Converter",
+        nameKey: "tempconv_name",
+        descriptionKey: "tempconv_desc",
+        icon: "icons/pwa/tempconv.webp",
+        url: "https://microsoftedge.github.io/Demos/temperature-converter/",
+        manifestUrl: "https://microsoftedge.github.io/Demos/temperature-converter/manifest.json",
+        manifestId: "https://microsoftedge.github.io/Demos/temperature-converter/"
+      },
+      {
+        name: "Calcumber",
+        nameKey: "calcumber_name",
+        descriptionKey: "calcumber_desc",
+        icon: "icons/pwa/calcumber.webp",
+        url: "https://web.calcumber.app/",
+        manifestUrl: "https://web.calcumber.app/manifest.webmanifest"
+      },
+      {
+        name: "SilveOS",
+        nameKey: "silveos_name",
+        descriptionKey: "silveos_desc",
+        icon: "icons/pwa/silveos.webp",
+        hide: true,
+        url: "https://silveos.com",
+        manifestUrl: "https://silveos.com/manifest.webmanifest"
       },
     ]
   }
