@@ -193,14 +193,6 @@ export const categories = [
         url: "https://calculators-pwa.pages.dev",
         manifestUrl: "https://calculators-pwa.pages.dev/manifest.webmanifest"
       },
-      {
-        name: "Calcumber",
-        nameKey: "calcumber_name",
-        descriptionKey: "calcumber_desc",
-        icon: "icons/pwa/calcumber.webp",
-        url: "https://web.calcumber.app/",
-        manifestUrl: "https://web.calcumber.app/manifest.webmanifest"
-      },
     ]
   },
   {
@@ -428,6 +420,14 @@ export const categories = [
         hide: true,
         url: "https://silveos.com",
         manifestUrl: "https://silveos.com/manifest.webmanifest"
+      },
+      {
+        name: "Calcumber",
+        nameKey: "calcumber_name",
+        descriptionKey: "calcumber_desc",
+        icon: "icons/pwa/calcumber.webp",
+        url: "https://web.calcumber.app/",
+        manifestUrl: "https://web.calcumber.app/manifest.webmanifest"
       },
     ]
   },
