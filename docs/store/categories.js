@@ -3554,9 +3554,9 @@ export const categories = [
         nameKey: "checksum_name",
         descriptionKey: "checksum_desc",
         icon: "icons/pwa/checksum.webp",
-        url: "https://checksum-f2436.web.app/",
-        manifestUrl: "https://checksum-f2436.web.app/manifest.webmanifest",
-        manifestId: "https://checksum-f2436.web.app/"
+        url: "https://checksum.magasine.com.br/",
+        manifestUrl: "https://checksum.magasine.com.br/manifest.webmanifest",
+        manifestId: "https://checksum.magasine.com.br/"
       },
     ]
   },
