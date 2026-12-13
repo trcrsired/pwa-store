@@ -425,6 +425,7 @@ export const categories = [
         nameKey: "silveos_name",
         descriptionKey: "silveos_desc",
         icon: "icons/wrappers/silveos.webp",
+        hide: true,
         url2: "../wrappers/silveos",
         apptype2: "wrapper",
         url: "https://silveos.com",
