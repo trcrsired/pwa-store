@@ -503,9 +503,9 @@ struct sink
 
 /* ---- localisation ------------------------------------------------------ */
 
-inline constexpr ::std::size_t l10n_slots{8192};   /* power of two */
-inline constexpr ::std::size_t l10n_max{4096};
-inline constexpr ::std::size_t staging_capacity{2u << 20};
+inline constexpr ::std::size_t l10n_slots{32768};   /* power of two */
+inline constexpr ::std::size_t l10n_max{16384};
+inline constexpr ::std::size_t staging_capacity{4u << 20};
 
 alignas(16) ::fast_io::u8string_view l10n_keys[l10n_max];
 alignas(16) ::fast_io::u8string_view l10n_values[l10n_max];
