@@ -193,15 +193,6 @@ export const categories = [
         url: "https://calculators-pwa.pages.dev",
         manifestUrl: "https://calculators-pwa.pages.dev/manifest.webmanifest"
       },
-      {
-        name: "Temperature Converter",
-        nameKey: "tempconv_name",
-        descriptionKey: "tempconv_desc",
-        icon: "icons/pwa/tempconv.webp",
-        url: "https://microsoftedge.github.io/Demos/temperature-converter/",
-        manifestUrl: "https://microsoftedge.github.io/Demos/temperature-converter/manifest.json",
-        manifestId: "https://microsoftedge.github.io/Demos/temperature-converter/"
-      },
     ]
   },
   {
@@ -420,23 +411,6 @@ export const categories = [
         url2: "../wrappers/imagedone_app",
         apptype2: "wrapper",
         url: "https://imagedone.com"
-      },
-      {
-        name: "SilveOS",
-        nameKey: "silveos_name",
-        descriptionKey: "silveos_desc",
-        icon: "icons/pwa/silveos.webp",
-        hide: true,
-        url: "https://silveos.com",
-        manifestUrl: "https://silveos.com/manifest.webmanifest"
-      },
-      {
-        name: "Calcumber",
-        nameKey: "calcumber_name",
-        descriptionKey: "calcumber_desc",
-        icon: "icons/pwa/calcumber.webp",
-        url: "https://web.calcumber.app/",
-        manifestUrl: "https://web.calcumber.app/manifest.webmanifest"
       },
     ]
   },
@@ -4238,6 +4212,32 @@ export const categories = [
 ,
         manifestId: "https://www.nfcreader.app/index.html"
 
+      },
+      {
+        name: "Temperature Converter",
+        nameKey: "tempconv_name",
+        descriptionKey: "tempconv_desc",
+        icon: "icons/pwa/tempconv.webp",
+        url: "https://microsoftedge.github.io/Demos/temperature-converter/",
+        manifestUrl: "https://microsoftedge.github.io/Demos/temperature-converter/manifest.json",
+        manifestId: "https://microsoftedge.github.io/Demos/temperature-converter/"
+      },
+      {
+        name: "Calcumber",
+        nameKey: "calcumber_name",
+        descriptionKey: "calcumber_desc",
+        icon: "icons/pwa/calcumber.webp",
+        url: "https://web.calcumber.app/",
+        manifestUrl: "https://web.calcumber.app/manifest.webmanifest"
+      },
+      {
+        name: "SilveOS",
+        nameKey: "silveos_name",
+        descriptionKey: "silveos_desc",
+        icon: "icons/pwa/silveos.webp",
+        hide: true,
+        url: "https://silveos.com",
+        manifestUrl: "https://silveos.com/manifest.webmanifest"
       },
     ]
   },
