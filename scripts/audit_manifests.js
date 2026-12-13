@@ -110,8 +110,10 @@ async function audit(app, manifestUrl) {
 	if (!/json/i.test(ctype)) {
 		result.notes.push(`Content-Type is not JSON (${ctype || 'none'}) but the body parses as JSON`);
 	}
-	if (typeof m.name !== 'string' || !m.name.trim()) result.problems.push('missing name');
-	if (typeof m.short_name !== 'string' || !m.short_name.trim()) result.problems.push('missing short_name');
+	const hasName = typeof m.name === 'string' && m.name.trim();
+	const hasShortName = typeof m.short_name === 'string' && m.short_name.trim();
+	// The spec (and Chrome) require a name or a short_name, not both.
+	if (!hasName && !hasShortName) result.problems.push('missing name');
 	if (!Array.isArray(m.icons) || m.icons.length === 0) result.problems.push('missing icons');
 	else if (!m.icons.some((i) => i && typeof i.src === 'string' && i.src.trim())) result.problems.push('icons have no usable src');
 

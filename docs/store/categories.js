@@ -193,6 +193,15 @@ export const categories = [
         url: "https://calculators-pwa.pages.dev",
         manifestUrl: "https://calculators-pwa.pages.dev/manifest.webmanifest"
       },
+      {
+        name: "Temperature Converter",
+        nameKey: "tempconv_name",
+        descriptionKey: "tempconv_desc",
+        icon: "icons/pwa/tempconv.webp",
+        url: "https://microsoftedge.github.io/Demos/temperature-converter/",
+        manifestUrl: "https://microsoftedge.github.io/Demos/temperature-converter/manifest.json",
+        manifestId: "https://microsoftedge.github.io/Demos/temperature-converter/"
+      },
     ]
   },
   {
@@ -784,6 +793,15 @@ export const categories = [
       },
       { name: "NIST Time", icon: "icons/wrappers/timegov.webp", url2: "../wrappers/timegov", url: "https://www.time.gov", descriptionKey: "timegov_desc", apptype2: "wrapper", manifestUrl2: "../wrappers/timegov/manifest.json" },
       { name: "aTimerLogger", nameKey: "atimelogger_name", icon: "icons/wrappers/atimelogger.webp", url2: "../wrappers/atimelogger", url: "https://app.atimelogger.com", descriptionKey: "atimelogger_desc", apptype2: "wrapper", manifestUrl2: "../wrappers/atimelogger/manifest.json" },
+      {
+        name: "Timer",
+        nameKey: "timer_name",
+        descriptionKey: "timer_desc",
+        icon: "icons/pwa/timer.webp",
+        url: "https://microsoftedge.github.io/Demos/pwa-timer/",
+        manifestUrl: "https://microsoftedge.github.io/Demos/pwa-timer/manifest.json",
+        manifestId: "https://microsoftedge.github.io/Demos/pwa-timer/"
+      },
     ]
   },
   {
@@ -4678,6 +4696,41 @@ export const categories = [
         url: "https://www.kapwing.com/",
         manifestUrl: "https://www.kapwing.com/manifest.webmanifest",
         manifestId: "https://www.kapwing.com/"
+      },
+      {
+        name: "PWAmp",
+        nameKey: "pwamp_name",
+        descriptionKey: "pwamp_desc",
+        icon: "icons/pwa/pwamp.webp",
+        url: "https://microsoftedge.github.io/Demos/pwamp/",
+        manifestUrl: "https://microsoftedge.github.io/Demos/pwamp/manifest.json"
+      },
+      {
+        name: "tldraw",
+        nameKey: "tldraw_name",
+        descriptionKey: "tldraw_desc",
+        icon: "icons/pwa/tldraw.webp",
+        url: "https://www.tldraw.com/",
+        manifestUrl: "https://www.tldraw.com/manifest.webmanifest",
+        manifestId: "https://www.tldraw.com/"
+      },
+      {
+        name: "The PWinter",
+        nameKey: "pwinter_name",
+        descriptionKey: "pwinter_desc",
+        icon: "icons/pwa/pwinter.webp",
+        url: "https://diek.us/pwinter/",
+        manifestUrl: "https://diek.us/pwinter/manifest.json",
+        manifestId: "https://diek.us/pwinter/index.html?randomize=true"
+      },
+      {
+        name: "1DIV",
+        nameKey: "onediv_name",
+        descriptionKey: "onediv_desc",
+        icon: "icons/pwa/onediv.webp",
+        url: "https://microsoftedge.github.io/Demos/1DIV/dist/index.html",
+        manifestUrl: "https://microsoftedge.github.io/Demos/1DIV/dist/manifest.json",
+        manifestId: "https://microsoftedge.github.io/Demos/1DIV/dist/index.html"
       },
     ]
   },
@@ -10942,6 +10995,14 @@ manifestId: "https://rossmanngroup.com/"
         url: "https://www.pwastore.io",
         descriptionKey: "pwastoreio_desc",
         manifestUrl: "https://pwastore.io/manifest.json"
+      },
+      {
+        name: "Microsoft Edge Demos PWA Store (Contoso App)",
+        nameKey: "msedgestore_name",
+        descriptionKey: "msedgestore_desc",
+        icon: "icons/pwa/msedgestore.webp",
+        url: "https://microsoftedge.github.io/Demos/pwa-store/",
+        manifestUrl: "https://microsoftedge.github.io/Demos/pwa-store/manifest.webmanifest"
       },
     ]
   },
