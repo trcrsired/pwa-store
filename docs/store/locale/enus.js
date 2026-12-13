@@ -6050,5 +6050,7 @@ const L = {
   wonderverse_desc: "Streamline project management for web3 communities with Wonderverse’s premium Discord bot.",
   yur_fit_name: "YUR Fit",
   yur_fit_desc: "Turn your VR workouts into a game with YUR Fit, the original fitness tracker for immersive health tracking.",
+  utilities_name: "Utilities",
+  productivity_name: "Productivity",
 };
 registerLocale("enus", L);

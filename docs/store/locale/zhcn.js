@@ -6047,5 +6047,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   wonderverse_desc: "借助 Wonderverse 的高级 Discord 机器人，简化 web3 社区的项目管理。",
   yur_fit_name: "YUR Fit",
   yur_fit_desc: "用 YUR Fit 把 VR 健身变成游戏，这是为沉浸式健康追踪打造的最早健身追踪器。",
+  utilities_name: "实用工具",
+  productivity_name: "效率",
 };
 registerLocale("zhcn", L);
