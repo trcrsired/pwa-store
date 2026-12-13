@@ -2006,6 +2006,15 @@ export const categories = [
         url: "https://lwn.net",
         manifestUrl2: "../wrappers/lwn/manifest.json"
       },
+      {
+        name: "DevDocs",
+        nameKey: "devdocs_name",
+        descriptionKey: "devdocs_desc",
+        icon: "icons/pwa/devdocs.webp",
+        url: "https://devdocs.io/",
+        manifestUrl: "https://devdocs.io/manifest.json",
+        manifestId: "https://devdocs.io/"
+      },
     ]
   },
   {
@@ -4652,6 +4661,33 @@ export const categories = [
         icon: "icons/pwa/artfilters.webp",
         url: "https://appamics.com/playground/art-filters/",
         manifestUrl: "https://appamics.com/wp-content/themes/appamics-theme/pwa/manifest-art-filters.webmanifest"
+      },
+      {
+        name: "BentoPDF",
+        nameKey: "bentopdf_name",
+        descriptionKey: "bentopdf_desc",
+        icon: "icons/pwa/bentopdf.webp",
+        url: "https://www.bentopdf.com/",
+        manifestUrl: "https://www.bentopdf.com/site.webmanifest",
+        manifestId: "https://www.bentopdf.com/"
+      },
+      {
+        name: "Pixlr",
+        nameKey: "pixlr_name",
+        descriptionKey: "pixlr_desc",
+        icon: "icons/pwa/pixlr.webp",
+        url: "https://pixlr.com/",
+        manifestUrl: "https://pixlr.com/site.webmanifest",
+        manifestId: "https://pixlr.com/"
+      },
+      {
+        name: "Kapwing",
+        nameKey: "kapwing_name",
+        descriptionKey: "kapwing_desc",
+        icon: "icons/pwa/kapwing.webp",
+        url: "https://www.kapwing.com/",
+        manifestUrl: "https://www.kapwing.com/manifest.webmanifest",
+        manifestId: "https://www.kapwing.com/"
       },
     ]
   },
@@ -10377,6 +10413,14 @@ manifestId: "https://rossmanngroup.com/"
         url: "https://alzia.app/",
         manifestUrl: "https://alzia.app/manifest.json?v=2",
         manifestId: "https://alzia.app/"
+      },
+      {
+        name: "Todoist",
+        nameKey: "todoist_name",
+        descriptionKey: "todoist_desc",
+        icon: "icons/pwa/todoist.webp",
+        url: "https://app.todoist.com/",
+        manifestUrl: "https://app.todoist.com/manifest.json"
       },
     ]
   },

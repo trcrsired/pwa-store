@@ -2764,5 +2764,15 @@ const L = {
   silveos_desc: "A free Windows-like desktop that runs in the browser — start menu, file manager, terminal, editor and themes.",
   cards52_name: "52Cards.app",
   cards52_desc: "Classic card games — solitaire, spades, hearts, blackjack, poker and more — with custom decks built from your own photos.",
+  bentopdf_name: "BentoPDF",
+  bentopdf_desc: "A free browser PDF toolkit: merge, split, compress, sign and convert documents without uploading them.",
+  pixlr_name: "Pixlr",
+  pixlr_desc: "Quick photo editing and AI-assisted tools — crops, filters and retouching in the browser.",
+  kapwing_name: "Kapwing",
+  kapwing_desc: "A browser video editor for trimming, subtitles and resizing clips for social media.",
+  devdocs_name: "DevDocs",
+  devdocs_desc: "Searchable API documentation for hundreds of languages and frameworks, with offline support.",
+  todoist_name: "Todoist",
+  todoist_desc: "A task manager that syncs across devices, installable as its own window.",
 };
 registerLocale("enus", L);
