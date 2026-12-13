@@ -193,6 +193,14 @@ export const categories = [
         url: "https://calculators-pwa.pages.dev",
         manifestUrl: "https://calculators-pwa.pages.dev/manifest.webmanifest"
       },
+      {
+        name: "Calcumber",
+        nameKey: "calcumber_name",
+        descriptionKey: "calcumber_desc",
+        icon: "icons/pwa/calcumber.webp",
+        url: "https://web.calcumber.app/",
+        manifestUrl: "https://web.calcumber.app/manifest.webmanifest"
+      },
     ]
   },
   {
@@ -411,6 +419,16 @@ export const categories = [
         url2: "../wrappers/imagedone_app",
         apptype2: "wrapper",
         url: "https://imagedone.com"
+      },
+      {
+        name: "SilveOS",
+        nameKey: "silveos_name",
+        descriptionKey: "silveos_desc",
+        icon: "icons/wrappers/silveos.webp",
+        url2: "../wrappers/silveos",
+        apptype2: "wrapper",
+        url: "https://silveos.com",
+        manifestUrl2: "../wrappers/silveos/manifest.json"
       },
     ]
   },
@@ -6124,6 +6142,16 @@ export const categories = [
         icon: "icons/pwa/arkai.webp",
         url: "https://arkai.win/",
         manifestUrl: "https://arkai.win/manifest.webmanifest"
+      },
+      {
+        name: "52Cards.app",
+        nameKey: "cards52_name",
+        descriptionKey: "cards52_desc",
+        icon: "icons/wrappers/52cards.webp",
+        url2: "../wrappers/52cards",
+        apptype2: "wrapper",
+        url: "https://52cards.app",
+        manifestUrl2: "../wrappers/52cards/manifest.json"
       },
     ]
   },

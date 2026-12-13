@@ -2758,5 +2758,11 @@ const L = {
   rspeedo_desc: "An EV dashboard for real-time telemetry, GPS navigation and battery monitoring, with drag-race timing and telemetry video.",
   alzia_name: "Alzia",
   alzia_desc: "A personal training log for recording workouts, tracking progress and reviewing your fitness journey over time.",
+  calcumber_name: "Calcumber",
+  calcumber_desc: "A notebook-style calculator with variables, functions and units; copy results into Office apps or share them through an editable link.",
+  silveos_name: "SilveOS",
+  silveos_desc: "A free Windows-like desktop that runs in the browser — start menu, file manager, terminal, editor and themes.",
+  cards52_name: "52Cards.app",
+  cards52_desc: "Classic card games — solitaire, spades, hearts, blackjack, poker and more — with custom decks built from your own photos.",
 };
 registerLocale("enus", L);

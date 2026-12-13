@@ -2755,5 +2755,11 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   rspeedo_desc: "电动车仪表盘：实时遥测、GPS 导航与电池监控，支持直线加速计时和带遥测的视频录制。",
   alzia_name: "Alzia",
   alzia_desc: "个人训练日志：记录锻炼、追踪进度，回顾自己的健身历程。",
+  calcumber_name: "Calcumber",
+  calcumber_desc: "笔记本式计算器：支持变量、函数与单位，结果可复制到 Office，或通过可编辑链接分享。",
+  silveos_name: "SilveOS",
+  silveos_desc: "免费的类 Windows 网页桌面：开始菜单、文件管理器、终端、编辑器与主题一应俱全。",
+  cards52_name: "52Cards.app",
+  cards52_desc: "经典纸牌游戏合集——纸牌接龙、黑桃、红心、21 点、扑克等，可用自己的照片制作牌面。",
 };
 registerLocale("zhcn", L);
