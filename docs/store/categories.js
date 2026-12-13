@@ -3549,15 +3549,6 @@ export const categories = [
         manifestUrl: "https://brandonp2412.github.io/MarketMonk/manifest.json",
         manifestId: "https://brandonp2412.github.io/MarketMonk/"
       },
-      {
-        name: "CheckSum",
-        nameKey: "checksum_name",
-        descriptionKey: "checksum_desc",
-        icon: "icons/pwa/checksum.webp",
-        url: "https://checksum.magasine.com.br/",
-        manifestUrl: "https://checksum.magasine.com.br/manifest.webmanifest",
-        manifestId: "https://checksum.magasine.com.br/"
-      },
     ]
   },
   {
@@ -10418,6 +10409,15 @@ manifestId: "https://rossmanngroup.com/"
         icon: "icons/pwa/todoist.webp",
         url: "https://app.todoist.com/",
         manifestUrl: "https://app.todoist.com/manifest.json"
+      },
+      {
+        name: "CheckSum",
+        nameKey: "checksum_name",
+        descriptionKey: "checksum_desc",
+        icon: "icons/pwa/checksum.webp",
+        url: "https://checksum.magasine.com.br/",
+        manifestUrl: "https://checksum.magasine.com.br/manifest.webmanifest",
+        manifestId: "https://checksum.magasine.com.br/"
       },
     ]
   },
