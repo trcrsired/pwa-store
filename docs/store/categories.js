@@ -458,6 +458,14 @@ export const categories = [
         url: "https://zoom.earth",
         manifestUrl2: "../wrappers/zoomearth/manifest.json"
       },
+      {
+        name: "Shark Weather",
+        nameKey: "sharkweather_name",
+        descriptionKey: "sharkweather_desc",
+        icon: "icons/pwa/sharkweather.webp",
+        url: "https://sharkweather.app/",
+        manifestUrl: "https://sharkweather.app/manifest.webmanifest"
+      },
     ]
   },
   {
@@ -3515,6 +3523,15 @@ export const categories = [
         manifestUrl: "https://brandonp2412.github.io/MarketMonk/manifest.json",
         manifestId: "https://brandonp2412.github.io/MarketMonk/"
       },
+      {
+        name: "CheckSum",
+        nameKey: "checksum_name",
+        descriptionKey: "checksum_desc",
+        icon: "icons/pwa/checksum.webp",
+        url: "https://checksum-f2436.web.app/",
+        manifestUrl: "https://checksum-f2436.web.app/manifest.webmanifest",
+        manifestId: "https://checksum-f2436.web.app/"
+      },
     ]
   },
   {
@@ -4601,6 +4618,22 @@ export const categories = [
         icon: "icons/wechatmini/meituxiuxiu.webp",
         url: "#小程序://美图秀秀/slEOyrYdYezLVJp",
         apptype: "wechatmini"
+      },
+      {
+        name: "TinyBench.Tools",
+        nameKey: "tinybench_name",
+        descriptionKey: "tinybench_desc",
+        icon: "icons/pwa/tinybench.webp",
+        url: "https://tinybench.tools/",
+        manifestUrl: "https://tinybench.tools/manifest.webmanifest"
+      },
+      {
+        name: "Art Filters",
+        nameKey: "artfilters_name",
+        descriptionKey: "artfilters_desc",
+        icon: "icons/pwa/artfilters.webp",
+        url: "https://appamics.com/playground/art-filters/",
+        manifestUrl: "https://appamics.com/wp-content/themes/appamics-theme/pwa/manifest-art-filters.webmanifest"
       },
     ]
   },
@@ -6067,6 +6100,31 @@ export const categories = [
         manifestUrl: "https://game.ra2web.com/manifest.webmanifest",
         manifestId: "https://game.ra2web.com/"
       },
+      {
+        name: "Our Cinema",
+        nameKey: "ourcinema_name",
+        descriptionKey: "ourcinema_desc",
+        icon: "icons/pwa/ourcinema.webp",
+        url: "https://ourcinemacompanion.com/",
+        manifestUrl: "https://ourcinemacompanion.com/manifest.webmanifest"
+      },
+      {
+        name: "Thin Ice",
+        nameKey: "thinice_name",
+        descriptionKey: "thinice_desc",
+        icon: "icons/pwa/thinice.webp",
+        url: "https://thinice.gamuli.com/",
+        manifestUrl: "https://thinice.gamuli.com/manifest.webmanifest",
+        manifestId: "https://thinice.gamuli.com/"
+      },
+      {
+        name: "Arkai",
+        nameKey: "arkai_name",
+        descriptionKey: "arkai_desc",
+        icon: "icons/pwa/arkai.webp",
+        url: "https://arkai.win/",
+        manifestUrl: "https://arkai.win/manifest.webmanifest"
+      },
     ]
   },
   {
@@ -6943,6 +7001,14 @@ export const categories = [
         apptype2: "wrapper",
         url: "https://warcraft.wiki.gg",
         manifestUrl2: "../wrappers/warcraft_wiki/manifest.json"
+      },
+      {
+        name: "Bookfolio Reader",
+        nameKey: "bookfolio_name",
+        descriptionKey: "bookfolio_desc",
+        icon: "icons/pwa/bookfolio.webp",
+        url: "https://reader.bookfolio.io/",
+        manifestUrl: "https://reader.bookfolio.io/manifest.webmanifest"
       },
     ]
   },
@@ -8710,6 +8776,15 @@ manifestId: "https://rossmanngroup.com/"
         url: "https://www.carscoops.com",
         manifestUrl2: "../wrappers/carscoops/manifest.json"
       },
+      {
+        name: "R-Speedo",
+        nameKey: "rspeedo_name",
+        descriptionKey: "rspeedo_desc",
+        icon: "icons/pwa/rspeedo.webp",
+        url: "https://r-speedo.app/",
+        manifestUrl: "https://r-speedo.app/manifest.json",
+        manifestId: "https://r-speedo.app/"
+      },
     ]
   },
   {
@@ -10257,6 +10332,23 @@ manifestId: "https://rossmanngroup.com/"
         icon: "icons/pwa/suishichengshu.webp",
         url: "https://suishichengshu.com",
         manifestUrl: "https://suishichengshu.com/manifest.webmanifest"
+      },
+      {
+        name: "Happierness",
+        nameKey: "happierness_name",
+        descriptionKey: "happierness_desc",
+        icon: "icons/pwa/happierness.webp",
+        url: "https://happierness.app/",
+        manifestUrl: "https://happierness.app/manifest.webmanifest"
+      },
+      {
+        name: "Alzia",
+        nameKey: "alzia_name",
+        descriptionKey: "alzia_desc",
+        icon: "icons/pwa/alzia.webp",
+        url: "https://alzia.app/",
+        manifestUrl: "https://alzia.app/manifest.json?v=2",
+        manifestId: "https://alzia.app/"
       },
     ]
   },
