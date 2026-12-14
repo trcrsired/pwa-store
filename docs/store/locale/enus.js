@@ -6052,5 +6052,7 @@ const L = {
   yur_fit_desc: "Turn your VR workouts into a game with YUR Fit, the original fitness tracker for immersive health tracking.",
   utilities_name: "Utilities",
   productivity_name: "Productivity",
+  speakingofchina_name: "Speaking of China",
+  speakingofchina_desc: "A long-running blog about love, family and cross-cultural relationships in China, with personal essays and author interviews.",
 };
 registerLocale("enus", L);

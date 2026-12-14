@@ -684,6 +684,8 @@ WRAPPERS = [
   { "name": "SiriusXM", "url": "https://care.siriusxm.com/phx-wc/account/registration", "keyify_name": "siriusxm" },
   { "name": "Skyscanner", "url": "https://www.skyscanner.com/", "keyify_name": "skyscanner" },
   { "name": "Wonderverse", "url": "https://wonderverse.com/", "keyify_name": "wonderverse" },
+  { "name": "Speaking of China", "url": "https://www.speakingofchina.com", "keyify_name": "speakingofchina", "apptype": "msedge" },
+
 #  { "name" : "Proxy SwitchyOmega (V3)", "url": "extension://fnbemgdobbciiofjfaoaajboakejkdbo/options.html", "keyify_name": "proxyswitchyomegav3" , "apptype": "extension" },
 ]
 

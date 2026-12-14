@@ -19888,6 +19888,16 @@ manifestId: "https://rossmanngroup.com/"
         url: "#小程序://AMDAI研习社/4tYfwtcGbGALt5m",
         apptype: "wechatmini"
       },
+      {
+        name: "Speaking of China",
+        nameKey: "speakingofchina_name",
+        descriptionKey: "speakingofchina_desc",
+        icon: "icons/msedge/speakingofchina.webp",
+        url: "https://www.speakingofchina.com",
+        url2: "../msedge/speakingofchina",
+        apptype2: "wrapper",
+        manifestUrl2: "../msedge/speakingofchina/manifest.json"
+      },
     ]
   },
   {

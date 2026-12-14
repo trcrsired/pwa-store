@@ -6049,5 +6049,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   yur_fit_desc: "用 YUR Fit 把 VR 健身变成游戏，这是为沉浸式健康追踪打造的最早健身追踪器。",
   utilities_name: "实用工具",
   productivity_name: "效率",
+  speakingofchina_name: "Speaking of China（洋媳妇谈中国）",
+  speakingofchina_desc: "长期记录中国生活、跨国婚恋与家庭的博客，包含个人随笔与作者访谈。",
 };
 registerLocale("zhcn", L);
