@@ -10913,6 +10913,15 @@ export const categories = [
         manifestId: "https://www.azatutyun.am/?utm_medium=app&utm_campaign=prog-app&utm_source=rferl-armenian&utm_content=armenian"
 
       },
+      {
+        name: "The Next Web",
+        nameKey: "thenextweb_name",
+        descriptionKey: "thenextweb_desc",
+        icon: "icons/pwa/thenextweb.webp",
+        url: "https://thenextweb.com",
+        manifestUrl: "https://thenextweb.com/manifest.json",
+        manifestId: "https://thenextweb.com/?utm_source=thenextweb.com&utm_medium=app&utm_campaign=homescreen"
+      },
     ]
   },
   {

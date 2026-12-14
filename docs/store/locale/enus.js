@@ -6054,5 +6054,7 @@ const L = {
   productivity_name: "Productivity",
   speakingofchina_name: "Speaking of China",
   speakingofchina_desc: "A long-running blog about love, family and cross-cultural relationships in China, with personal essays and author interviews.",
+  thenextweb_name: "The Next Web",
+  thenextweb_desc: "Tech news and analysis from TNW, covering startups, AI, gadgets and the business of technology.",
 };
 registerLocale("enus", L);

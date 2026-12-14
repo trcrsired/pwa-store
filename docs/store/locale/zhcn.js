@@ -6051,5 +6051,7 @@ escooter_pwa_name: "E-Scooter PWA (电动滑板车 PWA)",
   productivity_name: "效率",
   speakingofchina_name: "Speaking of China（洋媳妇谈中国）",
   speakingofchina_desc: "长期记录中国生活、跨国婚恋与家庭的博客，包含个人随笔与作者访谈。",
+  thenextweb_name: "The Next Web（TNW）",
+  thenextweb_desc: "TNW 的科技新闻与分析，涵盖创业公司、人工智能、数码产品与科技商业。",
 };
 registerLocale("zhcn", L);
